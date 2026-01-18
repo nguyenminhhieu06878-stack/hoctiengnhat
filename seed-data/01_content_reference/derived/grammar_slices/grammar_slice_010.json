@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "slice_index": 10,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "その上",
+      "title": "その上",
+      "title_with_furigana": "その上（うえ）",
+      "patterns": [
+        "その上（うえ） + Phrase"
+      ],
+      "variants": {
+        "standard": "その上（うえ） + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "それとも",
+      "title": "それとも",
+      "title_with_furigana": "それとも",
+      "patterns": [
+        "Option (A) + それとも + Option (B)"
+      ],
+      "variants": {
+        "standard": "Option (A) + それとも + Option (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "それなのに",
+      "title": "それなのに",
+      "title_with_furigana": "それなのに",
+      "patterns": [
+        "Phrase。それなのに + Phrase"
+      ],
+      "variants": {
+        "standard": "Phrase。それなのに + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "それなら",
+      "title": "それなら",
+      "title_with_furigana": "それなら",
+      "patterns": [
+        "それなら + Phrase"
+      ],
+      "variants": {
+        "standard": "それなら + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "それにしても",
+      "title": "それにしても",
+      "title_with_furigana": "それにしても",
+      "patterns": [
+        "Phrase (A) + それにしても + Phrase (B)"
+      ],
+      "variants": {
+        "standard": "Phrase (A) + それにしても + Phrase (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たちまち",
+      "title": "たちまち",
+      "title_with_furigana": "忽（たちま）ち",
+      "patterns": [
+        "たちまち + Phrase"
+      ],
+      "variants": {
+        "standard": "たちまち + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たった-の",
+      "title": "たった(の)",
+      "title_with_furigana": "たったの",
+      "patterns": [
+        "たった + （の）+ Number"
+      ],
+      "variants": {
+        "standard": "たった + （の）+ Number",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たって",
+      "title": "たって",
+      "title_with_furigana": "たって",
+      "patterns": [
+        "Verb［た］+ ってVerb［なくて］ + たって［い］Adjective［く］+ たって［い］Adjective［なくて］ + たって［な］Adjective + だって［な］Adjective + じゃなくたってNoun + だってNoun + じゃなくたって"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ ってVerb［なくて］ + たって［い］Adjective［く］+ たって［い］Adjective［なくて］ + たって［な］Adjective + だって［な］Adjective + じゃなくたってNoun + だってNoun + じゃなくたって",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たまえ",
+      "title": "たまえ",
+      "title_with_furigana": "給（たま）え",
+      "patterns": [
+        "Verb［stem］+ たまえ"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ たまえ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "た末-の末",
+      "title": "た末・の末",
+      "title_with_furigana": "～た末（すえ）",
+      "patterns": [
+        "Verb［た］+ すえ （に）Noun + の + すえ （に）"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ すえ （に）Noun + の + すえ （に）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だけあって",
+      "title": "だけあって",
+      "title_with_furigana": "だけあって",
+      "patterns": [
+        "Verb + だけ（のことは）あって［い］Adjective + だけ（のことは）あって［な］Adjective + な + だけ（のことは）あってNoun + だけ（のことは）あって"
+      ],
+      "variants": {
+        "standard": "Verb + だけ（のことは）あって［い］Adjective + だけ（のことは）あって［な］Adjective + な + だけ（のことは）あってNoun + だけ（のことは）あって",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だけに",
+      "title": "だけに",
+      "title_with_furigana": "だけに",
+      "patterns": [
+        "Verb + だけに［い］Adjective + だけに［な］Adjective + な + だけにNoun + だけに"
+      ],
+      "variants": {
+        "standard": "Verb + だけに［い］Adjective + だけに［な］Adjective + な + だけにNoun + だけに",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だけのことはある",
+      "title": "だけのことはある",
+      "title_with_furigana": "だけのことはある",
+      "patterns": [
+        "Verb + だけのことはある［い］Adjective + だけのことはあるNoun +（だった）+ だけのことはある［な］Adjective + な(1) + だけのことはある(1) だった",
+        "Verb + だけのことはあります［い］Adjective + だけのことはありますNoun +（だった）+ だけのことはあります［な］Adjective + な(1) + だけのことはあります(1) だった"
+      ],
+      "variants": {
+        "standard": "Verb + だけのことはある［い］Adjective + だけのことはあるNoun +（だった）+ だけのことはある［な］Adjective + な(1) + だけのことはある(1) だった",
+        "polite": "Verb + だけのことはあります［い］Adjective + だけのことはありますNoun +（だった）+ だけのことはあります［な］Adjective + な(1) + だけのことはあります(1) だった"
+      }
+    },
+    {
+      "slug": "だけは",
+      "title": "だけは",
+      "title_with_furigana": "だけは",
+      "patterns": [
+        "Verb + だけは + Verb［た］(*)Verb + だけは + Verb［ている］(*)(*) The same Verb has to be repeated"
+      ],
+      "variants": {
+        "standard": "Verb + だけは + Verb［た］(*)Verb + だけは + Verb［ている］(*)(*) The same Verb has to be repeated",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だけましだ",
+      "title": "だけましだ",
+      "title_with_furigana": "だけましだ",
+      "patterns": [
+        "Verb + だけまし + だ［い］Adjective + だけまし + だ［な］Adjective + な + だけまし + だNoun + である + だけまし + だ",
+        "Verb + だけまし + です［い］Adjective + だけまし + です［な］Adjective + な + だけまし + ですNoun + である + だけまし + です"
+      ],
+      "variants": {
+        "standard": "Verb + だけまし + だ［い］Adjective + だけまし + だ［な］Adjective + な + だけまし + だNoun + である + だけまし + だ",
+        "polite": "Verb + だけまし + です［い］Adjective + だけまし + です［な］Adjective + な + だけまし + ですNoun + である + だけまし + です"
+      }
+    },
+    {
+      "slug": "っこない",
+      "title": "っこない",
+      "title_with_furigana": "っこない",
+      "patterns": [
+        "Verb［stem］+ っこない",
+        "Verb［stem］+ っこない + です(1)(1) However if you really have to be polite, then it is better to not use っこない."
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ っこない",
+        "polite": "Verb［stem］+ っこない + です(1)(1) However if you really have to be polite, then it is better to not use っこない."
+      }
+    },
+    {
+      "slug": "つつ",
+      "title": "つつ",
+      "title_with_furigana": "つつ",
+      "patterns": [
+        "Verb［stem］+ つつ"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ つつ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "つつ-も",
+      "title": "つつ(も)",
+      "title_with_furigana": "つつも",
+      "patterns": [
+        "Verb［stem］+ つつ（も）"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ つつ（も）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "つつある",
+      "title": "つつある",
+      "title_with_furigana": "つつある",
+      "patterns": [
+        "Verb［stem］+ つつある",
+        "Verb［stem］+ つつあります"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ つつある",
+        "polite": "Verb［stem］+ つつあります"
+      }
+    },
+    {
+      "slug": "つもりで",
+      "title": "つもりで",
+      "title_with_furigana": "つもりで",
+      "patterns": [
+        "Verb + つもりで［な］Adjective + な + つもりでNoun + の + つもりでAct as if・pretend・be convinced:Verb［た］+ つもりで"
+      ],
+      "variants": {
+        "standard": "Verb + つもりで［な］Adjective + な + つもりでNoun + の + つもりでAct as if・pretend・be convinced:Verb［た］+ つもりで",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ていては",
+      "title": "ていては",
+      "title_with_furigana": "ていては",
+      "patterns": [
+        "Verb［て］ + いては"
+      ],
+      "variants": {
+        "standard": "Verb［て］ + いては",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てからでないと",
+      "title": "てからでないと",
+      "title_with_furigana": "てからでないと",
+      "patterns": [
+        "Verb［て］ + からでないと + (Negative)Verb［て］ + からでなければ + (Negative)"
+      ],
+      "variants": {
+        "standard": "Verb［て］ + からでないと + (Negative)Verb［て］ + からでなければ + (Negative)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てしょうがない",
+      "title": "てしょうがない",
+      "title_with_furigana": "～てしょうがない",
+      "patterns": [
+        "Verb ［て］ + しょうがない［い］Adjective［て］+ しょうがない［な］Adjective + で + しょうがない"
+      ],
+      "variants": {
+        "standard": "Verb ［て］ + しょうがない［い］Adjective［て］+ しょうがない［な］Adjective + で + しょうがない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てたまらない",
+      "title": "てたまらない",
+      "title_with_furigana": "～て堪（たま）らない",
+      "patterns": [
+        "Can't help but want to...Verb［たい］［て］ + たまらないVery・Extremely［い］Adjective［て］+ たまらない［な］Adjective + で + たまらない",
+        "Can't help but want to...Verb［たい］［て］+ たまりませんVery・Extremely［い］Adjective［て］+ たまりません［な］Adjective + で + たまりません"
+      ],
+      "variants": {
+        "standard": "Can't help but want to...Verb［たい］［て］ + たまらないVery・Extremely［い］Adjective［て］+ たまらない［な］Adjective + で + たまらない",
+        "polite": "Can't help but want to...Verb［たい］［て］+ たまりませんVery・Extremely［い］Adjective［て］+ たまりません［な］Adjective + で + たまりません"
+      }
+    },
+    {
+      "slug": "てでも",
+      "title": "てでも",
+      "title_with_furigana": "～てでも",
+      "patterns": [
+        "Verb［て］+ でも"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ でも",
+        "polite": null
+      }
+    }
+  ]
+}

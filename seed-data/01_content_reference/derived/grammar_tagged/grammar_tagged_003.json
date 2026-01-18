@@ -1,0 +1,574 @@
+{
+  "meta": {
+    "tagged_at": "2026-01-16T21:05:29Z",
+    "llm_model": "llama-3.3-70b-versatile",
+    "schema_version": "grammar_tags_v5",
+    "slice_index": 3,
+    "items_processed": 25,
+    "items_tagged": 25,
+    "batch_mode": true
+  },
+  "data": [
+    {
+      "slug": "てやまない",
+      "tags": {
+        "grammar_type": [
+          "auxiliary_verb",
+          "verb_conjugation"
+        ],
+        "particles": [
+          "te"
+        ],
+        "verb_form": [
+          "te_form",
+          "nai_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "prohibition",
+          "emotion"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "であれ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "de"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "condition",
+          "contrast"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "であれ-であれ",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [
+          "de"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "でなくてなんだろう",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "de"
+        ],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason",
+          "emotion"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "でもなんでもない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "de"
+        ],
+        "verb_form": [
+          "dictionary",
+          "nai_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "emotion",
+          "opinion"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "とあって",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason",
+          "contrast"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "とあれば",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "condition"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "という",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "というところ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase",
+          "structure_pattern"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state",
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "といえども",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "といおうか",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [
+          "dictionary",
+          "volitional"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emotion",
+          "opinion"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "といわず",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "ときたら1",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason",
+          "contrast"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "ところを",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason",
+          "contrast"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "との",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state",
+          "comparison"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "とは",
+      "tags": {
+        "grammar_type": [
+          "particle",
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "contrast",
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "とはいえ",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "とは比べものにならない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "comparison",
+          "emotion"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "とは言うものの",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason",
+          "emotion"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "とばかり",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ともあろう",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "volitional"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emotion",
+          "opinion"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "ともなく-ともなしに",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "ともなると-にもなると",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "condition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "と思いきや",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason",
+          "contrast"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "ときたら2",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason",
+          "contrast"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    }
+  ]
+}

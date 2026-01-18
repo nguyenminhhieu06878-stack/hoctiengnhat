@@ -1,0 +1,484 @@
+{
+  "meta": {
+    "tagged_at": "2026-01-17T11:13:57Z",
+    "llm_model": "gpt-4o-mini",
+    "schema_version": "grammar_tags_v5",
+    "slice_index": 27,
+    "items_processed": 25,
+    "items_tagged": 25,
+    "batch_mode": true
+  },
+  "data": [
+    {
+      "slug": "かもしれない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "potential"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "opinion"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "がする",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary",
+          "masu"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "action"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "がひつよう",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary",
+          "masu"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "obligation"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "がほしい",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary",
+          "masu"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "がみられる",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [
+          "potential",
+          "passive"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "ability"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "がる",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary",
+          "masu"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "く・に",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "こと",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ことができる",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [
+          "potential",
+          "masu"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "ability"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ございます",
+      "tags": {
+        "grammar_type": [
+          "auxiliary_verb"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "polite"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ごとに",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ごろ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "さ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "しか-ない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [],
+        "function": [
+          "prohibition"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "し-し",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "continuation"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "じゃないか",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "すくなくない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "すこしも-ない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [],
+        "function": [
+          "prohibition"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ずっと1",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "continuation"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ぜんぜん",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "そう",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "opinion"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "そういう",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "そうに-そうな",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "それで",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "それでも",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    }
+  ]
+}

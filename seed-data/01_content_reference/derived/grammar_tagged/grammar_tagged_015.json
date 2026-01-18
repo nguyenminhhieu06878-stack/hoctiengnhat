@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "tagged_at": "2026-01-16T21:10:43Z",
+    "llm_model": "llama-3.3-70b-versatile",
+    "schema_version": "grammar_tags_v5",
+    "slice_index": 15,
+    "items_processed": 25,
+    "items_tagged": 25,
+    "batch_mode": true
+  },
+  "data": [
+    {
+      "slug": "を通じて-を通して",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "を除いて",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "一応1",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "一応2",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "一旦",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "condition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "万が一",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "condition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "上",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "上に",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "上は",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "中を",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "以上2",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "以上に",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "以来",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "何から何まで",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "何しろ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "何といっても",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "何より",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "傾向がある",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "僅かに",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "反面",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "幸い-幸いなことに",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "後-のnoun",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "得る-得る",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "potential"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "ability"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "思うように",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "purpose"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "恐れがある",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "slice_index": 24,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "一方で",
+      "title": "一方で",
+      "title_with_furigana": "一方（いっぽう）で",
+      "patterns": [
+        "Verb + 一方（いっぽう）（で）［い］Adjective + 一方（いっぽう）（で）［な］Adjective + な(1) + 一方（いっぽう）（で）Noun + の(1) + 一方（いっぽう）（で）Phrase。 一方（いっぽう）(2) + Phrase(1) である(2) その一方（いっぽう）(で)"
+      ],
+      "variants": {
+        "standard": "Verb + 一方（いっぽう）（で）［い］Adjective + 一方（いっぽう）（で）［な］Adjective + な(1) + 一方（いっぽう）（で）Noun + の(1) + 一方（いっぽう）（で）Phrase。 一方（いっぽう）(2) + Phrase(1) である(2) その一方（いっぽう）(で)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "上がる-上げる",
+      "title": "上がる・上げる",
+      "title_with_furigana": "上（あ）がる",
+      "patterns": [
+        "（Noun + が） + Verb ［stem］ + 上（あ）がる（Noun + を） + Verb ［stem］ + 上（あ）げる",
+        "（Noun + が） + Verb ［stem］ + 上（あ）がります（Noun + を） + Verb ［stem］ + 上（あ）げます"
+      ],
+      "variants": {
+        "standard": "（Noun + が） + Verb ［stem］ + 上（あ）がる（Noun + を） + Verb ［stem］ + 上（あ）げる",
+        "polite": "（Noun + が） + Verb ［stem］ + 上（あ）がります（Noun + を） + Verb ［stem］ + 上（あ）げます"
+      }
+    },
+    {
+      "slug": "上で",
+      "title": "上で",
+      "title_with_furigana": "上（うえ）で",
+      "patterns": [
+        "Verb［た］+ 上（うえ）でNoun + の + 上（うえ）で"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ 上（うえ）でNoun + の + 上（うえ）で",
+        "polite": null
+      }
+    },
+    {
+      "slug": "中",
+      "title": "中",
+      "title_with_furigana": "中（ちゅう）",
+      "patterns": [
+        "Noun + 中（ちゅう） （に）"
+      ],
+      "variants": {
+        "standard": "Noun + 中（ちゅう） （に）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "代わりに",
+      "title": "代わりに",
+      "title_with_furigana": "代（か）わりに",
+      "patterns": [
+        "Verb + 代（か）わりに［い］Adjective + 代（か）わりに［な］Adjective + な + 代（か）わりにNoun + の + 代（か）わりに"
+      ],
+      "variants": {
+        "standard": "Verb + 代（か）わりに［い］Adjective + 代（か）わりに［な］Adjective + な + 代（か）わりにNoun + の + 代（か）わりに",
+        "polite": null
+      }
+    },
+    {
+      "slug": "全く-ない",
+      "title": "全く～ない",
+      "title_with_furigana": "全（まった）く～ない",
+      "patterns": [
+        "まったく + Phrase［ない］"
+      ],
+      "variants": {
+        "standard": "まったく + Phrase［ない］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "再び",
+      "title": "再び",
+      "title_with_furigana": "再（ふたた）び",
+      "patterns": [
+        "ふたたび + Phrase"
+      ],
+      "variants": {
+        "standard": "ふたたび + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "切る",
+      "title": "切る",
+      "title_with_furigana": "切（き）る",
+      "patterns": [
+        "Verb［stem］+ 切（き）る",
+        "Verb［stem］+ 切（き）ります"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ 切（き）る",
+        "polite": "Verb［stem］+ 切（き）ります"
+      }
+    },
+    {
+      "slug": "切れない",
+      "title": "切れない",
+      "title_with_furigana": "切（き）れない",
+      "patterns": [
+        "Verb［stem］+ 切（き）れない",
+        "Verb［stem］+ 切（き）れません"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ 切（き）れない",
+        "polite": "Verb［stem］+ 切（き）れません"
+      }
+    },
+    {
+      "slug": "別に-ない",
+      "title": "別に〜ない",
+      "title_with_furigana": "別（べつ）に～ない",
+      "patterns": [
+        "別（べつ）に + Verb［ない］別（べつ）に + ［い］Adjective［ない］別（べつ）に + ［な］Adjective + ではない(1)別（べつ）に + Noun + ではない(1)(1) じゃない"
+      ],
+      "variants": {
+        "standard": "別（べつ）に + Verb［ない］別（べつ）に + ［い］Adjective［ない］別（べつ）に + ［な］Adjective + ではない(1)別（べつ）に + Noun + ではない(1)(1) じゃない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "前者は-後者は",
+      "title": "前者は・後者は",
+      "title_with_furigana": "前者（ぜんしゃ）は～後者（こうしゃ）は",
+      "patterns": [
+        "前者（ぜんしゃ）は + (Comment) 後者（こうしゃ）は + (Comment)"
+      ],
+      "variants": {
+        "standard": "前者（ぜんしゃ）は + (Comment) 後者（こうしゃ）は + (Comment)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "わりに",
+      "title": "割に",
+      "title_with_furigana": "割（わり）に",
+      "patterns": [
+        "Verb + わりに［い］Adjective + わりに［な］Adjective + な + わりにNoun + の + わりに"
+      ],
+      "variants": {
+        "standard": "Verb + わりに［い］Adjective + わりに［な］Adjective + な + わりにNoun + の + わりに",
+        "polite": null
+      }
+    },
+    {
+      "slug": "即ち",
+      "title": "即ち",
+      "title_with_furigana": "即（すなわ）ち",
+      "patterns": [
+        "すなわち + Phrase"
+      ],
+      "variants": {
+        "standard": "すなわち + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "却って",
+      "title": "却って",
+      "title_with_furigana": "却（かえ）って",
+      "patterns": [
+        "Phrase (A) + かえって + Phrase (B)"
+      ],
+      "variants": {
+        "standard": "Phrase (A) + かえって + Phrase (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "又-も",
+      "title": "又〜も",
+      "title_with_furigana": "又（また）〜も",
+      "patterns": [
+        "Phrase、また + Noun +（も）Phrase。また + Noun +（も）"
+      ],
+      "variants": {
+        "standard": "Phrase、また + Noun +（も）Phrase。また + Noun +（も）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "合う",
+      "title": "合う",
+      "title_with_furigana": "合（あ）う",
+      "patterns": [
+        "Verb［stem］+ 合（あ）う",
+        "Verb［stem］+ 合（あ）います"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ 合（あ）う",
+        "polite": "Verb［stem］+ 合（あ）います"
+      }
+    },
+    {
+      "slug": "同士",
+      "title": "同士",
+      "title_with_furigana": "同士（どうし）",
+      "patterns": [
+        "Noun + 同士（どうし）Noun + 同士（どうし） + の + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + 同士（どうし）Noun + 同士（どうし） + の + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "向き",
+      "title": "向き",
+      "title_with_furigana": "向（む）き",
+      "patterns": [
+        "Noun + 向（む）き"
+      ],
+      "variants": {
+        "standard": "Noun + 向（む）き",
+        "polite": null
+      }
+    },
+    {
+      "slug": "向け",
+      "title": "向け",
+      "title_with_furigana": "向（む）け",
+      "patterns": [
+        "Noun + 向（む）け（に）Noun + 向け + の + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + 向（む）け（に）Noun + 向け + の + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "左右する",
+      "title": "左右する",
+      "title_with_furigana": "左右（さゆう）する",
+      "patterns": [
+        "左右（さゆう） + する(1)左右（さゆう） + する(1) + Noun(1) される",
+        "左右（さゆう） + します(1)左右（さゆう） + する(2) + Noun(1) されます(2) される"
+      ],
+      "variants": {
+        "standard": "左右（さゆう） + する(1)左右（さゆう） + する(1) + Noun(1) される",
+        "polite": "左右（さゆう） + します(1)左右（さゆう） + する(2) + Noun(1) されます(2) される"
+      }
+    },
+    {
+      "slug": "当たり",
+      "title": "当たり",
+      "title_with_furigana": "当（あ）たり",
+      "patterns": [
+        "Number + Counter + 当（あ）たり"
+      ],
+      "variants": {
+        "standard": "Number + Counter + 当（あ）たり",
+        "polite": null
+      }
+    },
+    {
+      "slug": "必ずしも",
+      "title": "必ずしも ",
+      "title_with_furigana": "必（かなら）ずしも",
+      "patterns": [
+        "必（かなら）ずしも + Phrase + わけではない(1)必（かなら）ずしも + Phrase + とは限（かぎ）らない必（かなら）ずしも + Phrase + とは言（い）えない(1) わけじゃない",
+        "必（かなら）ずしも + Phrase + わけではありません(1)必（かなら）ずしも + Phrase + とは限（かぎ）りません必（かなら）ずしも + Phrase + とは言（い）えません(1) わけじゃありません"
+      ],
+      "variants": {
+        "standard": "必（かなら）ずしも + Phrase + わけではない(1)必（かなら）ずしも + Phrase + とは限（かぎ）らない必（かなら）ずしも + Phrase + とは言（い）えない(1) わけじゃない",
+        "polite": "必（かなら）ずしも + Phrase + わけではありません(1)必（かなら）ずしも + Phrase + とは限（かぎ）りません必（かなら）ずしも + Phrase + とは言（い）えません(1) わけじゃありません"
+      }
+    },
+    {
+      "slug": "せっかく",
+      "title": "折角",
+      "title_with_furigana": "折角（せっかく）",
+      "patterns": [
+        "せっかく + Phraseせっかく + の + Noun (of Event)"
+      ],
+      "variants": {
+        "standard": "せっかく + Phraseせっかく + の + Noun (of Event)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "最中に",
+      "title": "最中に",
+      "title_with_furigana": "最中（さいちゅう）に",
+      "patterns": [
+        "Verb［ている］+ 最中（さいちゅう）に + PhraseNoun + の + 最中（さいちゅう）に + PhraseVerb［ている］(1) + 最中（さいちゅう） + だ(1) Noun+の",
+        "Verb［ている］+ 最中（さいちゅう）に + PhraseNoun + の + 最中（さいちゅう）に + PhraseVerb［ている］(1) + 最中（さいちゅう） + です(1) Noun+の"
+      ],
+      "variants": {
+        "standard": "Verb［ている］+ 最中（さいちゅう）に + PhraseNoun + の + 最中（さいちゅう）に + PhraseVerb［ている］(1) + 最中（さいちゅう） + だ(1) Noun+の",
+        "polite": "Verb［ている］+ 最中（さいちゅう）に + PhraseNoun + の + 最中（さいちゅう）に + PhraseVerb［ている］(1) + 最中（さいちゅう） + です(1) Noun+の"
+      }
+    },
+    {
+      "slug": "次第",
+      "title": "次第",
+      "title_with_furigana": "次第（しだい）",
+      "patterns": [
+        "Verb［stem］+ 次第（しだい）［する］Verb + 次第（しだい）"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ 次第（しだい）［する］Verb + 次第（しだい）",
+        "polite": null
+      }
+    }
+  ]
+}

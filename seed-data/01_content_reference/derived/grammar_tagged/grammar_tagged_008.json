@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "tagged_at": "2026-01-16T21:07:51Z",
+    "llm_model": "llama-3.3-70b-versatile",
+    "schema_version": "grammar_tags_v5",
+    "slice_index": 8,
+    "items_processed": 25,
+    "items_tagged": 25,
+    "batch_mode": true
+  },
+  "data": [
+    {
+      "slug": "相まって",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [
+          "ga",
+          "to"
+        ],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "訳あり",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "no",
+          "de"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason",
+          "condition"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "飽くまで-も",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [
+          "mo"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "１-りとも-ない",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "たまでだ",
+      "tags": {
+        "grammar_type": [
+          "sentence_ending"
+        ],
+        "particles": [
+          "made"
+        ],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "cause_reason",
+          "time_relation"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "てやる",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [
+          "te"
+        ],
+        "verb_form": [
+          "te_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "action",
+          "ability"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "-なり-なり",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "ばこそ",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [
+          "ba"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason",
+          "condition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "～るまでだ",
+      "tags": {
+        "grammar_type": [
+          "sentence_ending"
+        ],
+        "particles": [
+          "made"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "ようではないか",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "volitional"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "得ない",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "あげく",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "いきなり",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emotion",
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "いつの間にか",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "いよいよ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation",
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "いわゆる",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "おおよそ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "おそらく",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "おまけに",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "および",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "お-願う",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "polite"
+        ],
+        "function": [],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "か-ないかのうちに",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation",
+          "cause_reason"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "かと思ったら-かと思うと",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation",
+          "contrast"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "かねない",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "potential"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "ability"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "かねる",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "potential"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "ability"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    }
+  ]
+}

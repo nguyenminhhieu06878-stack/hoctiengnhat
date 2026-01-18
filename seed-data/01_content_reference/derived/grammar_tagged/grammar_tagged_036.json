@@ -1,0 +1,392 @@
+{
+  "meta": {
+    "tagged_at": "2026-01-17T11:18:57Z",
+    "llm_model": "gpt-4o-mini",
+    "schema_version": "grammar_tags_v5",
+    "slice_index": 36,
+    "items_processed": 25,
+    "items_tagged": 25,
+    "batch_mode": true
+  },
+  "data": [
+    {
+      "slug": "どこ",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "どの",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "どれ",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "polite"
+        ],
+        "function": [],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "な",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "な-adjective-noun",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "な-adjective-predicate",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "both"
+        ],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "な-adjectives",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "both"
+        ],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "ないでください",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [],
+        "function": [
+          "obligation"
+        ],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "ないほうがいい",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "なくちゃ-なきゃ",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "obligation"
+        ],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "なくてはいけない",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "obligation"
+        ],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "なくてはならない",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "obligation"
+        ],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "なにか-なにも",
+      "tags": {
+        "grammar_type": [],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "に",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "にする",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "action"
+        ],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "ね",
+      "tags": {
+        "grammar_type": [
+          "sentence_ending"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "の-noun-ommission",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "の",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "のは",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "のがじょうず",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "ability"
+        ],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "のがすき",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "のがへた",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "ability"
+        ],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "ので",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "node"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "のなかで-がいちばん",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    },
+    {
+      "slug": "は",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": []
+      }
+    }
+  ]
+}

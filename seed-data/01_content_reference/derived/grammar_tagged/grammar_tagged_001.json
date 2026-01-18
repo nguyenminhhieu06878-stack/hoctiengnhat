@@ -1,0 +1,542 @@
+{
+  "meta": {
+    "tagged_at": "2026-01-16T21:05:07Z",
+    "llm_model": "llama-3.3-70b-versatile",
+    "schema_version": "grammar_tags_v5",
+    "slice_index": 1,
+    "items_processed": 25,
+    "items_tagged": 25,
+    "batch_mode": true
+  },
+  "data": [
+    {
+      "slug": "adj限りだ",
+      "tags": {
+        "grammar_type": [
+          "adjective_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "verb-だに",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "verb-て-みせる",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "te_form",
+          "volitional"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "action",
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "verb-ないもの-だろうか",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form",
+          "potential"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "ability",
+          "opinion"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "-に-ない",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "nai_form",
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "prohibition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "あくまでも",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "あっての",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ga"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "い-adj-く-もなんともない",
+      "tags": {
+        "grammar_type": [
+          "adjective_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "いかなる",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "いかん-ず",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "かたがた",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "かたわら",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "からある",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [
+          "kara"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "からする",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [
+          "kara"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "action"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "かれ-かれ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "か否か",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "がてら",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "purpose"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "がん-totally",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "が早いか",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [
+          "ta_form",
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "きらいがある",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "ぐらいなら",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "condition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "ぐるみで",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "こそすれ-ない",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "prohibition"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "ことだし",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "こととて",
+      "tags": {
+        "grammar_type": [
+          "clause_connector"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    }
+  ]
+}

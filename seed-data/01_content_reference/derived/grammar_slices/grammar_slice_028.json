@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "slice_index": 28,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "それに",
+      "title": "それに",
+      "title_with_furigana": "それに",
+      "patterns": [
+        "それに + (Additional Information) Phrase"
+      ],
+      "variants": {
+        "standard": "それに + (Additional Information) Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "そんなに",
+      "title": "そんなに",
+      "title_with_furigana": "そんなに",
+      "patterns": [
+        "そんなに + Verbそんなに + ［い］Adjectiveそんなに + ［な］Adjective"
+      ],
+      "variants": {
+        "standard": "そんなに + Verbそんなに + ［い］Adjectiveそんなに + ［な］Adjective",
+        "polite": null
+      }
+    },
+    {
+      "slug": "そんな-こんな-あんな-どんな",
+      "title": "そんな・こんな・あんな・どんな",
+      "title_with_furigana": "そんな",
+      "patterns": [
+        "そんな + Noun こんな + Nounあんな + Nounどんな + Noun"
+      ],
+      "variants": {
+        "standard": "そんな + Noun こんな + Nounあんな + Nounどんな + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たがる",
+      "title": "たがる",
+      "title_with_furigana": "たがる",
+      "patterns": [
+        "Verb［たい］+ がる",
+        "Verb［たい］+ がります"
+      ],
+      "variants": {
+        "standard": "Verb［たい］+ がる",
+        "polite": "Verb［たい］+ がります"
+      }
+    },
+    {
+      "slug": "たとえば",
+      "title": "たとえば",
+      "title_with_furigana": "例（たと）えば",
+      "patterns": [
+        "たとえば + Phrase"
+      ],
+      "variants": {
+        "standard": "たとえば + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たところだ",
+      "title": "たところだ",
+      "title_with_furigana": "～た所（ところ）だ",
+      "patterns": [
+        "Verb［た］(1) + ところ + だ(1) Verb［ていた］",
+        "Verb［た］(1) + ところ + です(1) Verb［ていた］"
+      ],
+      "variants": {
+        "standard": "Verb［た］(1) + ところ + だ(1) Verb［ていた］",
+        "polite": "Verb［た］(1) + ところ + です(1) Verb［ていた］"
+      }
+    },
+    {
+      "slug": "たばかり",
+      "title": "たばかり",
+      "title_with_furigana": "～たばかり",
+      "patterns": [
+        "Verb［た］+ ばかり"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ ばかり",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たら",
+      "title": "たら",
+      "title_with_furigana": "たら",
+      "patterns": [
+        "Verb［た］+ ら［い］Adjective［た］+ ら［な］Adjective + だった + らNoun + だった + ら"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ ら［い］Adjective［た］+ ら［な］Adjective + だった + らNoun + だった + ら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たらどう",
+      "title": "たらどう",
+      "title_with_furigana": "たらどう",
+      "patterns": [
+        "Verb［たら］+ どう + だ？Verb［たら］+ どう + （か）？Verb［たら］ ？",
+        "Verb［たら］+ どう + です + か。"
+      ],
+      "variants": {
+        "standard": "Verb［たら］+ どう + だ？Verb［たら］+ どう + （か）？Verb［たら］ ？",
+        "polite": "Verb［たら］+ どう + です + か。"
+      }
+    },
+    {
+      "slug": "だいたい",
+      "title": "だいたい",
+      "title_with_furigana": "大体（だいたい）",
+      "patterns": [
+        "だいたい + Phraseだいたい + Number(1)だいたい + の + Noun(1) Degree"
+      ],
+      "variants": {
+        "standard": "だいたい + Phraseだいたい + Number(1)だいたい + の + Noun(1) Degree",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だが・ですが",
+      "title": "だが・ですが",
+      "title_with_furigana": "だが",
+      "patterns": [
+        "だが + Phrase",
+        "ですが + Phrase"
+      ],
+      "variants": {
+        "standard": "だが + Phrase",
+        "polite": "ですが + Phrase"
+      }
+    },
+    {
+      "slug": "だけで",
+      "title": "だけで",
+      "title_with_furigana": "だけで",
+      "patterns": [
+        "Verb + だけでNoun + だけで"
+      ],
+      "variants": {
+        "standard": "Verb + だけでNoun + だけで",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だけでなく",
+      "title": "だけでなく",
+      "title_with_furigana": "だけでなく",
+      "patterns": [
+        "Verb + だけ + でなく(1)［い］Adjective + だけ + でなく(1)［な］Adjective + な + だけ + でなく(1)Noun + だけ + でなく(1)(1) ではなく（て）、じゃなく（て）"
+      ],
+      "variants": {
+        "standard": "Verb + だけ + でなく(1)［い］Adjective + だけ + でなく(1)［な］Adjective + な + だけ + でなく(1)Noun + だけ + でなく(1)(1) ではなく（て）、じゃなく（て）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だす",
+      "title": "だす",
+      "title_with_furigana": "出（だ）す",
+      "patterns": [
+        "Verb［stem］+ だす",
+        "Verb［stem］+ だします"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ だす",
+        "polite": "Verb［stem］+ だします"
+      }
+    },
+    {
+      "slug": "だんだん",
+      "title": "だんだん",
+      "title_with_furigana": "段々（だんだん）",
+      "patterns": [
+        "だんだん + （と） + Phrase"
+      ],
+      "variants": {
+        "standard": "だんだん + （と） + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "つづける",
+      "title": "つづける",
+      "title_with_furigana": "続（つづ）ける",
+      "patterns": [
+        "Verb［stem］+ 続ける",
+        "Verb［stem］+ 続けます"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ 続ける",
+        "polite": "Verb［stem］+ 続けます"
+      }
+    },
+    {
+      "slug": "てあげる",
+      "title": "てあげる",
+      "title_with_furigana": "～てあげる",
+      "patterns": [
+        "Verb［て］+ あげる",
+        "Verb［て］+ あげます"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ あげる",
+        "polite": "Verb［て］+ あげます"
+      }
+    },
+    {
+      "slug": "てある",
+      "title": "てある ",
+      "title_with_furigana": "～てある",
+      "patterns": [
+        "(Transitive) Verb［て］+ ある",
+        "(Transitive) Verb［て］+ あります"
+      ],
+      "variants": {
+        "standard": "(Transitive) Verb［て］+ ある",
+        "polite": "(Transitive) Verb［て］+ あります"
+      }
+    },
+    {
+      "slug": "ていく",
+      "title": "ていく",
+      "title_with_furigana": "～ていく",
+      "patterns": [
+        "Verb［て］+ いく",
+        "Verb［て］+ いきます"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ いく",
+        "polite": "Verb［て］+ いきます"
+      }
+    },
+    {
+      "slug": "ていた",
+      "title": "ていた ",
+      "title_with_furigana": "～ていた ",
+      "patterns": [
+        "Verb［ている］+ た",
+        "Verb［ている］+ ました"
+      ],
+      "variants": {
+        "standard": "Verb［ている］+ た",
+        "polite": "Verb［ている］+ ました"
+      }
+    },
+    {
+      "slug": "ていただけませんか",
+      "title": "ていただけませんか",
+      "title_with_furigana": "～ていただけませんか",
+      "patterns": [
+        "Verb［て］+ いただけませんかVerb［て］+ もらえませんかPoliteness Levels"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ いただけませんかVerb［て］+ もらえませんかPoliteness Levels",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ているあいだに",
+      "title": "ているあいだに",
+      "title_with_furigana": "～ている間（あいだ）に",
+      "patterns": [
+        "Verb［ている］+ 間（あいだ）に"
+      ],
+      "variants": {
+        "standard": "Verb［ている］+ 間（あいだ）に",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ているところだ",
+      "title": "ているところだ",
+      "title_with_furigana": "～ている所（ところ）だ",
+      "patterns": [
+        "Verb［ている］+ ところ + だ",
+        "Verb［ている］+ ところ + です"
+      ],
+      "variants": {
+        "standard": "Verb［ている］+ ところ + だ",
+        "polite": "Verb［ている］+ ところ + です"
+      }
+    },
+    {
+      "slug": "ておく",
+      "title": "ておく",
+      "title_with_furigana": "～ておく",
+      "patterns": [
+        "Verb［て］+ おくVerb［て］ +とく",
+        "Verb［て］+ おきますVerb［て］ + ときます"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ おくVerb［て］ +とく",
+        "polite": "Verb［て］+ おきますVerb［て］ + ときます"
+      }
+    },
+    {
+      "slug": "てくる",
+      "title": "てくる ",
+      "title_with_furigana": "～てくる ",
+      "patterns": [
+        "Verb［て］+ くる",
+        "Verb［て］+ きます"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ くる",
+        "polite": "Verb［て］+ きます"
+      }
+    }
+  ]
+}

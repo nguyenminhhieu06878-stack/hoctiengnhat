@@ -1,0 +1,581 @@
+{
+  "meta": {
+    "tagged_at": "2026-01-16T21:06:21Z",
+    "llm_model": "llama-3.3-70b-versatile",
+    "schema_version": "grammar_tags_v5",
+    "slice_index": 5,
+    "items_processed": 25,
+    "items_tagged": 25,
+    "batch_mode": true
+  },
+  "data": [
+    {
+      "slug": "にまつわる",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "にもほどがある",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni",
+          "mo"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "にもまして",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni",
+          "mo"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "にも-ない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni",
+          "mo"
+        ],
+        "verb_form": [
+          "nai_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "prohibition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に先駆けて",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "te_form"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に則って-に則り",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "te_form",
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に即して",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "te_form",
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に堪えない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "に恥じない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "emotion"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "に照らして・に照らすと",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "te_form",
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "comparison"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に至っては",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "に至っても",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に至って-に至り",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "te_form",
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に至るまで",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に言わせれば",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "opinion"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に足りない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "に足る",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "に限ったことではない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "に難くない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "ni"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "のなんのって",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "の極み",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "の至り",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "no"
+        ],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "はおろか",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "wa"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "はさておき-はさておいて",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [
+          "wa"
+        ],
+        "verb_form": [],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "びる",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "plain"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    }
+  ]
+}

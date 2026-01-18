@@ -1,0 +1,459 @@
+{
+  "meta": {
+    "tagged_at": "2026-01-17T11:09:43Z",
+    "llm_model": "gpt-4o-mini",
+    "schema_version": "grammar_tags_v5",
+    "slice_index": 20,
+    "items_processed": 25,
+    "items_tagged": 25,
+    "batch_mode": true
+  },
+  "data": [
+    {
+      "slug": "ついでに",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "continuation"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "つまり",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "てごらん",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "te_form",
+          "imperative"
+        ],
+        "politeness": [],
+        "function": [
+          "permission"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "てもかまわない",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "te_form"
+        ],
+        "politeness": [
+          "polite"
+        ],
+        "function": [
+          "permission"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "て初めて",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "te_form"
+        ],
+        "politeness": [],
+        "function": [
+          "condition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "である",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "polite"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "できれば-できたら",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "conditional"
+        ],
+        "politeness": [],
+        "function": [
+          "purpose"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "ではなくて-じゃなくて",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "では-それでは-じゃあ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "continuation"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "でもある",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "polite"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "でよければ",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "conditional"
+        ],
+        "politeness": [],
+        "function": [
+          "permission"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "で言うと",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "という-called",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ということだ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "polite"
+        ],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "というのは",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "というより",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "という理由で",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "cause_reason"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "といえば",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "とおり",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "ところが",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "contrast"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "ところだった1",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "polite"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "ところで",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "continuation"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "としたら-とすれば-とすると",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "condition"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "として",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "とても-ない",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "prohibition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    }
+  ]
+}

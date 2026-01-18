@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "slice_index": 22,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "によると-によれば",
+      "title": "によると・によれば",
+      "title_with_furigana": "によると",
+      "patterns": [
+        "Noun + によると(1)Verb + ところ + によると(1)(1) によれば"
+      ],
+      "variants": {
+        "standard": "Noun + によると(1)Verb + ところ + によると(1)(1) によれば",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に代わって",
+      "title": "に代わって",
+      "title_with_furigana": "に代（か）わって",
+      "patterns": [
+        "Noun + に代（か）わって(1)(1) に代（か）わり"
+      ],
+      "variants": {
+        "standard": "Noun + に代（か）わって(1)(1) に代（か）わり",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に取って",
+      "title": "に取って",
+      "title_with_furigana": "にとって",
+      "patterns": [
+        "Noun + に取（と）って"
+      ],
+      "variants": {
+        "standard": "Noun + に取（と）って",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に合わせて-に合った",
+      "title": "に合わせて・に合った",
+      "title_with_furigana": "に合（あ）わせて",
+      "patterns": [
+        "Noun + に合（あ）わせてNoun + に合（あ）った + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + に合（あ）わせてNoun + に合（あ）った + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に対して",
+      "title": "に対して",
+      "title_with_furigana": "に対（たい）して",
+      "patterns": [
+        "Toward・In regard toNoun + に対（たい）して(1)Noun + に対（たい）する + NounIn contrast toVerb + の + に対（たい）して［な］Adjective + な(2) + の + に対（たい）してNoun + （な(2) + の） + に対（たい）して(1) に対（たい）しても、に対（たい）しては(2) である"
+      ],
+      "variants": {
+        "standard": "Toward・In regard toNoun + に対（たい）して(1)Noun + に対（たい）する + NounIn contrast toVerb + の + に対（たい）して［な］Adjective + な(2) + の + に対（たい）してNoun + （な(2) + の） + に対（たい）して(1) に対（たい）しても、に対（たい）しては(2) である",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に当たる",
+      "title": "に当たる",
+      "title_with_furigana": "に当（あ）たる",
+      "patterns": [
+        "Noun + に当（あ）たるNoun + に当（あ）たる + Noun",
+        "Noun + に当（あ）たりますNoun + に当（あ）たる + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + に当（あ）たるNoun + に当（あ）たる + Noun",
+        "polite": "Noun + に当（あ）たりますNoun + に当（あ）たる + Noun"
+      }
+    },
+    {
+      "slug": "に比べて",
+      "title": "に比べて",
+      "title_with_furigana": "に比（くら）べて",
+      "patterns": [
+        "Noun + に比（くら）べ（て）(1)(1) に比（くら）べたら、に比（くら）べれば、に比（くら）べると"
+      ],
+      "variants": {
+        "standard": "Noun + に比（くら）べ（て）(1)(1) に比（くら）べたら、に比（くら）べれば、に比（くら）べると",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に違いない",
+      "title": "に違いない",
+      "title_with_furigana": "に違（ちが）いない",
+      "patterns": [
+        "Verb + に違（ちが）いない［い］Adjective + に違（ちが）いない［な］Adjective + に違（ちが）いないNoun + に違（ちが）いない",
+        "Verb + に違（ちが）いありません［い］Adjective + に違（ちが）いありません［な］Adjective + に違（ちが）いありませんNoun + に違（ちが）いありません"
+      ],
+      "variants": {
+        "standard": "Verb + に違（ちが）いない［い］Adjective + に違（ちが）いない［な］Adjective + に違（ちが）いないNoun + に違（ちが）いない",
+        "polite": "Verb + に違（ちが）いありません［い］Adjective + に違（ちが）いありません［な］Adjective + に違（ちが）いありませんNoun + に違（ちが）いありません"
+      }
+    },
+    {
+      "slug": "に関する-に関して",
+      "title": "に関する・に関して",
+      "title_with_furigana": "に関（かん）して",
+      "patterns": [
+        "Noun + に関（かん）してNoun + に関（かん）する + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + に関（かん）してNoun + に関（かん）する + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に限る",
+      "title": "に限る",
+      "title_with_furigana": "に限（かぎ）る",
+      "patterns": [
+        "Verb［る］(1) + に限（かぎ）るNoun + に限（かぎ）る(1) Verb［ない］",
+        "Verb［る］(1) + に限（かぎ）りますNoun + に限（かぎ）ります(1) Verb［ない］"
+      ],
+      "variants": {
+        "standard": "Verb［る］(1) + に限（かぎ）るNoun + に限（かぎ）る(1) Verb［ない］",
+        "polite": "Verb［る］(1) + に限（かぎ）りますNoun + に限（かぎ）ります(1) Verb［ない］"
+      }
+    },
+    {
+      "slug": "のに",
+      "title": "のに",
+      "title_with_furigana": "のに",
+      "patterns": [
+        "Verb + のに"
+      ],
+      "variants": {
+        "standard": "Verb + のに",
+        "polite": null
+      }
+    },
+    {
+      "slug": "のはxの方だ",
+      "title": "のはXの方だ",
+      "title_with_furigana": "のは～の方（ほう）だ",
+      "patterns": [
+        "Phrase + のは + Noun + の方（ほう）だな-Adjective+ な + のは + Noun + の方（ほう）だNoun + な + のは + Noun + の方（ほう）だ",
+        "Phrase + のは + Noun + の方（ほう）ですな-Adjective+ な + のは + Noun + の方（ほう）ですNoun + な + のは + Noun + の方（ほう）です"
+      ],
+      "variants": {
+        "standard": "Phrase + のは + Noun + の方（ほう）だな-Adjective+ な + のは + Noun + の方（ほう）だNoun + な + のは + Noun + の方（ほう）だ",
+        "polite": "Phrase + のは + Noun + の方（ほう）ですな-Adjective+ な + のは + Noun + の方（ほう）ですNoun + な + のは + Noun + の方（ほう）です"
+      }
+    },
+    {
+      "slug": "の間に",
+      "title": "の間に",
+      "title_with_furigana": "の間（あいだ）に",
+      "patterns": [
+        "Verb + 間（あいだ）に［い］Adjective + 間（あいだ）に［な］Adjective + な + 間（あいだ）にNoun + の + 間（あいだ）に"
+      ],
+      "variants": {
+        "standard": "Verb + 間（あいだ）に［い］Adjective + 間（あいだ）に［な］Adjective + な + 間（あいだ）にNoun + の + 間（あいだ）に",
+        "polite": null
+      }
+    },
+    {
+      "slug": "はもちろん",
+      "title": "はもちろん",
+      "title_with_furigana": "はもちろん",
+      "patterns": [
+        "Noun (A) + はもちろん + Noun (B) + も(1)(1) さえ"
+      ],
+      "variants": {
+        "standard": "Noun (A) + はもちろん + Noun (B) + も(1)(1) さえ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "は言うまでもない1",
+      "title": "は言うまでもない ①",
+      "title_with_furigana": "は言（い）うまでもない ①",
+      "patterns": [
+        "Phrase + は + 言（い）うまでもないVerb + ということ(1)は + 言（い）うまでもない［い］Adjective + ということ(1)は + 言（い）うまでもない［な］Adjective + ということ(2)は + 言（い）うまでもないNoun + は + 言（い）うまでもない(1) こと、の、というの(2) というの、なこと、なの、",
+        "Phrase + は + 言（い）うまでもありませんVerb + ということ(1)は + 言（い）うまでもありません［い］Adjective + ということ(1)は + 言（い）うまでもありません［な］Adjective + ということ(2)は + 言（い）うまでもありませんNoun + は + 言（い）うまでもありません(1) こと、の、というの(2) というの、なこと、なの、"
+      ],
+      "variants": {
+        "standard": "Phrase + は + 言（い）うまでもないVerb + ということ(1)は + 言（い）うまでもない［い］Adjective + ということ(1)は + 言（い）うまでもない［な］Adjective + ということ(2)は + 言（い）うまでもないNoun + は + 言（い）うまでもない(1) こと、の、というの(2) というの、なこと、なの、",
+        "polite": "Phrase + は + 言（い）うまでもありませんVerb + ということ(1)は + 言（い）うまでもありません［い］Adjective + ということ(1)は + 言（い）うまでもありません［な］Adjective + ということ(2)は + 言（い）うまでもありませんNoun + は + 言（い）うまでもありません(1) こと、の、というの(2) というの、なこと、なの、"
+      }
+    },
+    {
+      "slug": "は-くらいです",
+      "title": "は～くらいです",
+      "title_with_furigana": "は～くらいです",
+      "patterns": [
+        "は + Verb + くらい (1) + だは + ［い］Adjective + くらい (1) + だは + ［な］Adjective + な + くらい (1) + だは + Noun + くらい (1) + だ(1) ぐらい",
+        "は + Verb + くらい (1) + ですは + ［い］Adjective + くらい (1) + ですは + ［な］Adjective + な + くらい (1) + ですは + Noun + くらい (1) + です(1) ぐらい"
+      ],
+      "variants": {
+        "standard": "は + Verb + くらい (1) + だは + ［い］Adjective + くらい (1) + だは + ［な］Adjective + な + くらい (1) + だは + Noun + くらい (1) + だ(1) ぐらい",
+        "polite": "は + Verb + くらい (1) + ですは + ［い］Adjective + くらい (1) + ですは + ［な］Adjective + な + くらい (1) + ですは + Noun + くらい (1) + です(1) ぐらい"
+      }
+    },
+    {
+      "slug": "ば-ほど",
+      "title": "ば〜ほど",
+      "title_with_furigana": "ば～程（ほど）",
+      "patterns": [
+        "（Verb［ば］）+ Verb ［る］(*) + ほど（［い］Adjective［ば］）+ ［い］Adjective(*) + ほど（［な］Adjective + なら（ば））+ ［な］Adjective(*) + な + ほど（［な］Adjective + であれば）+ ［な］Adjective(*) + である + ほど（Noun + なら（ば））+ Noun(*) + ほど（Noun + であれば）+ Noun(*) + である + ほど(*) The same Adjective, Verb or Noun has to be repeated"
+      ],
+      "variants": {
+        "standard": "（Verb［ば］）+ Verb ［る］(*) + ほど（［い］Adjective［ば］）+ ［い］Adjective(*) + ほど（［な］Adjective + なら（ば））+ ［な］Adjective(*) + な + ほど（［な］Adjective + であれば）+ ［な］Adjective(*) + である + ほど（Noun + なら（ば））+ Noun(*) + ほど（Noun + であれば）+ Noun(*) + である + ほど(*) The same Adjective, Verb or Noun has to be repeated",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ばいい",
+      "title": "ばいい",
+      "title_with_furigana": "ばいい",
+      "patterns": [
+        "Verb［ば］+ いい",
+        "Verb［ば］+ いい + です"
+      ],
+      "variants": {
+        "standard": "Verb［ば］+ いい",
+        "polite": "Verb［ば］+ いい + です"
+      }
+    },
+    {
+      "slug": "ばかり",
+      "title": "ばかり",
+      "title_with_furigana": "ばかり",
+      "patterns": [
+        "Verb［て］+ ばかりNoun + ばかり"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ ばかりNoun + ばかり",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ばかりだ",
+      "title": "ばかりだ",
+      "title_with_furigana": "ばかりだ",
+      "patterns": [
+        "Verb［る］+ ばかりだVerb［る］+ ばかりで + Phrase",
+        "Verb［る］+ ばかりですVerb［る］+ ばかりで + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ ばかりだVerb［る］+ ばかりで + Phrase",
+        "polite": "Verb［る］+ ばかりですVerb［る］+ ばかりで + Phrase"
+      }
+    },
+    {
+      "slug": "ばかりでなく",
+      "title": "ばかりでなく",
+      "title_with_furigana": "ばかりでなく",
+      "patterns": [
+        "Verb + ばかりではなく(1)［い］Adjective + ばかりではなく(1)［な］Adjective + な + ばかりではなく(1)Noun + ばかりではなく(1)(1) ばかりか"
+      ],
+      "variants": {
+        "standard": "Verb + ばかりではなく(1)［い］Adjective + ばかりではなく(1)［な］Adjective + な + ばかりではなく(1)Noun + ばかりではなく(1)(1) ばかりか",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ばかりに",
+      "title": "ばかりに",
+      "title_with_furigana": "ばかりに",
+      "patterns": [
+        "Verb［た］+ ばかりに［い］Adjective + ばかりに［な］Adjective + な(1) + ばかりにNoun + な(1) + ばかりに(1) である"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ ばかりに［い］Adjective + ばかりに［な］Adjective + な(1) + ばかりにNoun + な(1) + ばかりに(1) である",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ふりをする",
+      "title": "ふりをする",
+      "title_with_furigana": "振（ふ）りをする",
+      "patterns": [
+        "Verb［ている］(1) + ふりをする［い］Adjective + ふりをする［な］Adjective + な + ふりをするNoun + の + ふりをする(1) Verb［ない］、Verb［た］",
+        "Verb［ている］(1) + ふりをします［い］Adjective + ふりをします［な］Adjective + な + ふりをしますNoun + の + ふりをします(1) Verb［ない］、Verb［た］"
+      ],
+      "variants": {
+        "standard": "Verb［ている］(1) + ふりをする［い］Adjective + ふりをする［な］Adjective + な + ふりをするNoun + の + ふりをする(1) Verb［ない］、Verb［た］",
+        "polite": "Verb［ている］(1) + ふりをします［い］Adjective + ふりをします［な］Adjective + な + ふりをしますNoun + の + ふりをします(1) Verb［ない］、Verb［た］"
+      }
+    },
+    {
+      "slug": "べき",
+      "title": "べき",
+      "title_with_furigana": "べき",
+      "patterns": [
+        "Verb + べき + だVerb + べき + Noun［い］Adjective + くある + べき + だ［な］Adjective + である + べき + だNoun + である + べき + だExceptions:する ￫ す（る）べき",
+        "Verb + べき + ですVerb + べき + Noun［い］Adjective + くある + べき + です［な］Adjective + である + べき + ですNoun + である + べき + ですExceptions:する ￫ す（る）べき"
+      ],
+      "variants": {
+        "standard": "Verb + べき + だVerb + べき + Noun［い］Adjective + くある + べき + だ［な］Adjective + である + べき + だNoun + である + べき + だExceptions:する ￫ す（る）べき",
+        "polite": "Verb + べき + ですVerb + べき + Noun［い］Adjective + くある + べき + です［な］Adjective + である + べき + ですNoun + である + べき + ですExceptions:する ￫ す（る）べき"
+      }
+    },
+    {
+      "slug": "べきではない",
+      "title": "べきではない",
+      "title_with_furigana": "べきではない",
+      "patterns": [
+        "Verb + べき + ではないVerb + べき + じゃない［い］Adjective + くある + べき + ではない［い］Adjective + くある + べき + じゃない［な］Adjective + である + べき + ではない［な］Adjective + である + べき + じゃないNoun + である + べき + ではないNoun + である + べき + じゃない",
+        "Verb + べき + ではありませんVerb + べき + じゃありません［い］Adjective + くある + べき + ではありません［い］Adjective + くある + べき + じゃありません［な］Adjective + である + べき + ではありません［な］Adjective + である + べき + じゃありませんNoun + である + べき + ではありませんNoun + である + べき + じゃありません"
+      ],
+      "variants": {
+        "standard": "Verb + べき + ではないVerb + べき + じゃない［い］Adjective + くある + べき + ではない［い］Adjective + くある + べき + じゃない［な］Adjective + である + べき + ではない［な］Adjective + である + べき + じゃないNoun + である + べき + ではないNoun + である + べき + じゃない",
+        "polite": "Verb + べき + ではありませんVerb + べき + じゃありません［い］Adjective + くある + べき + ではありません［い］Adjective + くある + べき + じゃありません［な］Adjective + である + べき + ではありません［な］Adjective + である + べき + じゃありませんNoun + である + べき + ではありませんNoun + である + べき + じゃありません"
+      }
+    }
+  ]
+}

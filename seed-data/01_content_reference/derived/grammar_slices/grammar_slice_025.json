@@ -1,0 +1,317 @@
+{
+  "meta": {
+    "slice_index": 25,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "決して-ない",
+      "title": "決して〜ない",
+      "title_with_furigana": "決（けっ）して〜ない",
+      "patterns": [
+        "決（けっ）して + Verb［ない］決（けっ）して + ［い］Adjective［ない］決（けっ）して + ［な］Adjective + ではない(1)決（けっ）して + Noun + ではない(1)(1) じゃない"
+      ],
+      "variants": {
+        "standard": "決（けっ）して + Verb［ない］決（けっ）して + ［い］Adjective［ない］決（けっ）して + ［な］Adjective + ではない(1)決（けっ）して + Noun + ではない(1)(1) じゃない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "点",
+      "title": "点",
+      "title_with_furigana": "点（てん）",
+      "patterns": [
+        "Verb + 点（てん）(で)［い］Adjective + 点（てん）(で)［な］Adjective + な + 点（てん）(で)Noun + の + 点（てん）(で)Phrase + という + 点（てん）(で)"
+      ],
+      "variants": {
+        "standard": "Verb + 点（てん）(で)［い］Adjective + 点（てん）(で)［な］Adjective + な + 点（てん）(で)Noun + の + 点（てん）(で)Phrase + という + 点（てん）(で)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "的",
+      "title": "的",
+      "title_with_furigana": "的（てき）",
+      "patterns": [
+        "Noun + 的（てき） + にNoun + 的（てき） + な + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + 的（てき） + にNoun + 的（てき） + な + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "直ちに",
+      "title": "直ちに",
+      "title_with_furigana": "直（ただ）ちに",
+      "patterns": [
+        "直（ただ）ちに + Phrase"
+      ],
+      "variants": {
+        "standard": "直（ただ）ちに + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "第一",
+      "title": "第一",
+      "title_with_furigana": "第一（だいいち）",
+      "patterns": [
+        "第一（だいいち）に + Phrase第一（だいいち） + の + Nounだいいっ + Noun (Chapter)Phrase + 第一（だいいち） + だ",
+        "第一（だいいち）に + Phrase第一（だいいち） + の + Nounだいいっ + Noun (Chapter・Section)Phrase + 第一（だいいち） + です"
+      ],
+      "variants": {
+        "standard": "第一（だいいち）に + Phrase第一（だいいち） + の + Nounだいいっ + Noun (Chapter)Phrase + 第一（だいいち） + だ",
+        "polite": "第一（だいいち）に + Phrase第一（だいいち） + の + Nounだいいっ + Noun (Chapter・Section)Phrase + 第一（だいいち） + です"
+      }
+    },
+    {
+      "slug": "考えられない",
+      "title": "考えられない",
+      "title_with_furigana": "考（かんが）えられない",
+      "patterns": [
+        "Noun + など(1) + 考（かんが）えられないPhrase + ということは(2) + 考（かんが）えられない(1) なんて、は(2) ことは、など、なんて",
+        "Noun + など(1) + 考（かんが）えられませんPhrase + ということは(2) + 考（かんが）えられません(1) なんて、は(2) ことは、など、なんて"
+      ],
+      "variants": {
+        "standard": "Noun + など(1) + 考（かんが）えられないPhrase + ということは(2) + 考（かんが）えられない(1) なんて、は(2) ことは、など、なんて",
+        "polite": "Noun + など(1) + 考（かんが）えられませんPhrase + ということは(2) + 考（かんが）えられません(1) なんて、は(2) ことは、など、なんて"
+      }
+    },
+    {
+      "slug": "言うまでもない2",
+      "title": "言うまでもない ②",
+      "title_with_furigana": "言（い）うまでもない ②",
+      "patterns": [
+        "言（い）うまでもない + こと(1) + だが + Phrase(Phrase (A)) + 言（い）うまでもなく + Phrase (B)(Phrase (A)) + 言（い）うまでもない + が(2) + Phrase (B)(1) の(2) けれども、けれど、けども、けど"
+      ],
+      "variants": {
+        "standard": "言（い）うまでもない + こと(1) + だが + Phrase(Phrase (A)) + 言（い）うまでもなく + Phrase (B)(Phrase (A)) + 言（い）うまでもない + が(2) + Phrase (B)(1) の(2) けれども、けれど、けども、けど",
+        "polite": null
+      }
+    },
+    {
+      "slug": "込む1",
+      "title": "込む ①",
+      "title_with_furigana": "込（こ）む ①",
+      "patterns": [
+        "Verb［stem］ + 込（こ）む",
+        "Verb［stem］ + 込（こ）みます"
+      ],
+      "variants": {
+        "standard": "Verb［stem］ + 込（こ）む",
+        "polite": "Verb［stem］ + 込（こ）みます"
+      }
+    },
+    {
+      "slug": "込む2",
+      "title": "込む ②",
+      "title_with_furigana": "込（こ）む ②",
+      "patterns": [
+        "Verb［stem］+ 込（こ）む",
+        "Verb［stem］+ 込（こ）みます"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ 込（こ）む",
+        "polite": "Verb［stem］+ 込（こ）みます"
+      }
+    },
+    {
+      "slug": "連用形",
+      "title": "連用形",
+      "title_with_furigana": "連用形（れんようけい）",
+      "patterns": [
+        "Verb［stem］+ Phrase［い］Adjective［て］+ Phrase"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ Phrase［い］Adjective［て］+ Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "遂に",
+      "title": "遂に",
+      "title_with_furigana": "遂（つい）に",
+      "patterns": [
+        "ついに + Phrase"
+      ],
+      "variants": {
+        "standard": "ついに + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "関係がある",
+      "title": "関係がある",
+      "title_with_furigana": "関係（かんけい）がある",
+      "patterns": [
+        "Noun + に(1) + 関係（かんけい） + がある(2)Noun + に(1) + 関係（かんけい）+ が(3)ある(2) + Noun(1) と(2) ない(3) の、は"
+      ],
+      "variants": {
+        "standard": "Noun + に(1) + 関係（かんけい） + がある(2)Noun + に(1) + 関係（かんけい）+ が(3)ある(2) + Noun(1) と(2) ない(3) の、は",
+        "polite": null
+      }
+    },
+    {
+      "slug": "の姿",
+      "title": "～(の)姿",
+      "title_with_furigana": "の姿（すがた）",
+      "patterns": [
+        "Verb + 姿（すがた）Noun + （の） + 姿（すがた）"
+      ],
+      "variants": {
+        "standard": "Verb + 姿（すがた）Noun + （の） + 姿（すがた）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "かというと1",
+      "title": "～かというと ①",
+      "title_with_furigana": "かと言（い）うと ①",
+      "patterns": [
+        "どうして(1) + Phrase (A) + かというと(2) + Phrase (B) + からだ(3)Phrase (A)。どうして(1) + かというと(2) + Phrase (B) + からだ(3)どうして(1) + Verb + （の） + かというと(2)(1) なぜ(2) かといえば(3) のだ、ためだ",
+        "どうして(1) + Phrase (A) + かというと(2) + Phrase (B) + からです(3)Phrase (A)。どうして(1) + かというと(2) + Phrase (B) + からです(3)どうして(1) + Verb + （の） + かというと(2)(1) なぜ(2) かといえば(3) のです、ためです"
+      ],
+      "variants": {
+        "standard": "どうして(1) + Phrase (A) + かというと(2) + Phrase (B) + からだ(3)Phrase (A)。どうして(1) + かというと(2) + Phrase (B) + からだ(3)どうして(1) + Verb + （の） + かというと(2)(1) なぜ(2) かといえば(3) のだ、ためだ",
+        "polite": "どうして(1) + Phrase (A) + かというと(2) + Phrase (B) + からです(3)Phrase (A)。どうして(1) + かというと(2) + Phrase (B) + からです(3)どうして(1) + Verb + （の） + かというと(2)(1) なぜ(2) かといえば(3) のです、ためです"
+      }
+    },
+    {
+      "slug": "かというと2",
+      "title": "～かというと ②",
+      "title_with_furigana": "かと言（い）うと ②",
+      "patterns": [
+        "Question Word + (の(1)) + かというと(2)Question Word + Phrase + (の(1)) + かというと(2)(1) ん(2) かといえば"
+      ],
+      "variants": {
+        "standard": "Question Word + (の(1)) + かというと(2)Question Word + Phrase + (の(1)) + かというと(2)(1) ん(2) かといえば",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ずつ",
+      "title": "～ずつ",
+      "title_with_furigana": "ずつ",
+      "patterns": [
+        "1. Number + Counter + ずつ (Per/Each/At time)2. 少（すこ）し(1) + ずつ (Little by little) 3. いくらか + ずつ (Some … every)(1) ちょっと、わずか"
+      ],
+      "variants": {
+        "standard": "1. Number + Counter + ずつ (Per/Each/At time)2. 少（すこ）し(1) + ずつ (Little by little) 3. いくらか + ずつ (Some … every)(1) ちょっと、わずか",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ても-なくても",
+      "title": "～ても～なくても",
+      "title_with_furigana": "～ても～なくても",
+      "patterns": [
+        "Verb［ても］(A) + Verb［なくても］(A)"
+      ],
+      "variants": {
+        "standard": "Verb［ても］(A) + Verb［なくても］(A)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "というのは事実だ",
+      "title": "～というのは事実だ",
+      "title_with_furigana": "と言（い）うのは事実（じじつ）だ",
+      "patterns": [
+        "Phrase + (という) + のは事実（じじつ） + だ",
+        "Phrase + (という) + のは事実（じじつ） + です"
+      ],
+      "variants": {
+        "standard": "Phrase + (という) + のは事実（じじつ） + だ",
+        "polite": "Phrase + (という) + のは事実（じじつ） + です"
+      }
+    },
+    {
+      "slug": "は-で有名",
+      "title": "～は～で有名",
+      "title_with_furigana": "は～で有名（ゆうめい）",
+      "patterns": [
+        "Noun + は + Verb + こと(1) + で + 有名（ゆうめい）Noun + は + ［い］Adjective + こと(1) + で + 有名（ゆうめい）Noun + は + ［な］Adjective + な + こと(1) + で + 有名（ゆうめい）Noun + は + Noun + で + 有名（ゆうめい）(1) の"
+      ],
+      "variants": {
+        "standard": "Noun + は + Verb + こと(1) + で + 有名（ゆうめい）Noun + は + ［い］Adjective + こと(1) + で + 有名（ゆうめい）Noun + は + ［な］Adjective + な + こと(1) + で + 有名（ゆうめい）Noun + は + Noun + で + 有名（ゆうめい）(1) の",
+        "polite": null
+      }
+    },
+    {
+      "slug": "は-となっている",
+      "title": "～は～となっている",
+      "title_with_furigana": "は～となっている",
+      "patterns": [
+        "［な］Adjective + となっているNoun + となっている",
+        "［な］Adjective + となっていますNoun + となっています"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + となっているNoun + となっている",
+        "polite": "［な］Adjective + となっていますNoun + となっています"
+      }
+    },
+    {
+      "slug": "causative-passive",
+      "title": "Causative-Passive",
+      "title_with_furigana": "させられる (Causative-Passive)",
+      "patterns": [
+        "Examples:［る1］Verb ￫ 見（み）る + させられる［す］Verb ￫ 話（はな）す + させられる［る5］Verb ￫ 座（すわ）る + らせられる座（すわ）る + らされる［う］Verb ￫ 歌（うた）う + わせられる歌（うた）う + 歌（うた）わされる［く］Verb ￫ 歩（ある）く + かせられる歩（ある）く + 歩（ある）かされる［つ］Verb ￫ 打（う）つ + たせられる打（う）つ + 打（う）たされる［ぬ］Verb ￫ 死（し）ぬ + なせられる死（し）ぬ + 死（し）なされる［ぶ］Verb ￫ 飛（と）ぶ + ばせられる飛（と）ぶ + 飛（と）ばされる ［む］Verb ￫ 休（やす）む + ませられる 休（やす）む + 休（やす）まされる［ぐ］Verb ￫ 泳（およ）ぐ + がせられる泳（およ）ぐ + 泳（およ）がされるExceptions: する ￫ させられる くる ￫ こさせられる",
+        "Examples:［る1］Verb ￫ 見（み）る + させられます［す］Verb ￫ 話（はな）す + させられます［る5］Verb ￫ 座（すわ）る + らせられます座（すわ）る + らされます［う］Verb ￫ 歌（うた）う + わせられます歌（うた）う + 歌（うた）わされます［く］Verb ￫ 歩（ある）く + かせられます歩（ある）く + 歩（ある）かされます［つ］Verb ￫ 打（う）つ + たせられます打（う）つ + 打（う）たされます［ぬ］Verb ￫ 死（し）ぬ + なせられます死（し）ぬ + 死（し）なされます［ぶ］Verb ￫ 飛（と）ぶ + ばせられます飛（と）ぶ + 飛（と）ばされます ［む］Verb ￫ 休（やす）む + ませられます 休（やす）む + 休（やす）まされます［ぐ］Verb ￫ 泳（およ）ぐ + がせられます泳（およ）ぐ + 泳（およ）がされますExceptions: する ￫ させられます くる ￫ こさせられます"
+      ],
+      "variants": {
+        "standard": "Examples:［る1］Verb ￫ 見（み）る + させられる［す］Verb ￫ 話（はな）す + させられる［る5］Verb ￫ 座（すわ）る + らせられる座（すわ）る + らされる［う］Verb ￫ 歌（うた）う + わせられる歌（うた）う + 歌（うた）わされる［く］Verb ￫ 歩（ある）く + かせられる歩（ある）く + 歩（ある）かされる［つ］Verb ￫ 打（う）つ + たせられる打（う）つ + 打（う）たされる［ぬ］Verb ￫ 死（し）ぬ + なせられる死（し）ぬ + 死（し）なされる［ぶ］Verb ￫ 飛（と）ぶ + ばせられる飛（と）ぶ + 飛（と）ばされる ［む］Verb ￫ 休（やす）む + ませられる 休（やす）む + 休（やす）まされる［ぐ］Verb ￫ 泳（およ）ぐ + がせられる泳（およ）ぐ + 泳（およ）がされるExceptions: する ￫ させられる くる ￫ こさせられる",
+        "polite": "Examples:［る1］Verb ￫ 見（み）る + させられます［す］Verb ￫ 話（はな）す + させられます［る5］Verb ￫ 座（すわ）る + らせられます座（すわ）る + らされます［う］Verb ￫ 歌（うた）う + わせられます歌（うた）う + 歌（うた）わされます［く］Verb ￫ 歩（ある）く + かせられます歩（ある）く + 歩（ある）かされます［つ］Verb ￫ 打（う）つ + たせられます打（う）つ + 打（う）たされます［ぬ］Verb ￫ 死（し）ぬ + なせられます死（し）ぬ + 死（し）なされます［ぶ］Verb ￫ 飛（と）ぶ + ばせられます飛（と）ぶ + 飛（と）ばされます ［む］Verb ￫ 休（やす）む + ませられます 休（やす）む + 休（やす）まされます［ぐ］Verb ￫ 泳（およ）ぐ + がせられます泳（およ）ぐ + 泳（およ）がされますExceptions: する ￫ させられます くる ￫ こさせられます"
+      }
+    },
+    {
+      "slug": "number-しか-ない",
+      "title": "Number + しか〜ない",
+      "title_with_furigana": "(Number) + しか〜ない",
+      "patterns": [
+        "Number + しか + Verb［ない］"
+      ],
+      "variants": {
+        "standard": "Number + しか + Verb［ない］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "number-も",
+      "title": "Number + も",
+      "title_with_furigana": "Number + も",
+      "patterns": [
+        "Number + Counter + も"
+      ],
+      "variants": {
+        "standard": "Number + Counter + も",
+        "polite": null
+      }
+    },
+    {
+      "slug": "number-amount-は",
+      "title": "Number/Amount + は",
+      "title_with_furigana": "(Amount) + は",
+      "patterns": [
+        "Number/Amount + Counter + （くらい(1)） + はNoun + くらい(1) + は(1) ぐらい"
+      ],
+      "variants": {
+        "standard": "Number/Amount + Counter + （くらい(1)） + はNoun + くらい(1) + は(1) ぐらい",
+        "polite": null
+      }
+    },
+    {
+      "slug": "question-phrase-か",
+      "title": "Question-phrase + か",
+      "title_with_furigana": "(Question-Phrase) + か",
+      "patterns": [
+        "Question Word + か + わかる(1)(1) 覚（おぼ）える、決（き）める、知（し）っている and so on"
+      ],
+      "variants": {
+        "standard": "Question Word + か + わかる(1)(1) 覚（おぼ）える、決（き）める、知（し）っている and so on",
+        "polite": null
+      }
+    }
+  ]
+}

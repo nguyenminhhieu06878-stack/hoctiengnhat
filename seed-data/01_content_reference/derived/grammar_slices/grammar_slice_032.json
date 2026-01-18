@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "slice_index": 32,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "ように-てほしい",
+      "title": "ように～てほしい",
+      "title_with_furigana": "様（よう）に～て欲（ほ）しい",
+      "patterns": [
+        "Verb + ように + Verb［て］ + ほしいNoun + のように + Verb［て］ + ほしい",
+        "Verb + ように + Verb［て］ + ほしい + ですNoun + のように + Verb［て］ + ほしい + です"
+      ],
+      "variants": {
+        "standard": "Verb + ように + Verb［て］ + ほしいNoun + のように + Verb［て］ + ほしい",
+        "polite": "Verb + ように + Verb［て］ + ほしい + ですNoun + のように + Verb［て］ + ほしい + です"
+      }
+    },
+    {
+      "slug": "よていだ",
+      "title": "よていだ",
+      "title_with_furigana": "予定（よてい）だ",
+      "patterns": [
+        "Verb + 予定 + だNoun + の + 予定 + だ",
+        "Verb + 予定 + ですNoun + の + 予定 + です"
+      ],
+      "variants": {
+        "standard": "Verb + 予定 + だNoun + の + 予定 + だ",
+        "polite": "Verb + 予定 + ですNoun + の + 予定 + です"
+      }
+    },
+    {
+      "slug": "より",
+      "title": "より",
+      "title_with_furigana": "より",
+      "patterns": [
+        "Verb + より + AdjectiveNoun + より + Adjective"
+      ],
+      "variants": {
+        "standard": "Verb + より + AdjectiveNoun + より + Adjective",
+        "polite": null
+      }
+    },
+    {
+      "slug": "らしい1",
+      "title": "らしい ①",
+      "title_with_furigana": "らしい ①",
+      "patterns": [
+        "Verb + らしい［い］Adjective + らしい［な］Adjective + らしいNoun + らしい",
+        "Verb + らしい + です［い］Adjective + らしい + です［な］Adjective + らしい + ですNoun + らしい + です"
+      ],
+      "variants": {
+        "standard": "Verb + らしい［い］Adjective + らしい［な］Adjective + らしいNoun + らしい",
+        "polite": "Verb + らしい + です［い］Adjective + らしい + です［な］Adjective + らしい + ですNoun + らしい + です"
+      }
+    },
+    {
+      "slug": "らしい2",
+      "title": "らしい ②",
+      "title_with_furigana": "らしい ②",
+      "patterns": [
+        "Noun + らしい。Noun + らしく + PhraseNoun + らしい + Noun",
+        "Noun + らしい + です。Noun + らしく + PhraseNoun + らしい + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + らしい。Noun + らしく + PhraseNoun + らしい + Noun",
+        "polite": "Noun + らしい + です。Noun + らしく + PhraseNoun + らしい + Noun"
+      }
+    },
+    {
+      "slug": "るところだ",
+      "title": "るところだ",
+      "title_with_furigana": "～る所（ところ）だ",
+      "patterns": [
+        "Verb［る］ + ところ + だ",
+        "Verb［る］ + ところ + です"
+      ],
+      "variants": {
+        "standard": "Verb［る］ + ところ + だ",
+        "polite": "Verb［る］ + ところ + です"
+      }
+    },
+    {
+      "slug": "Verb[potential]",
+      "title": "れる・られる (Potential)",
+      "title_with_furigana": "れる・られる (Potential)",
+      "patterns": [
+        "Examples:［る1］Verb ￫ 見（み）る + られる(1)［る5］Verb ￫ 座（すわ）る + れる［う］Verb ￫ 歌（うた）う + える［く］Verb ￫ 歩（ある）く + ける［す］Verb ￫ 話（はな）す + せる［つ］Verb ￫ 打（う）つ + てる［ぬ］Verb ￫ 死（し）ぬ + ねる［ぶ］Verb ￫ 飛（と）ぶ + べる ［む］Verb ￫ 休（やす）む + める［ぐ］Verb ￫ 泳（およ）ぐ + げるExceptions:する ￫ できる来（く）る ￫ こられる(1) 見（み）れる、ら抜（ぬ）き言葉（ことば） (casual). Some may consider it not grammatical.",
+        "Examples:［る1］Verb ￫ 見（み）る + られます(1)［る5］Verb ￫ 座（すわ）る + れます［う］Verb ￫ 歌（うた）う + えます［く］Verb ￫ 歩（ある）く + けます［す］Verb ￫ 話（はな）す + せます［つ］Verb ￫ 打（う）つ + てます［ぬ］Verb ￫ 死（し）ぬ + ねます［ぶ］Verb ￫ 飛（と）ぶ + べます ［む］Verb ￫ 休（やす）む + めます［ぐ］Verb ￫ 泳（およ）ぐ + げますExceptions:する ￫ できます来（く）る ￫ こられます(1) 見（み）れます、ら抜（ぬ）き言葉（ことば） (casual). Some may consider it not grammatical."
+      ],
+      "variants": {
+        "standard": "Examples:［る1］Verb ￫ 見（み）る + られる(1)［る5］Verb ￫ 座（すわ）る + れる［う］Verb ￫ 歌（うた）う + える［く］Verb ￫ 歩（ある）く + ける［す］Verb ￫ 話（はな）す + せる［つ］Verb ￫ 打（う）つ + てる［ぬ］Verb ￫ 死（し）ぬ + ねる［ぶ］Verb ￫ 飛（と）ぶ + べる ［む］Verb ￫ 休（やす）む + める［ぐ］Verb ￫ 泳（およ）ぐ + げるExceptions:する ￫ できる来（く）る ￫ こられる(1) 見（み）れる、ら抜（ぬ）き言葉（ことば） (casual). Some may consider it not grammatical.",
+        "polite": "Examples:［る1］Verb ￫ 見（み）る + られます(1)［る5］Verb ￫ 座（すわ）る + れます［う］Verb ￫ 歌（うた）う + えます［く］Verb ￫ 歩（ある）く + けます［す］Verb ￫ 話（はな）す + せます［つ］Verb ￫ 打（う）つ + てます［ぬ］Verb ￫ 死（し）ぬ + ねます［ぶ］Verb ￫ 飛（と）ぶ + べます ［む］Verb ￫ 休（やす）む + めます［ぐ］Verb ￫ 泳（およ）ぐ + げますExceptions:する ￫ できます来（く）る ￫ こられます(1) 見（み）れます、ら抜（ぬ）き言葉（ことば） (casual). Some may consider it not grammatical."
+      }
+    },
+    {
+      "slug": "んだけど-んですが",
+      "title": "んだけど・んですが",
+      "title_with_furigana": "んだけど",
+      "patterns": [
+        "Phrase (A) + のだ(1) + が(2) + Phrase (B) (1) んだ (2) けれども、けれど、けども、けど",
+        "Phrase (A) + のです(1) + が(2) + Phrase (B) (1) んです (2) けれども、けれど、けども、けど"
+      ],
+      "variants": {
+        "standard": "Phrase (A) + のだ(1) + が(2) + Phrase (B) (1) んだ (2) けれども、けれど、けども、けど",
+        "polite": "Phrase (A) + のです(1) + が(2) + Phrase (B) (1) んです (2) けれども、けれど、けども、けど"
+      }
+    },
+    {
+      "slug": "transitive-intransitive-verbs",
+      "title": "他動詞・自動詞",
+      "title_with_furigana": "他動詞（たどうし）・自動詞（じどうし）",
+      "patterns": [
+        "Transitive・Intransitiveを落（お）とす・が落（お）ちるTo drop・To fallをつける・がつくTo attach・To be attachedを見（み）つける・が見（み）つかるTo find・To be foundを下（さ）げる・が下（さ）がるTo lower・To be lowered",
+        "Transitive・Intransitiveを落（お）とします・が落（お）ちますTo drop・To fallをつけます・がつきますTo attach・To be attachedを見（み）つけます・が見（み）つかりますTo find・To be foundを下（さ）げます・が下（さ）がりますTo lower・To be lowered"
+      ],
+      "variants": {
+        "standard": "Transitive・Intransitiveを落（お）とす・が落（お）ちるTo drop・To fallをつける・がつくTo attach・To be attachedを見（み）つける・が見（み）つかるTo find・To be foundを下（さ）げる・が下（さ）がるTo lower・To be lowered",
+        "polite": "Transitive・Intransitiveを落（お）とします・が落（お）ちますTo drop・To fallをつけます・がつきますTo attach・To be attachedを見（み）つけます・が見（み）つかりますTo find・To be foundを下（さ）げます・が下（さ）がりますTo lower・To be lowered"
+      }
+    },
+    {
+      "slug": "以上1",
+      "title": "以上 ①",
+      "title_with_furigana": "以上（いじょう） ①",
+      "patterns": [
+        "Noun + Amount + 以上（いじょう）それ(1) + 以上（いじょう）(1) これ、あれ"
+      ],
+      "variants": {
+        "standard": "Noun + Amount + 以上（いじょう）それ(1) + 以上（いじょう）(1) これ、あれ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "化する",
+      "title": "化する",
+      "title_with_furigana": "化（か）する",
+      "patterns": [
+        "Noun + 化（か）(する)Noun + 化（か） + する(1) + Noun(1) した、の"
+      ],
+      "variants": {
+        "standard": "Noun + 化（か）(する)Noun + 化（か） + する(1) + Noun(1) した、の",
+        "polite": null
+      }
+    },
+    {
+      "slug": "各",
+      "title": "各",
+      "title_with_furigana": "各（かく）",
+      "patterns": [
+        "各（かく） + Noun"
+      ],
+      "variants": {
+        "standard": "各（かく） + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "命令形",
+      "title": "命令形",
+      "title_with_furigana": "命令形（めいれいけい）",
+      "patterns": [
+        "Examples:［る1］Verb ￫ 見（み）る + ろ(1)［る5］Verb ￫ 座（すわ）る + れ［う］Verb ￫ 歌（うた）う + え［く］Verb ￫ 歩（ある）く + け［す］Verb ￫ 話（はな）す + せ［つ］Verb ￫ 打（う）つ + て［ぬ］Verb ￫ 死（し）ぬ + ね［ぶ］Verb ￫ 飛（と）ぶ + べ［む］Verb ￫ 休（やす）む + め［ぐ］Verb ￫ 泳（およ）ぐ + げExceptions:する ￫ しろ2くる ￫ こいくれる ￫ くれ(1) よ(2) せよ"
+      ],
+      "variants": {
+        "standard": "Examples:［る1］Verb ￫ 見（み）る + ろ(1)［る5］Verb ￫ 座（すわ）る + れ［う］Verb ￫ 歌（うた）う + え［く］Verb ￫ 歩（ある）く + け［す］Verb ￫ 話（はな）す + せ［つ］Verb ￫ 打（う）つ + て［ぬ］Verb ￫ 死（し）ぬ + ね［ぶ］Verb ￫ 飛（と）ぶ + べ［む］Verb ￫ 休（やす）む + め［ぐ］Verb ￫ 泳（およ）ぐ + げExceptions:する ￫ しろ2くる ￫ こいくれる ￫ くれ(1) よ(2) せよ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "真(っ)",
+      "title": "真(っ)",
+      "title_with_furigana": "真（ま）っ",
+      "patterns": [
+        "真ま(っ) + ［い］Adjective［い］真ま(っ) + Noun真まん + ま(*)・な(*):真まん中（なか）、真まん前（まえ）、真まん丸（まる）真まっ + か(*)・さ(*)・しゃ(*):真まっ黄色（きいろ）、真まっ白（しろ）、真まっ先（さき）、真まっ正直（しょうじき）真まっ + は(*)(**):真まっ平ぴら、真まっ裸ぱだかExceptions:青あおい ￫ 真まっ青さお赤あかい ￫ 真まっ赤か(*) column in the kana chart(**) H sound becomes P sound"
+      ],
+      "variants": {
+        "standard": "真ま(っ) + ［い］Adjective［い］真ま(っ) + Noun真まん + ま(*)・な(*):真まん中（なか）、真まん前（まえ）、真まん丸（まる）真まっ + か(*)・さ(*)・しゃ(*):真まっ黄色（きいろ）、真まっ白（しろ）、真まっ先（さき）、真まっ正直（しょうじき）真まっ + は(*)(**):真まっ平ぴら、真まっ裸ぱだかExceptions:青あおい ￫ 真まっ青さお赤あかい ￫ 真まっ赤か(*) column in the kana chart(**) H sound becomes P sound",
+        "polite": null
+      }
+    },
+    {
+      "slug": "聞こえる",
+      "title": "聞こえる",
+      "title_with_furigana": "聞（き）こえる",
+      "patterns": [
+        "Noun + が + 聞（き）こえる［い］Adjective［く］+ 聞（き）こえる［な］Adjective + に + 聞（き）こえるNoun + に + 聞（き）こえる",
+        "Noun + が + 聞（き）こえます［い］Adjective［く］+ 聞（き）こえます［な］Adjective + に + 聞（き）こえますNoun + に + 聞（き）こえます"
+      ],
+      "variants": {
+        "standard": "Noun + が + 聞（き）こえる［い］Adjective［く］+ 聞（き）こえる［な］Adjective + に + 聞（き）こえるNoun + に + 聞（き）こえる",
+        "polite": "Noun + が + 聞（き）こえます［い］Adjective［く］+ 聞（き）こえます［な］Adjective + に + 聞（き）こえますNoun + に + 聞（き）こえます"
+      }
+    },
+    {
+      "slug": "見える",
+      "title": "見える",
+      "title_with_furigana": "見（み）える",
+      "patterns": [
+        "Noun + が + 見（み）える",
+        "Noun + が + 見（み）えます"
+      ],
+      "variants": {
+        "standard": "Noun + が + 見（み）える",
+        "polite": "Noun + が + 見（み）えます"
+      }
+    },
+    {
+      "slug": "風",
+      "title": "風",
+      "title_with_furigana": "風（ふう）",
+      "patterns": [
+        "Noun + 風（ふう）Noun + 風（ふう） + （の） + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + 風（ふう）Noun + 風（ふう） + （の） + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ない-はない",
+      "title": "～ない～はない",
+      "title_with_furigana": "ない～はない",
+      "patterns": [
+        "Verb［ない］+ Noun + は + ない［い］Adjective［ない］+ Noun + は + Verb［ない］［な］Adjective + じゃない(1) + Noun + は + Verb［ない］(1) ではない"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ Noun + は + ない［い］Adjective［ない］+ Noun + は + Verb［ない］［な］Adjective + じゃない(1) + Noun + は + Verb［ない］(1) ではない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にする-くする",
+      "title": "～にする・～くする",
+      "title_with_furigana": "にする・くする",
+      "patterns": [
+        "［な］Adjective + に + する［い］Adjective［く］+ するNoun + に + する",
+        "［な］Adjective + に + します［い］Adjective［く］+ しますNoun + に + します"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + に + する［い］Adjective［く］+ するNoun + に + する",
+        "polite": "［な］Adjective + に + します［い］Adjective［く］+ しますNoun + に + します"
+      }
+    },
+    {
+      "slug": "のだろうか",
+      "title": "～のだろうか",
+      "title_with_furigana": "のだろうか",
+      "patterns": [
+        "Verb +（の(1)）+ だろうか［い］Adjective +（の(1)）+ だろうか［な］Adjective +（な + の(1)）+ だろうかNoun +（な + の(1)）+ だろうか(1) ん",
+        "Verb +（の(1)）+ でしょうか［い］Adjective +（の(1)）+ でしょうか［な］Adjective +（な + の(1)）+ でしょうかNoun +（な + の(1)）+ でしょうか(1) ん"
+      ],
+      "variants": {
+        "standard": "Verb +（の(1)）+ だろうか［い］Adjective +（の(1)）+ だろうか［な］Adjective +（な + の(1)）+ だろうかNoun +（な + の(1)）+ だろうか(1) ん",
+        "polite": "Verb +（の(1)）+ でしょうか［い］Adjective +（の(1)）+ でしょうか［な］Adjective +（な + の(1)）+ でしょうかNoun +（な + の(1)）+ でしょうか(1) ん"
+      }
+    },
+    {
+      "slug": "は-の一つだ",
+      "title": "～は～の一つだ",
+      "title_with_furigana": "は～の一（ひと）つだ",
+      "patterns": [
+        "Noun (A) + は + (Category) Noun (B) + の一つ + だ",
+        "Noun (A) + は + (Category) Noun (B) + の一つ + です"
+      ],
+      "variants": {
+        "standard": "Noun (A) + は + (Category) Noun (B) + の一つ + だ",
+        "polite": "Noun (A) + は + (Category) Noun (B) + の一つ + です"
+      }
+    },
+    {
+      "slug": "ら",
+      "title": "～ら",
+      "title_with_furigana": "等（ら）",
+      "patterns": [
+        "Pronoun + ら"
+      ],
+      "variants": {
+        "standard": "Pronoun + ら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "代",
+      "title": "～代",
+      "title_with_furigana": "代（だい）",
+      "patterns": [
+        "Decade of age + 代だいDecade + 年代ねんだい"
+      ],
+      "variants": {
+        "standard": "Decade of age + 代だいDecade + 年代ねんだい",
+        "polite": null
+      }
+    },
+    {
+      "slug": "adjective-て-b",
+      "title": "Adjective + て + B",
+      "title_with_furigana": "～て (Qualities and States)",
+      "patterns": [
+        "［い］Adjective［い］ + く + て［な］Adjective + で + PhraseNoun + で + Phrase"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［い］ + く + て［な］Adjective + で + PhraseNoun + で + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "adjective-て-noun-で",
+      "title": "Adjective + て・Noun + で",
+      "title_with_furigana": "～て (Adjectives and Nouns)",
+      "patterns": [
+        "［い］Adjective［い］ + く + ておもしろい + く + て新（あたら）しい + く + て［な］Adjective + でしずか + で好（す）き + でNoun + で先生（せんせい） + で仕事（しごと）+ でExceptions: いい→よくて"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［い］ + く + ておもしろい + く + て新（あたら）しい + く + て［な］Adjective + でしずか + で好（す）き + でNoun + で先生（せんせい） + で仕事（しごと）+ でExceptions: いい→よくて",
+        "polite": null
+      }
+    }
+  ]
+}

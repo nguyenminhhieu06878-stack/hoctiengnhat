@@ -1,0 +1,475 @@
+{
+  "meta": {
+    "tagged_at": "2026-01-17T11:18:31Z",
+    "llm_model": "gpt-4o-mini",
+    "schema_version": "grammar_tags_v5",
+    "slice_index": 35,
+    "items_processed": 25,
+    "items_tagged": 25,
+    "batch_mode": true
+  },
+  "data": [
+    {
+      "slug": "たい",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "potential"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "emotion",
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "たくさん",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "たことがある",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "ta_form",
+          "potential"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "たほうがいい",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "ta_form",
+          "conditional"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "たり-たりする",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "ta_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "continuation"
+        ],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    },
+    {
+      "slug": "だ",
+      "tags": {
+        "grammar_type": [
+          "auxiliary_verb"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "だけ",
+      "tags": {
+        "grammar_type": [
+          "set_phrase"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "emphasis"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "だった-でした",
+      "tags": {
+        "grammar_type": [
+          "auxiliary_verb"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "だろう",
+      "tags": {
+        "grammar_type": [
+          "auxiliary_verb"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "opinion"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "って",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "つもりだ",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "dictionary"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "ている1",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "progressive"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ている2",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "progressive"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "ている3",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "progressive"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "てから",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [
+          "time_relation"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "てください",
+      "tags": {
+        "grammar_type": [
+          "structure_pattern"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "てはいけない",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "te_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "prohibition"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "てもいい",
+      "tags": {
+        "grammar_type": [
+          "verb_conjugation"
+        ],
+        "particles": [],
+        "verb_form": [
+          "te_form"
+        ],
+        "politeness": [
+          "both"
+        ],
+        "function": [
+          "permission"
+        ],
+        "complexity": [
+          "intermediate"
+        ]
+      }
+    },
+    {
+      "slug": "で-by",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "de"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "で",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "de"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "でしょう",
+      "tags": {
+        "grammar_type": [
+          "auxiliary_verb"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "です",
+      "tags": {
+        "grammar_type": [
+          "auxiliary_verb"
+        ],
+        "particles": [],
+        "verb_form": [],
+        "politeness": [
+          "polite"
+        ],
+        "function": [
+          "state"
+        ],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "と-and",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "と-with",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": [
+          "basic"
+        ]
+      }
+    },
+    {
+      "slug": "と",
+      "tags": {
+        "grammar_type": [
+          "particle"
+        ],
+        "particles": [
+          "to"
+        ],
+        "verb_form": [],
+        "politeness": [],
+        "function": [],
+        "complexity": [
+          "advanced"
+        ]
+      }
+    }
+  ]
+}

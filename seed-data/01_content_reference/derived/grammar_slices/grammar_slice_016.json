@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "slice_index": 16,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "手前",
+      "title": "手前",
+      "title_with_furigana": "手前（てまえ）",
+      "patterns": [
+        "Verb + 手前（てまえ）Noun + の + 手前（てまえ）"
+      ],
+      "variants": {
+        "standard": "Verb + 手前（てまえ）Noun + の + 手前（てまえ）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "抜きで",
+      "title": "抜きで",
+      "title_with_furigana": "抜（ぬ）きで",
+      "patterns": [
+        "Noun + 抜（ぬ）きで(は)Noun + 抜（ぬ）きに(は)Noun + を + 抜（ぬ）きにして(は)Noun + は + 抜（ぬ）きとして(は)Noun + 抜（ぬ）き + の + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + 抜（ぬ）きで(は)Noun + 抜（ぬ）きに(は)Noun + を + 抜（ぬ）きにして(は)Noun + は + 抜（ぬ）きとして(は)Noun + 抜（ぬ）き + の + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "抜く",
+      "title": "抜く",
+      "title_with_furigana": "抜（ぬ）く",
+      "patterns": [
+        "Verb［stem］+ ぬく",
+        "Verb［stem］+ ぬきます"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ ぬく",
+        "polite": "Verb［stem］+ ぬきます"
+      }
+    },
+    {
+      "slug": "さらに",
+      "title": "更に",
+      "title_with_furigana": "更（さら）に",
+      "patterns": [
+        "さらに + Phrase"
+      ],
+      "variants": {
+        "standard": "さらに + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "未だに",
+      "title": "未だに",
+      "title_with_furigana": "未（いま）だに",
+      "patterns": [
+        "未（いま）だに + … + Verb［る］未（いま）だに + … + Verb［ない］"
+      ],
+      "variants": {
+        "standard": "未（いま）だに + … + Verb［る］未（いま）だに + … + Verb［ない］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "次第だ-次第で",
+      "title": "次第だ・次第で",
+      "title_with_furigana": "次第（しだい）だ",
+      "patterns": [
+        "Noun + 次第（しだい） + だNoun + 次第（しだい）で",
+        "Noun + 次第（しだい） + ですNoun + 次第（しだい）で"
+      ],
+      "variants": {
+        "standard": "Noun + 次第（しだい） + だNoun + 次第（しだい）で",
+        "polite": "Noun + 次第（しだい） + ですNoun + 次第（しだい）で"
+      }
+    },
+    {
+      "slug": "次第に",
+      "title": "次第に",
+      "title_with_furigana": "次第（しだい）に",
+      "patterns": [
+        "次第（しだい）に + Phrase"
+      ],
+      "variants": {
+        "standard": "次第（しだい）に + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "気",
+      "title": "気",
+      "title_with_furigana": "気（き）",
+      "patterns": [
+        "Verb + 気（き）"
+      ],
+      "variants": {
+        "standard": "Verb + 気（き）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "活かす",
+      "title": "活かす",
+      "title_with_furigana": "活（い）かす",
+      "patterns": [
+        "Noun + を + 活（い）かす(1)Noun + を + 活（い）かした(2) + Noun(1) 生（い）かす(2) 生（い）かした",
+        "Noun + を + 活（い）かします(1)Noun + を + 活（い）かした(2) + Noun(1) 生（い）かす(2) 生（い）かした"
+      ],
+      "variants": {
+        "standard": "Noun + を + 活（い）かす(1)Noun + を + 活（い）かした(2) + Noun(1) 生（い）かす(2) 生（い）かした",
+        "polite": "Noun + を + 活（い）かします(1)Noun + を + 活（い）かした(2) + Noun(1) 生（い）かす(2) 生（い）かした"
+      }
+    },
+    {
+      "slug": "甲斐がある",
+      "title": "甲斐がある",
+      "title_with_furigana": "甲斐（かい）がある",
+      "patterns": [
+        "Verb［た］(1) + 甲斐（かい） + がある(2)Verb［stem］+ がい + がある(2)Noun + の + 甲斐（かい） + がある(2)(1) Verb［る］, Less common(2) ない",
+        "Verb［た］(1) + 甲斐（かい） + があります(2)Verb［stem］+ がい + があります(2)Noun + の + 甲斐（かい） + があります(2)(1) Verb［る］, Less common(2) ありません"
+      ],
+      "variants": {
+        "standard": "Verb［た］(1) + 甲斐（かい） + がある(2)Verb［stem］+ がい + がある(2)Noun + の + 甲斐（かい） + がある(2)(1) Verb［る］, Less common(2) ない",
+        "polite": "Verb［た］(1) + 甲斐（かい） + があります(2)Verb［stem］+ がい + があります(2)Noun + の + 甲斐（かい） + があります(2)(1) Verb［る］, Less common(2) ありません"
+      }
+    },
+    {
+      "slug": "確かに",
+      "title": "確かに",
+      "title_with_furigana": "確（たし）かに",
+      "patterns": [
+        "確（たし）かに + Phrase"
+      ],
+      "variants": {
+        "standard": "確（たし）かに + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "精々",
+      "title": "精々",
+      "title_with_furigana": "精々（せいぜい）",
+      "patterns": [
+        "せいぜい + Phrase"
+      ],
+      "variants": {
+        "standard": "せいぜい + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "結果・の結果",
+      "title": "結果・の結果",
+      "title_with_furigana": "結果（けっか）",
+      "patterns": [
+        "Verb［た］+ 結果（けっか） + PhraseNoun + の + 結果（けっか） + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ 結果（けっか） + PhraseNoun + の + 結果（けっか） + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "要するに",
+      "title": "要するに",
+      "title_with_furigana": "要（よう）するに",
+      "patterns": [
+        "要（よう）するに + Phrase"
+      ],
+      "variants": {
+        "standard": "要（よう）するに + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "逆に",
+      "title": "逆に",
+      "title_with_furigana": "逆（ぎゃく）に",
+      "patterns": [
+        "Phrase (A) + 逆（ぎゃく）に + Phrase (B)"
+      ],
+      "variants": {
+        "standard": "Phrase (A) + 逆（ぎゃく）に + Phrase (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "途中に・途中で",
+      "title": "途中に・途中で",
+      "title_with_furigana": "途中（とちゅう）に",
+      "patterns": [
+        "Verb［る］+ 途中（とちゅう） + で(1)Noun + の + 途中（とちゅう） + で(1)(1) に"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ 途中（とちゅう） + で(1)Noun + の + 途中（とちゅう） + で(1)(1) に",
+        "polite": null
+      }
+    },
+    {
+      "slug": "限り",
+      "title": "限り",
+      "title_with_furigana": "限（かぎ）り",
+      "patterns": [
+        "Verb［る］(1) + 限（かぎ）り + PhraseVerb［ない］+ 限（かぎ）り + PhraseVerb［ている］+ 限（かぎ）り + PhraseNoun + である + 限（かぎ）り(1) Verb［た］"
+      ],
+      "variants": {
+        "standard": "Verb［る］(1) + 限（かぎ）り + PhraseVerb［ない］+ 限（かぎ）り + PhraseVerb［ている］+ 限（かぎ）り + PhraseNoun + である + 限（かぎ）り(1) Verb［た］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "陸に-ない",
+      "title": "陸に～ない",
+      "title_with_furigana": "陸（ろく）に～ない",
+      "patterns": [
+        "ろくに + (Negative) Phrase"
+      ],
+      "variants": {
+        "standard": "ろくに + (Negative) Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "際に",
+      "title": "際に",
+      "title_with_furigana": "際（さい）に",
+      "patterns": [
+        "Verb［た］+ 際（さい）(に)(1)Noun + の + 際（さい）(に)(1) Verb［る］"
+      ],
+      "variants": {
+        "standard": null,
+        "polite": "Verb［た］+ 際（さい）(に)(1)Noun + の + 際（さい）(に)(1) Verb［る］"
+      }
+    },
+    {
+      "slug": "ざる",
+      "title": "～ざる",
+      "title_with_furigana": "～ざる",
+      "patterns": [
+        "Verb［ない］+ ざる + Noun"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ ざる + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "-てこそ",
+      "title": "～てこそ",
+      "title_with_furigana": "～てこそ",
+      "patterns": [
+        "Verb［て］+ こそ"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ こそ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "て頂戴",
+      "title": "～て頂戴",
+      "title_with_furigana": "～て頂戴（ちょうだい）",
+      "patterns": [
+        "Verb［て］ + 頂戴（ちょうだい）"
+      ],
+      "variants": {
+        "standard": null,
+        "polite": "Verb［て］ + 頂戴（ちょうだい）"
+      }
+    },
+    {
+      "slug": "～ところに・～ところへ",
+      "title": "～ところに・～ところへ",
+      "title_with_furigana": "～所（ところ）に",
+      "patterns": [
+        "Verb［ている］+ ところ（に (1)）Verb［ていた］+ ところ（に (1)）(1) へ"
+      ],
+      "variants": {
+        "standard": "Verb［ている］+ ところ（に (1)）Verb［ていた］+ ところ（に (1)）(1) へ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に値する",
+      "title": "～に値する",
+      "title_with_furigana": "～に値（あたい）する",
+      "patterns": [
+        "Verb + に値（あたい）するNoun + に値（あたい）するVerb + に値（あたい）する + NounNoun + に値（あたい）する + Noun"
+      ],
+      "variants": {
+        "standard": "Verb + に値（あたい）するNoun + に値（あたい）するVerb + に値（あたい）する + NounNoun + に値（あたい）する + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "-のうち-で",
+      "title": "～のうち(で)",
+      "title_with_furigana": "の内（うち）で",
+      "patterns": [
+        "Noun + のうち（で）Noun + のうち + （の）+ NumberNumber + （Counter）+ のうち（で）その(1) + うち（で）(1) この"
+      ],
+      "variants": {
+        "standard": "Noun + のうち（で）Noun + のうち + （の）+ NumberNumber + （Counter）+ のうち（で）その(1) + うち（で）(1) この",
+        "polite": null
+      }
+    }
+  ]
+}

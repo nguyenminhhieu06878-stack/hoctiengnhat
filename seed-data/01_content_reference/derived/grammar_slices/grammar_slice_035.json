@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "slice_index": 35,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "たい",
+      "title": "たい",
+      "title_with_furigana": "たい",
+      "patterns": [
+        "Verb［stem］+ たい Verb［stem］+ たくない Verb［stem］+ た かった Verb［stem］+ たくなかった",
+        "Verb［stem］+ たいです Verb［stem］+ たくないです(1) Verb［stem］+ た かったです Verb［stem］+ たくなかったです(2) (1) たくありません (2) たくありませんでした"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ たい Verb［stem］+ たくない Verb［stem］+ た かった Verb［stem］+ たくなかった",
+        "polite": "Verb［stem］+ たいです Verb［stem］+ たくないです(1) Verb［stem］+ た かったです Verb［stem］+ たくなかったです(2) (1) たくありません (2) たくありませんでした"
+      }
+    },
+    {
+      "slug": "たくさん",
+      "title": "たくさん",
+      "title_with_furigana": "沢山（たくさん）",
+      "patterns": [
+        "たくさん + Phraseたくさん +（の） + Noun"
+      ],
+      "variants": {
+        "standard": "たくさん + Phraseたくさん +（の） + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たことがある",
+      "title": "たことがある",
+      "title_with_furigana": "～たことがある",
+      "patterns": [
+        "Verb［た］+ こと + が + あるVerb［た］+ こと + が + ない",
+        "Verb［た］+ こと + が + ありますVerb［た］+ こと + が + ありません"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ こと + が + あるVerb［た］+ こと + が + ない",
+        "polite": "Verb［た］+ こと + が + ありますVerb［た］+ こと + が + ありません"
+      }
+    },
+    {
+      "slug": "たほうがいい",
+      "title": "たほうがいい",
+      "title_with_furigana": "～た方（ほう）がいい",
+      "patterns": [
+        "Verb［た］+ 方（ほう） + が + いい",
+        "Verb［た］+ 方（ほう） + が + いい + です"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ 方（ほう） + が + いい",
+        "polite": "Verb［た］+ 方（ほう） + が + いい + です"
+      }
+    },
+    {
+      "slug": "たり-たりする",
+      "title": "たり～たりする",
+      "title_with_furigana": "たり～たりする",
+      "patterns": [
+        "Verb［た］り + （Verb［た］り） + するVerb［た］り + ［する］Verb（したり） + する",
+        "Verb［た］り + （Verb［た］り） + しますVerb［た］り + ［する］Verb（したり） + します"
+      ],
+      "variants": {
+        "standard": "Verb［た］り + （Verb［た］り） + するVerb［た］り + ［する］Verb（したり） + する",
+        "polite": "Verb［た］り + （Verb［た］り） + しますVerb［た］り + ［する］Verb（したり） + します"
+      }
+    },
+    {
+      "slug": "だ",
+      "title": "だ",
+      "title_with_furigana": "だ",
+      "patterns": [
+        "Noun + だ［な］Adjective + だ"
+      ],
+      "variants": {
+        "standard": "Noun + だ［な］Adjective + だ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だけ",
+      "title": "だけ",
+      "title_with_furigana": "だけ",
+      "patterns": [
+        "Verb + だけ［い］Adjective + だけ［な］Adjective + な + だけNoun + だけ"
+      ],
+      "variants": {
+        "standard": "Verb + だけ［い］Adjective + だけ［な］Adjective + な + だけNoun + だけ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だった-でした",
+      "title": "だった・でした",
+      "title_with_furigana": "だった・でした",
+      "patterns": [
+        "Noun + だった［な］Adjective + だった",
+        "Noun + でした［な］Adjective + でした"
+      ],
+      "variants": {
+        "standard": "Noun + だった［な］Adjective + だった",
+        "polite": "Noun + でした［な］Adjective + でした"
+      }
+    },
+    {
+      "slug": "だろう",
+      "title": "だろう",
+      "title_with_furigana": "だろう",
+      "patterns": [
+        "Verb + だろう Adjective + だろう Noun + だろう"
+      ],
+      "variants": {
+        "standard": "Verb + だろう Adjective + だろう Noun + だろう",
+        "polite": null
+      }
+    },
+    {
+      "slug": "って",
+      "title": "って",
+      "title_with_furigana": "って",
+      "patterns": [
+        "Quote + って + Verb"
+      ],
+      "variants": {
+        "standard": "Quote + って + Verb",
+        "polite": null
+      }
+    },
+    {
+      "slug": "つもりだ",
+      "title": "つもりだ",
+      "title_with_furigana": "つもりだ",
+      "patterns": [
+        "Verb［る］ + つもり + だVerb［ない］+ つもり + だ(*)Verb + つもり + は(1) + ない(**)(1) が(*) To intend not to(**) To have no intention of",
+        "Verb［る］ + つもり + ですVerb［ない］+ つもり + です(*)Verb + つもり + は(1) + ありません(**)(1) が(*) To intend not to(**) To have no intention of"
+      ],
+      "variants": {
+        "standard": "Verb［る］ + つもり + だVerb［ない］+ つもり + だ(*)Verb + つもり + は(1) + ない(**)(1) が(*) To intend not to(**) To have no intention of",
+        "polite": "Verb［る］ + つもり + ですVerb［ない］+ つもり + です(*)Verb + つもり + は(1) + ありません(**)(1) が(*) To intend not to(**) To have no intention of"
+      }
+    },
+    {
+      "slug": "ている1",
+      "title": "ている①",
+      "title_with_furigana": "～ている ①",
+      "patterns": [
+        "Verb［て］+ いるVerb［て］+ る",
+        "Verb［て］+ いますVerb［て］+ ます"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ いるVerb［て］+ る",
+        "polite": "Verb［て］+ いますVerb［て］+ ます"
+      }
+    },
+    {
+      "slug": "ている2",
+      "title": "ている②",
+      "title_with_furigana": "～ている ②",
+      "patterns": [
+        "Verb［て］+ いるVerb［て］+ る(*)(*) The い can be omitted in casual language.",
+        "Verb［て］+ いますVerb［て］+ ます(*)(*) The い can be omitted in casual language."
+      ],
+      "variants": {
+        "standard": "Verb［て］+ いるVerb［て］+ る(*)(*) The い can be omitted in casual language.",
+        "polite": "Verb［て］+ いますVerb［て］+ ます(*)(*) The い can be omitted in casual language."
+      }
+    },
+    {
+      "slug": "ている3",
+      "title": "ている③",
+      "title_with_furigana": "～ている ③",
+      "patterns": [
+        "Verb［て］+ いるVerb［て］+ るVerb［て］ + とる",
+        "Verb［て］+ いますVerb［て］+ ますVerb［て］ + とります"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ いるVerb［て］+ るVerb［て］ + とる",
+        "polite": "Verb［て］+ いますVerb［て］+ ますVerb［て］ + とります"
+      }
+    },
+    {
+      "slug": "てから",
+      "title": "てから",
+      "title_with_furigana": "～てから",
+      "patterns": [
+        "Verb［て］+ から"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ から",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てください",
+      "title": "てください",
+      "title_with_furigana": "～て下（くだ）さい",
+      "patterns": [
+        "Verb［て］+ くださいPoliteness Levels"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ くださいPoliteness Levels",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てはいけない",
+      "title": "てはいけない",
+      "title_with_furigana": "～てはいけない",
+      "patterns": [
+        "Verb［て］+ は + いけない",
+        "Verb［て］+ は + いけません"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ は + いけない",
+        "polite": "Verb［て］+ は + いけません"
+      }
+    },
+    {
+      "slug": "てもいい",
+      "title": "てもいい",
+      "title_with_furigana": "～てもいい",
+      "patterns": [
+        "［い］Adjective［く］+ ても + いい［な］Adjective + でも + いいNoun + でも + いい",
+        "［い］Adjective［く］+ ても + いい + です［な］Adjective + でも + いい + ですNoun + でも + いい + です"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［く］+ ても + いい［な］Adjective + でも + いいNoun + でも + いい",
+        "polite": "［い］Adjective［く］+ ても + いい + です［な］Adjective + でも + いい + ですNoun + でも + いい + です"
+      }
+    },
+    {
+      "slug": "で-by",
+      "title": "で",
+      "title_with_furigana": "で",
+      "patterns": [
+        "Noun + で"
+      ],
+      "variants": {
+        "standard": "Noun + で",
+        "polite": null
+      }
+    },
+    {
+      "slug": "で",
+      "title": "で",
+      "title_with_furigana": "で",
+      "patterns": [
+        "Place + で"
+      ],
+      "variants": {
+        "standard": "Place + で",
+        "polite": null
+      }
+    },
+    {
+      "slug": "でしょう",
+      "title": "でしょう",
+      "title_with_furigana": "でしょう",
+      "patterns": [
+        "TentativeNoun + でしょうVerb + でしょう Adjective + でしょう"
+      ],
+      "variants": {
+        "standard": "TentativeNoun + でしょうVerb + でしょう Adjective + でしょう",
+        "polite": null
+      }
+    },
+    {
+      "slug": "です",
+      "title": "です",
+      "title_with_furigana": "です",
+      "patterns": [
+        "Noun + ですAdjective + です"
+      ],
+      "variants": {
+        "standard": null,
+        "polite": "Noun + ですAdjective + です"
+      }
+    },
+    {
+      "slug": "と-and",
+      "title": "と",
+      "title_with_furigana": "と",
+      "patterns": [
+        "Noun + と"
+      ],
+      "variants": {
+        "standard": "Noun + と",
+        "polite": null
+      }
+    },
+    {
+      "slug": "と-with",
+      "title": "と",
+      "title_with_furigana": "と",
+      "patterns": [
+        "Noun (A) + は + Noun (B) + と + Verb"
+      ],
+      "variants": {
+        "standard": "Noun (A) + は + Noun (B) + と + Verb",
+        "polite": null
+      }
+    },
+    {
+      "slug": "と",
+      "title": "と",
+      "title_with_furigana": "と",
+      "patterns": [
+        "(Quotation) Phrase + と + Verb(*)Verb + と + Verb(*)［い］Adjective + と + Verb(*)［な］Adjective + (だ) + と + Verb(*)Noun + (だ) + と + Verb(*)(*) Verbs like 言（い）う、聞（き）く、思（おも）う、考（かんが）える、仮定（かてい）する and the like are used"
+      ],
+      "variants": {
+        "standard": "(Quotation) Phrase + と + Verb(*)Verb + と + Verb(*)［い］Adjective + と + Verb(*)［な］Adjective + (だ) + と + Verb(*)Noun + (だ) + と + Verb(*)(*) Verbs like 言（い）う、聞（き）く、思（おも）う、考（かんが）える、仮定（かてい）する and the like are used",
+        "polite": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "slice_index": 37,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "へ",
+      "title": "へ",
+      "title_with_furigana": "へ",
+      "patterns": [
+        "Noun + へ"
+      ],
+      "variants": {
+        "standard": "Noun + へ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "へいく",
+      "title": "へいく",
+      "title_with_furigana": "へ行（い）く",
+      "patterns": [
+        "Place + へ(1) + 行（い）く(1) に"
+      ],
+      "variants": {
+        "standard": "Place + へ(1) + 行（い）く(1) に",
+        "polite": null
+      }
+    },
+    {
+      "slug": "まえに",
+      "title": "まえに",
+      "title_with_furigana": "前（まえ）に",
+      "patterns": [
+        "Verb + 前（まえ）にNoun + の + 前（まえ）に"
+      ],
+      "variants": {
+        "standard": "Verb + 前（まえ）にNoun + の + 前（まえ）に",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ましょう",
+      "title": "ましょう",
+      "title_with_furigana": "ましょう",
+      "patterns": [
+        "Verb［stem］+ ましょう"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ ましょう",
+        "polite": null
+      }
+    },
+    {
+      "slug": "polite-verb-endings",
+      "title": "ます",
+      "title_with_furigana": "ます",
+      "patterns": [
+        "Verb［stem］ + ます"
+      ],
+      "variants": {
+        "standard": null,
+        "polite": "Verb［stem］ + ます"
+      }
+    },
+    {
+      "slug": "ませんか",
+      "title": "ませんか",
+      "title_with_furigana": "ませんか",
+      "patterns": [
+        "Verb［ない］ + か",
+        "Verb［stem］+ ません + か"
+      ],
+      "variants": {
+        "standard": "Verb［ない］ + か",
+        "polite": "Verb［stem］+ ません + か"
+      }
+    },
+    {
+      "slug": "まだ",
+      "title": "まだ",
+      "title_with_furigana": "まだ",
+      "patterns": [
+        "まだ + Verb［ている］まだ + Noun + が + いる まだ + Noun + が + ある",
+        "まだ + Verb［ている］(Polite)まだ + Noun + が + います まだ + Noun + が + あります"
+      ],
+      "variants": {
+        "standard": "まだ + Verb［ている］まだ + Noun + が + いる まだ + Noun + が + ある",
+        "polite": "まだ + Verb［ている］(Polite)まだ + Noun + が + います まだ + Noun + が + あります"
+      }
+    },
+    {
+      "slug": "まだ-ていません",
+      "title": "まだ～ていません",
+      "title_with_furigana": "まだ～ていません",
+      "patterns": [
+        "まだ + Verb［て］+ いない",
+        "まだ + Verb［て］+ いません"
+      ],
+      "variants": {
+        "standard": "まだ + Verb［て］+ いない",
+        "polite": "まだ + Verb［て］+ いません"
+      }
+    },
+    {
+      "slug": "も",
+      "title": "も",
+      "title_with_furigana": "も",
+      "patterns": [
+        "Noun + も"
+      ],
+      "variants": {
+        "standard": "Noun + も",
+        "polite": null
+      }
+    },
+    {
+      "slug": "もう",
+      "title": "もう",
+      "title_with_furigana": "もう",
+      "patterns": [
+        "もう + (Past) Phraseもう + (Negative) Phrase"
+      ],
+      "variants": {
+        "standard": "もう + (Past) Phraseもう + (Negative) Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "もらう",
+      "title": "もらう",
+      "title_with_furigana": "貰（もら）う",
+      "patterns": [
+        "Giver(*)に + Recipient(*)は(1) + Object(*)をもらうRecipient(*)は(1) + Giver(*)に + Object(*)をもらうGiver(*)に + Object(*)を + Recipient(*)は(1)もらう(*) Giver, Recipient and Object are Nouns(1) が",
+        "Giver(*)に + Recipient(*)は(1) + Object(*)をもらいますRecipient(*)は(1) + Giver(*)に + Object(*)をもらいますGiver(*)に + Object(*)を + Recipient(*)は(1)もらいます(*) Giver, Recipient and Object are Nouns(1) が"
+      ],
+      "variants": {
+        "standard": "Giver(*)に + Recipient(*)は(1) + Object(*)をもらうRecipient(*)は(1) + Giver(*)に + Object(*)をもらうGiver(*)に + Object(*)を + Recipient(*)は(1)もらう(*) Giver, Recipient and Object are Nouns(1) が",
+        "polite": "Giver(*)に + Recipient(*)は(1) + Object(*)をもらいますRecipient(*)は(1) + Giver(*)に + Object(*)をもらいますGiver(*)に + Object(*)を + Recipient(*)は(1)もらいます(*) Giver, Recipient and Object are Nouns(1) が"
+      }
+    },
+    {
+      "slug": "や",
+      "title": "や",
+      "title_with_furigana": "や",
+      "patterns": [
+        "Noun + や + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + や + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "よ",
+      "title": "よ",
+      "title_with_furigana": "よ",
+      "patterns": [
+        "Sentence + よ"
+      ],
+      "variants": {
+        "standard": "Sentence + よ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "より-のほうが",
+      "title": "より～のほうが",
+      "title_with_furigana": "より～の方（ほう）が",
+      "patterns": [
+        "Verb (A) + より + Verb (B) + 方（ほう） + が［い］Adjective (A) + より + ［い］Adjective (B) + 方（ほう） + が［な］Adjective (A) + な + より + ［な］Adjective (B) + な + 方（ほう） + がNoun (A) + より + Noun (B) + の + 方（ほう） + が"
+      ],
+      "variants": {
+        "standard": "Verb (A) + より + Verb (B) + 方（ほう） + が［い］Adjective (A) + より + ［い］Adjective (B) + 方（ほう） + が［な］Adjective (A) + な + より + ［な］Adjective (B) + な + 方（ほう） + がNoun (A) + より + Noun (B) + の + 方（ほう） + が",
+        "polite": null
+      }
+    },
+    {
+      "slug": "る-Verbs",
+      "title": "る-Verb (Dictionary)",
+      "title_with_furigana": "る-Verb (Dictionary)",
+      "patterns": [
+        "Examples:食（た）べる見（み）る寝（ね）る",
+        "Examples:食（た）べる + ます見（み）る + ます寝（ね）る + ます"
+      ],
+      "variants": {
+        "standard": "Examples:食（た）べる見（み）る寝（ね）る",
+        "polite": "Examples:食（た）べる + ます見（み）る + ます寝（ね）る + ます"
+      }
+    },
+    {
+      "slug": "るverb-ない",
+      "title": "る-Verb (Negative)",
+      "title_with_furigana": "る-Verb (Negative)",
+      "patterns": [
+        "Examples:​​食（た）べる + ない​​見（み）る + ない寝（ね）る + ない",
+        "Examples:食（た）べる + ません食（た）べる + ないです見（み）る + ません見（み）る + ないです寝（ね）る + ません寝（ね）る + ないです"
+      ],
+      "variants": {
+        "standard": "Examples:​​食（た）べる + ない​​見（み）る + ない寝（ね）る + ない",
+        "polite": "Examples:食（た）べる + ません食（た）べる + ないです見（み）る + ません見（み）る + ないです寝（ね）る + ません寝（ね）る + ないです"
+      }
+    },
+    {
+      "slug": "る-verb-neg-past",
+      "title": "る-Verb (Negative-Past)",
+      "title_with_furigana": "る-Verb (Negative-Past)",
+      "patterns": [
+        "Examples:​​食（た）べる + なかった​​見（み）る + なかった​​寝（ね）る + なかった",
+        "Examples:食（た）べる + ませんでした食（た）べる + なかったです見（み）る + ませんでした見（み）る + なかったです寝（ね）る + ませんでした寝（ね）る + なかったです"
+      ],
+      "variants": {
+        "standard": "Examples:​​食（た）べる + なかった​​見（み）る + なかった​​寝（ね）る + なかった",
+        "polite": "Examples:食（た）べる + ませんでした食（た）べる + なかったです見（み）る + ませんでした見（み）る + なかったです寝（ね）る + ませんでした寝（ね）る + なかったです"
+      }
+    },
+    {
+      "slug": "る-verb-past",
+      "title": "る-Verb (Past)",
+      "title_with_furigana": "る-Verb (Past)",
+      "patterns": [
+        "Examples:​​食（た）べる + た​​見（み）る + た​​寝（ね）る + た",
+        "Examples: 食（た）べる + ました見（み）る + ました寝（ね）る + ました"
+      ],
+      "variants": {
+        "standard": "Examples:​​食（た）べる + た​​見（み）る + た​​寝（ね）る + た",
+        "polite": "Examples: 食（た）べる + ました見（み）る + ました寝（ね）る + ました"
+      }
+    },
+    {
+      "slug": "を",
+      "title": "を",
+      "title_with_furigana": "を",
+      "patterns": [
+        "Object + を"
+      ],
+      "variants": {
+        "standard": "Object + を",
+        "polite": null
+      }
+    },
+    {
+      "slug": "すき",
+      "title": "好き",
+      "title_with_furigana": "好（す）き",
+      "patterns": [
+        "Noun + が + 好（す）き + だ",
+        "Noun + が + 好（す）き + です"
+      ],
+      "variants": {
+        "standard": "Noun + が + 好（す）き + だ",
+        "polite": "Noun + が + 好（す）き + です"
+      }
+    },
+    {
+      "slug": "だれ",
+      "title": "誰",
+      "title_with_furigana": "誰（だれ）",
+      "patterns": [
+        "だれDemonstrative"
+      ],
+      "variants": {
+        "standard": "だれDemonstrative",
+        "polite": null
+      }
+    },
+    {
+      "slug": "誰か-どこか-誰も-どこも",
+      "title": "誰か・どこか・誰も・どこも",
+      "title_with_furigana": "誰（だれ）か・どこか・誰（だれ）も・どこも",
+      "patterns": [
+        "WH-Word(1) + か + Particle(2)WH-Word(1) + Particle(2) + も(1) どこ、誰（だれ）(2) へ、に、と"
+      ],
+      "variants": {
+        "standard": "WH-Word(1) + か + Particle(2)WH-Word(1) + Particle(2) + も(1) どこ、誰（だれ）(2) へ、に、と",
+        "polite": null
+      }
+    },
+    {
+      "slug": "になる-くなる",
+      "title": "～になる・～くなる",
+      "title_with_furigana": "になる・くなる",
+      "patterns": [
+        "［な］Adjective + に + なる［い］Adjective［く］+ なるNoun + に + なるExceptions:いい ￫ よくなる",
+        "［な］Adjective + に + なります［い］Adjective［く］+ なりますNoun + に + なりますExceptions:いい ￫ よくなります"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + に + なる［い］Adjective［く］+ なるNoun + に + なるExceptions:いい ￫ よくなる",
+        "polite": "［な］Adjective + に + なります［い］Adjective［く］+ なりますNoun + に + なりますExceptions:いい ￫ よくなります"
+      }
+    },
+    {
+      "slug": "ましょうか",
+      "title": "～ましょうか",
+      "title_with_furigana": "ましょうか",
+      "patterns": [
+        "Verb［stem］+ ましょうか"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ ましょうか",
+        "polite": null
+      }
+    },
+    {
+      "slug": "-んです-のです",
+      "title": "～んです・のです",
+      "title_with_furigana": "んです・のです",
+      "patterns": [
+        "Verb + ん(1) + だ［い］Adjective + ん(1) + だ［な］Adjective + な + ん(1) + だNoun + な + ん(1) + だ(1) の",
+        "Verb + の(1) + です［い］Adjective + の(1) + です［な］Adjective + な + の(1) + ですNoun + な + の(1) + です(1) ん"
+      ],
+      "variants": {
+        "standard": "Verb + ん(1) + だ［い］Adjective + ん(1) + だ［な］Adjective + な + ん(1) + だNoun + な + ん(1) + だ(1) の",
+        "polite": "Verb + の(1) + です［い］Adjective + の(1) + です［な］Adjective + な + の(1) + ですNoun + な + の(1) + です(1) ん"
+      }
+    }
+  ]
+}

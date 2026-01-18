@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "slice_index": 15,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "を通じて-を通して",
+      "title": "を通じて・を通して",
+      "title_with_furigana": "を通（つう）じて",
+      "patterns": [
+        "Noun + を通（とお）してNoun + を通（つう）じて"
+      ],
+      "variants": {
+        "standard": "Noun + を通（とお）してNoun + を通（つう）じて",
+        "polite": null
+      }
+    },
+    {
+      "slug": "を除いて",
+      "title": "を除いて",
+      "title_with_furigana": "を除（のぞ）いて",
+      "patterns": [
+        "Noun + を除（のぞ）いて（は）(1)Noun + を除（のぞ）く + Noun(1) を除（のぞ）き"
+      ],
+      "variants": {
+        "standard": "Noun + を除（のぞ）いて（は）(1)Noun + を除（のぞ）く + Noun(1) を除（のぞ）き",
+        "polite": null
+      }
+    },
+    {
+      "slug": "一応1",
+      "title": "一応 ①",
+      "title_with_furigana": "一応（いちおう） ①",
+      "patterns": [
+        "一応（いちおう） + Phrase"
+      ],
+      "variants": {
+        "standard": "一応（いちおう） + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "一応2",
+      "title": "一応 ②",
+      "title_with_furigana": "一応（いちおう） ②",
+      "patterns": [
+        "一応 + Phrase"
+      ],
+      "variants": {
+        "standard": "一応 + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "一旦",
+      "title": "一旦",
+      "title_with_furigana": "一旦（いったん）",
+      "patterns": [
+        "一旦（いったん） + Verb［ば］一旦（いったん） + Verb［たら］一旦（いったん） + Verb + と"
+      ],
+      "variants": {
+        "standard": "一旦（いったん） + Verb［ば］一旦（いったん） + Verb［たら］一旦（いったん） + Verb + と",
+        "polite": null
+      }
+    },
+    {
+      "slug": "万が一",
+      "title": "万が一",
+      "title_with_furigana": "万（まん）が一（いち）",
+      "patterns": [
+        "万（まん）（が）一（いち） + Phrase"
+      ],
+      "variants": {
+        "standard": "万（まん）（が）一（いち） + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "上",
+      "title": "上",
+      "title_with_furigana": "上（じょう）",
+      "patterns": [
+        "Noun + 上（じょう）"
+      ],
+      "variants": {
+        "standard": "Noun + 上（じょう）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "上に",
+      "title": "上に",
+      "title_with_furigana": "上（うえ）に",
+      "patterns": [
+        "Verb + 上（うえ）(に)［い］Adjective + 上（うえ）(に)［な］Adjective + な(1) + 上（うえ）(に)Noun + の(1) + 上（うえ）(に)(1) である"
+      ],
+      "variants": {
+        "standard": "Verb + 上（うえ）(に)［い］Adjective + 上（うえ）(に)［な］Adjective + な(1) + 上（うえ）(に)Noun + の(1) + 上（うえ）(に)(1) である",
+        "polite": null
+      }
+    },
+    {
+      "slug": "上は",
+      "title": "上は",
+      "title_with_furigana": "上（うえ）は",
+      "patterns": [
+        "Verb［る］ + 上（うえ）はVerb［た］ + 上（うえ）は"
+      ],
+      "variants": {
+        "standard": "Verb［る］ + 上（うえ）はVerb［た］ + 上（うえ）は",
+        "polite": null
+      }
+    },
+    {
+      "slug": "中を",
+      "title": "中を",
+      "title_with_furigana": "中（なか）を",
+      "patterns": [
+        "Noun + の + 中（なか）を"
+      ],
+      "variants": {
+        "standard": "Noun + の + 中（なか）を",
+        "polite": null
+      }
+    },
+    {
+      "slug": "以上2",
+      "title": "以上 ②",
+      "title_with_furigana": "以上（いじょう） ②",
+      "patterns": [
+        "Verb + 以上（いじょう）(は)［い］Adjective + 以上（いじょう）(は)［な］Adjective + である + 以上（いじょう）(は)Noun + である + 以上（いじょう）(は)"
+      ],
+      "variants": {
+        "standard": "Verb + 以上（いじょう）(は)［い］Adjective + 以上（いじょう）(は)［な］Adjective + である + 以上（いじょう）(は)Noun + である + 以上（いじょう）(は)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "以上に",
+      "title": "以上に",
+      "title_with_furigana": "以上（いじょう）に",
+      "patterns": [
+        "Verb + 以上（いじょう）に［い］Adjective + 以上（いじょう）に［な］Adjective + 以上（いじょう）にNoun + 以上（いじょう）に以上（いじょう） + の + Noun"
+      ],
+      "variants": {
+        "standard": "Verb + 以上（いじょう）に［い］Adjective + 以上（いじょう）に［な］Adjective + 以上（いじょう）にNoun + 以上（いじょう）に以上（いじょう） + の + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "以来",
+      "title": "以来",
+      "title_with_furigana": "以来（いらい）",
+      "patterns": [
+        "Verb［て］+ 以来（いらい）Noun + 以来（いらい）それ(1) + 以来（いらい）(1) これ、あれ"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ 以来（いらい）Noun + 以来（いらい）それ(1) + 以来（いらい）(1) これ、あれ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "何から何まで",
+      "title": "何から何まで",
+      "title_with_furigana": "何（なに）から何（なに）まで",
+      "patterns": [
+        "何（なに）から何（なに）まで + Phrase"
+      ],
+      "variants": {
+        "standard": "何（なに）から何（なに）まで + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "何しろ",
+      "title": "何しろ",
+      "title_with_furigana": "何（なに）しろ",
+      "patterns": [
+        "何（なに）しろ + Phrase"
+      ],
+      "variants": {
+        "standard": "何（なに）しろ + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "何といっても",
+      "title": "何といっても",
+      "title_with_furigana": "何（なん）と言（い）っても",
+      "patterns": [
+        "何（なん）といっても + Phrase"
+      ],
+      "variants": {
+        "standard": "何（なん）といっても + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "何より",
+      "title": "何より",
+      "title_with_furigana": "何（なに）より",
+      "patterns": [
+        "何（なに）より + （も）+ Phrase何（なに）より + の + Noun"
+      ],
+      "variants": {
+        "standard": "何（なに）より + （も）+ Phrase何（なに）より + の + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "傾向がある",
+      "title": "傾向がある",
+      "title_with_furigana": "傾向（けいこう）がある",
+      "patterns": [
+        "Verb［る］(1) + 傾向（けいこう）［い］Adjective + 傾向（けいこう）［な］Adjective + な + 傾向（けいこう）Noun + の + 傾向（けいこう）(1) Verb［た］"
+      ],
+      "variants": {
+        "standard": "Verb［る］(1) + 傾向（けいこう）［い］Adjective + 傾向（けいこう）［な］Adjective + な + 傾向（けいこう）Noun + の + 傾向（けいこう）(1) Verb［た］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "僅かに",
+      "title": "僅かに",
+      "title_with_furigana": "僅（わず）かに",
+      "patterns": [
+        "わずかに + Phrase"
+      ],
+      "variants": {
+        "standard": "わずかに + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "反面",
+      "title": "反面",
+      "title_with_furigana": "反面（はんめん）",
+      "patterns": [
+        "Verb + 反面（はんめん）［い］Adjective + 反面（はんめん）［な］Adjective + な(1) + 反面（はんめん）Noun + である + 反面（はんめん）Phrase + が + （、）+ 反面（はんめん）(1) である"
+      ],
+      "variants": {
+        "standard": "Verb + 反面（はんめん）［い］Adjective + 反面（はんめん）［な］Adjective + な(1) + 反面（はんめん）Noun + である + 反面（はんめん）Phrase + が + （、）+ 反面（はんめん）(1) である",
+        "polite": null
+      }
+    },
+    {
+      "slug": "幸い-幸いなことに",
+      "title": "幸い・幸いなことに",
+      "title_with_furigana": "幸（さいわ）いなことに",
+      "patterns": [
+        "幸（さいわ）い + （、(1)）+ Phrase幸（さいわ）いなことに(2) + Phrase(1)に、にも(2) 幸（さいわ）いだったことに"
+      ],
+      "variants": {
+        "standard": "幸（さいわ）い + （、(1)）+ Phrase幸（さいわ）いなことに(2) + Phrase(1)に、にも(2) 幸（さいわ）いだったことに",
+        "polite": null
+      }
+    },
+    {
+      "slug": "後-のnoun",
+      "title": "後(の) Noun",
+      "title_with_furigana": "後（あと）の + (Noun)",
+      "patterns": [
+        "あと + の + Nounあと + Phraseあと + Number +（Counter)"
+      ],
+      "variants": {
+        "standard": "あと + の + Nounあと + Phraseあと + Number +（Counter)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "得る-得る",
+      "title": "得る・得る",
+      "title_with_furigana": "得（え）る",
+      "patterns": [
+        "Verb［stem］+ える(1)Exceptions:Verb［stem］+ えない(*)Verb［stem］+ えた(*)Verb［stem］+ えなかった(*)(1) うる(*) For negative, past and negative past forms, only conjugations of える are used",
+        "Verb［stem］+ えます(1)Exceptions:Verb［stem］+ えません(1)Verb［stem］+ えました(1)Verb［stem］+ えませんでした(1)(1) For polite forms, only conjugations of える are used"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ える(1)Exceptions:Verb［stem］+ えない(*)Verb［stem］+ えた(*)Verb［stem］+ えなかった(*)(1) うる(*) For negative, past and negative past forms, only conjugations of える are used",
+        "polite": "Verb［stem］+ えます(1)Exceptions:Verb［stem］+ えません(1)Verb［stem］+ えました(1)Verb［stem］+ えませんでした(1)(1) For polite forms, only conjugations of える are used"
+      }
+    },
+    {
+      "slug": "思うように",
+      "title": "思うように",
+      "title_with_furigana": "思（おも）う様（よう）に",
+      "patterns": [
+        "Phrase + 思（おも）うように + (Outcome)Phrase + 思（おも）うような + Noun"
+      ],
+      "variants": {
+        "standard": "Phrase + 思（おも）うように + (Outcome)Phrase + 思（おも）うような + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "恐れがある",
+      "title": "恐れがある",
+      "title_with_furigana": "恐（おそ）れがある",
+      "patterns": [
+        "Verb［る］(1) + 恐（おそ）れがある［い］Adjective + 恐（おそ）れがある［な］Adjective + な(2) + 恐（おそ）れがあるNoun + の(2) + 恐（おそ）れがある(1) Verb［ない］(2) である",
+        "Verb［る］(1) + 恐（おそ）れがあります［い］Adjective + 恐（おそ）れがあります［な］Adjective + な(2) + 恐（おそ）れがありますNoun + の(2) + 恐（おそ）れがあります(1) Verb［ない］(2) である"
+      ],
+      "variants": {
+        "standard": "Verb［る］(1) + 恐（おそ）れがある［い］Adjective + 恐（おそ）れがある［な］Adjective + な(2) + 恐（おそ）れがあるNoun + の(2) + 恐（おそ）れがある(1) Verb［ない］(2) である",
+        "polite": "Verb［る］(1) + 恐（おそ）れがあります［い］Adjective + 恐（おそ）れがあります［な］Adjective + な(2) + 恐（おそ）れがありますNoun + の(2) + 恐（おそ）れがあります(1) Verb［ない］(2) である"
+      }
+    }
+  ]
+}

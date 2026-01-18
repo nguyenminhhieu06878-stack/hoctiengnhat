@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "slice_index": 38,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "あわよくば",
+      "title": "あわよくば",
+      "title_with_furigana": "あわよくば",
+      "patterns": [
+        "あわよくば + Phrase"
+      ],
+      "variants": {
+        "standard": "あわよくば + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "い",
+      "title": "い",
+      "title_with_furigana": "い",
+      "patterns": [
+        "か + いだ + いわ + い"
+      ],
+      "variants": {
+        "standard": "か + いだ + いわ + い",
+        "polite": null
+      }
+    },
+    {
+      "slug": "いずれも",
+      "title": "いずれも",
+      "title_with_furigana": "いずれも",
+      "patterns": [
+        "いずれも + Phrase"
+      ],
+      "variants": {
+        "standard": "いずれも + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "かろう",
+      "title": "かろう",
+      "title_with_furigana": "かろう",
+      "patterns": [
+        "［い］Adjective［く］ + かろう"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［く］ + かろう",
+        "polite": null
+      }
+    },
+    {
+      "slug": "がいい",
+      "title": "がいい",
+      "title_with_furigana": "がいい",
+      "patterns": [
+        "Verb + がいい"
+      ],
+      "variants": {
+        "standard": "Verb + がいい",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ぜ",
+      "title": "ぜ",
+      "title_with_furigana": "ぜ",
+      "patterns": [
+        "Phrase + ぜ"
+      ],
+      "variants": {
+        "standard": "Phrase + ぜ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ぞ",
+      "title": "ぞ",
+      "title_with_furigana": "ぞ",
+      "patterns": [
+        "Phrase + ぞ"
+      ],
+      "variants": {
+        "standard": "Phrase + ぞ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "つ-slang",
+      "title": "つ (Slang)",
+      "title_with_furigana": "つ (Slang)",
+      "patterns": [
+        "という + つ or っつ"
+      ],
+      "variants": {
+        "standard": "という + つ or っつ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "むず",
+      "title": "むず",
+      "title_with_furigana": "むず",
+      "patterns": [
+        "Verb［ない］ + むず(1)(1)んず、むずれ、むずる"
+      ],
+      "variants": {
+        "standard": "Verb［ない］ + むず(1)(1)んず、むずれ、むずる",
+        "polite": null
+      }
+    },
+    {
+      "slug": "やや",
+      "title": "やや",
+      "title_with_furigana": "やや",
+      "patterns": [
+        "やや + Phrase"
+      ],
+      "variants": {
+        "standard": "やや + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "わ",
+      "title": "わ",
+      "title_with_furigana": "わ",
+      "patterns": [
+        "Phrase + わ"
+      ],
+      "variants": {
+        "standard": "Phrase + わ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ん-slang",
+      "title": "ん (Slang)",
+      "title_with_furigana": "ん (Slang)",
+      "patterns": [
+        "ら, り, る, れ, ろ + ん + ないている + ん"
+      ],
+      "variants": {
+        "standard": "ら, り, る, れ, ろ + ん + ないている + ん",
+        "polite": null
+      }
+    },
+    {
+      "slug": "やがる",
+      "title": "～やがる",
+      "title_with_furigana": "～やがる",
+      "patterns": [
+        "Verb［stem］+ やがるVerb［て］+ やがる"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ やがるVerb［て］+ やがる",
+        "polite": null
+      }
+    }
+  ]
+}

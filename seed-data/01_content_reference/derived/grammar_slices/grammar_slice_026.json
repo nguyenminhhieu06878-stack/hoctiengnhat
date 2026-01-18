@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "slice_index": 26,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "verbて-request",
+      "title": "Verb[て]",
+      "title_with_furigana": "～て (Casual Request)",
+      "patterns": [
+        "Verb［て］。"
+      ],
+      "variants": {
+        "standard": "Verb［て］。",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verbて-b",
+      "title": "Verb[て] + B",
+      "title_with_furigana": "～て (Non-Sequence)",
+      "patterns": [
+        "Verb［て］+ Phrase"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verbて-b2",
+      "title": "Verb[て] + B",
+      "title_with_furigana": "～て (Reasons and Causes)",
+      "patterns": [
+        "Verb［て］+ Phrase［い］Adjective［て］+ Phrase［な］Adjective + で + PhraseNoun + で + PhraseExceptions: いい ￫ よくて + B"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ Phrase［い］Adjective［て］+ Phrase［な］Adjective + で + PhraseNoun + で + PhraseExceptions: いい ￫ よくて + B",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verb-て-noun-で-b",
+      "title": "Verb[て]・Noun[で] + B",
+      "title_with_furigana": "～て (Means and Manner)",
+      "patterns": [
+        "Verb［て］+ PhraseNoun + で + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ PhraseNoun + で + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verb-ないで",
+      "title": "Verb[ないで]",
+      "title_with_furigana": "ないで (Casual Request)",
+      "patterns": [
+        "Verb［ない］+ で。"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ で。",
+        "polite": null
+      }
+    },
+    {
+      "slug": "よう-おう",
+      "title": "Verb[よう]",
+      "title_with_furigana": "う・よう (Volitional)",
+      "patterns": [
+        "Examples:［る1］Verb ￫ 見（み）る + よう［る5］Verb ￫ 座（すわ）る + ろう［う］Verb ￫ 歌（うた）う + おう［く］Verb ￫ 歩（ある）く + こう［す］Verb ￫ 話（はな）す + そう［つ］Verb ￫ 打（う）つ + とう［ぬ］Verb ￫ 死（し）ぬ + のう［ぶ］Verb ￫ 飛（と）ぶ + ぼう ［む］Verb ￫ 休（やす）む + もう［ぐ］Verb ￫ 泳（およ）ぐ + ごうExceptions:する ￫ しようくる ￫ こよう",
+        "Examples:［る1］Verb ￫ 見（み）る + ましょう［る5］Verb ￫ 座（すわ）る + りましょう［う］Verb ￫ 歌（うた）う + いましょう［く］Verb ￫ 歩（ある）く + きましょう［す］Verb ￫ 話（はな）す + しましょう［つ］Verb ￫ 打（う）つ + ちましょう［ぬ］Verb ￫ 死（し）ぬ + にましょう［ぶ］Verb ￫ 飛（と）ぶ + びましょう ［む］Verb ￫ 休（やす）む + みましょう［ぐ］Verb ￫ 泳（およ）ぐ + ぎましょうExceptions:する ￫ しましょうくる ￫ きましょう"
+      ],
+      "variants": {
+        "standard": "Examples:［る1］Verb ￫ 見（み）る + よう［る5］Verb ￫ 座（すわ）る + ろう［う］Verb ￫ 歌（うた）う + おう［く］Verb ￫ 歩（ある）く + こう［す］Verb ￫ 話（はな）す + そう［つ］Verb ￫ 打（う）つ + とう［ぬ］Verb ￫ 死（し）ぬ + のう［ぶ］Verb ￫ 飛（と）ぶ + ぼう ［む］Verb ￫ 休（やす）む + もう［ぐ］Verb ￫ 泳（およ）ぐ + ごうExceptions:する ￫ しようくる ￫ こよう",
+        "polite": "Examples:［る1］Verb ￫ 見（み）る + ましょう［る5］Verb ￫ 座（すわ）る + りましょう［う］Verb ￫ 歌（うた）う + いましょう［く］Verb ￫ 歩（ある）く + きましょう［す］Verb ￫ 話（はな）す + しましょう［つ］Verb ￫ 打（う）つ + ちましょう［ぬ］Verb ￫ 死（し）ぬ + にましょう［ぶ］Verb ￫ 飛（と）ぶ + びましょう ［む］Verb ￫ 休（やす）む + みましょう［ぐ］Verb ￫ 泳（およ）ぐ + ぎましょうExceptions:する ￫ しましょうくる ￫ きましょう"
+      }
+    },
+    {
+      "slug": "causative",
+      "title": "Verb［せる・させる］",
+      "title_with_furigana": "せる・させる (Causative)",
+      "patterns": [
+        "Examples:［る1］Verb ￫ 見（み）る + させる［る5］Verb ￫ 座（すわ）る + らせる［う］Verb ￫ 歌（うた）う + わせる［く］Verb ￫ 歩（ある）く + かせる［す］Verb ￫ 話（はな）す + させる［つ］Verb ￫ 打（う）つ + たせる［ぬ］Verb ￫ 死（し）ぬ + なせる［ぶ］Verb ￫ 飛（と）ぶ + ばせる ［む］Verb ￫ 休（やす）む + ませる［ぐ］Verb ￫ 泳（およ）ぐ + がせるExceptions:する→させるくる→ こさせる",
+        "Examples:［る1］Verb ￫ 見（み）る + させます［る5］Verb ￫ 座（すわ）る + らせます［う］Verb ￫ 歌（うた）う + わせます［く］Verb ￫ 歩（ある）く + かせます［す］Verb ￫ 話（はな）す + させます［つ］Verb ￫ 打（う）つ + たせます［ぬ］Verb ￫ 死（し）ぬ + なせます［ぶ］Verb ￫ 飛（と）ぶ + ばせます ［む］Verb ￫ 休（やす）む + ませます［ぐ］Verb ￫ 泳（およ）ぐ + がせますExceptions:する→させますくる→ こさせます"
+      ],
+      "variants": {
+        "standard": "Examples:［る1］Verb ￫ 見（み）る + させる［る5］Verb ￫ 座（すわ）る + らせる［う］Verb ￫ 歌（うた）う + わせる［く］Verb ￫ 歩（ある）く + かせる［す］Verb ￫ 話（はな）す + させる［つ］Verb ￫ 打（う）つ + たせる［ぬ］Verb ￫ 死（し）ぬ + なせる［ぶ］Verb ￫ 飛（と）ぶ + ばせる ［む］Verb ￫ 休（やす）む + ませる［ぐ］Verb ￫ 泳（およ）ぐ + がせるExceptions:する→させるくる→ こさせる",
+        "polite": "Examples:［る1］Verb ￫ 見（み）る + させます［る5］Verb ￫ 座（すわ）る + らせます［う］Verb ￫ 歌（うた）う + わせます［く］Verb ￫ 歩（ある）く + かせます［す］Verb ￫ 話（はな）す + させます［つ］Verb ￫ 打（う）つ + たせます［ぬ］Verb ￫ 死（し）ぬ + なせます［ぶ］Verb ￫ 飛（と）ぶ + ばせます ［む］Verb ￫ 休（やす）む + ませます［ぐ］Verb ￫ 泳（およ）ぐ + がせますExceptions:する→させますくる→ こさせます"
+      }
+    },
+    {
+      "slug": "Verb[passive]",
+      "title": "Verb［れる・られる］",
+      "title_with_furigana": "れる・られる (Passive)",
+      "patterns": [
+        "Examples:［る1］Verb ￫ 見（み）る + られる［る⁵］Verb ￫ 座（すわ）る + られる［う］Verb ￫ 歌（うた）う + われる［く］Verb ￫ 歩（ある）く + かれる［す］Verb ￫ 話（はな）す + される［つ］Verb ￫ 打（う）つ + たれる［ぬ］Verb ￫ 死（し）ぬ + なれる［ぶ］Verb ￫ 飛（と）ぶ + ばれる ［む］Verb ￫ 休（やす）む + まれる［ぐ］Verb ￫ 泳（およ）ぐ + がれるExceptions:する→されるくる→こられる",
+        "Examples:［る1］Verb ￫ 見（み）る + られます［る5］Verb ￫ 座（すわ）る + られます［う］Verb ￫ 歌（うた）う + われます［く］Verb ￫ 歩（ある）く + かれます［す］Verb ￫ 話（はな）す + されます［つ］Verb ￫ 打（う）つ + たれます［ぬ］Verb ￫ 死（し）ぬ + なれます［ぶ］Verb ￫ 飛（と）ぶ + ばれます ［む］Verb ￫ 休（やす）む + まれます［ぐ］Verb ￫ 泳（およ）ぐ + がれますExceptions:する→されます くる→こられます"
+      ],
+      "variants": {
+        "standard": "Examples:［る1］Verb ￫ 見（み）る + られる［る⁵］Verb ￫ 座（すわ）る + られる［う］Verb ￫ 歌（うた）う + われる［く］Verb ￫ 歩（ある）く + かれる［す］Verb ￫ 話（はな）す + される［つ］Verb ￫ 打（う）つ + たれる［ぬ］Verb ￫ 死（し）ぬ + なれる［ぶ］Verb ￫ 飛（と）ぶ + ばれる ［む］Verb ￫ 休（やす）む + まれる［ぐ］Verb ￫ 泳（およ）ぐ + がれるExceptions:する→されるくる→こられる",
+        "polite": "Examples:［る1］Verb ￫ 見（み）る + られます［る5］Verb ￫ 座（すわ）る + られます［う］Verb ￫ 歌（うた）う + われます［く］Verb ￫ 歩（ある）く + かれます［す］Verb ￫ 話（はな）す + されます［つ］Verb ￫ 打（う）つ + たれます［ぬ］Verb ￫ 死（し）ぬ + なれます［ぶ］Verb ￫ 飛（と）ぶ + ばれます ［む］Verb ￫ 休（やす）む + まれます［ぐ］Verb ￫ 泳（およ）ぐ + がれますExceptions:する→されます くる→こられます"
+      }
+    },
+    {
+      "slug": "でも-でも",
+      "title": "〜でも 〜でも",
+      "title_with_furigana": "でも〜でも",
+      "patterns": [
+        "［い］Adjective［て］ + も + ［い］Adjective［て］ + も［な］Adjective + でも + ［な］Adjective + でもNoun (A) + でも + Noun (B) + でも［い］Adjective［て］ + も + ［い］Adjective［て］ + も + Phrase［ない］［な］Adjective + でも + ［な］Adjective + でも + Phrase［ない］Noun (A) + でも + Noun (B) + でも + Phrase［ない］"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［て］ + も + ［い］Adjective［て］ + も［な］Adjective + でも + ［な］Adjective + でもNoun (A) + でも + Noun (B) + でも［い］Adjective［て］ + も + ［い］Adjective［て］ + も + Phrase［ない］［な］Adjective + でも + ［な］Adjective + でも + Phrase［ない］Noun (A) + でも + Noun (B) + でも + Phrase［ない］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ようと思う-おうと思う",
+      "title": "〜ようと思う・〜おうと思う",
+      "title_with_furigana": "う・よう + と思（おも）う",
+      "patterns": [
+        "Verb［よう］ + と思（おも）う(1)(1) と思（おも）っている",
+        "Verb［よう］ + と思（おも）います(1)(1) 思（おも）っています"
+      ],
+      "variants": {
+        "standard": "Verb［よう］ + と思（おも）う(1)(1) と思（おも）っている",
+        "polite": "Verb［よう］ + と思（おも）います(1)(1) 思（おも）っています"
+      }
+    },
+    {
+      "slug": "あとで",
+      "title": "あとで",
+      "title_with_furigana": "後（あと）で",
+      "patterns": [
+        "Verb［た］+ あとでNoun + の + あとで後（あと）で + PhraseVerb + のは + あとで"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ あとでNoun + の + あとで後（あと）で + PhraseVerb + のは + あとで",
+        "polite": null
+      }
+    },
+    {
+      "slug": "あまり-ない",
+      "title": "あまり～ない",
+      "title_with_furigana": "余（あま）り～ない",
+      "patterns": [
+        "あまり(1) + Verb［ない］あまり(1) + ［い］Adjective［ない］あまり(1) + Noun + ではない(2)あまり + ［な］Adjective + ではない(2)(1) あんまり(2) じゃない"
+      ],
+      "variants": {
+        "standard": "あまり(1) + Verb［ない］あまり(1) + ［い］Adjective［ない］あまり(1) + Noun + ではない(2)あまり + ［な］Adjective + ではない(2)(1) あんまり(2) じゃない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "いか",
+      "title": "いか",
+      "title_with_furigana": "以下（いか）",
+      "patterns": [
+        "Noun + Amount + 以下（いか）それ(1) + 以下（いか）(1) これ、あれ"
+      ],
+      "variants": {
+        "standard": "Noun + Amount + 以下（いか）それ(1) + 以下（いか）(1) これ、あれ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "いがい",
+      "title": "いがい",
+      "title_with_furigana": "以外（いがい）",
+      "patterns": [
+        "Verb + 以外（いがい）Noun + 以外（いがい）"
+      ],
+      "variants": {
+        "standard": "Verb + 以外（いがい）Noun + 以外（いがい）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "いたす",
+      "title": "いたす",
+      "title_with_furigana": "致（いた）す",
+      "patterns": [
+        "する ￫ いたすお + Verb［stem］+ いたすご(1) + ［する］ Verb + いたす(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する",
+        "する ￫ いたすお + Verb［stem］+ いたしますご(1) + ［する］ Verb + いたします(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する"
+      ],
+      "variants": {
+        "standard": "する ￫ いたすお + Verb［stem］+ いたすご(1) + ［する］ Verb + いたす(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する",
+        "polite": "する ￫ いたすお + Verb［stem］+ いたしますご(1) + ［する］ Verb + いたします(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する"
+      }
+    },
+    {
+      "slug": "いらっしゃる",
+      "title": "いらっしゃる",
+      "title_with_furigana": "いらっしゃる",
+      "patterns": [
+        "いる・くる・いく ￫ いらっしゃるVerb［ている］ ￫ Verb［て］+ いらっしゃるConjugationsVerb［る］ ￫ いらっしゃるVerb［ない］ ￫ いらっしゃらないVerb［た］ ￫ いらっしゃったVerb［なかった］ ￫ いらっしゃらなかった",
+        "います・きます・いきます ￫ いらっしゃいますVerb［ている］ ￫ Verb［て］+ いらっしゃいますConjugationsVerb［る］ ￫ いらっしゃいますVerb［ない］ ￫ いらっしゃいませんVerb［た］ ￫ いらっしゃいましたVerb［なかった］ ￫ いらっしゃいませんでした"
+      ],
+      "variants": {
+        "standard": "いる・くる・いく ￫ いらっしゃるVerb［ている］ ￫ Verb［て］+ いらっしゃるConjugationsVerb［る］ ￫ いらっしゃるVerb［ない］ ￫ いらっしゃらないVerb［た］ ￫ いらっしゃったVerb［なかった］ ￫ いらっしゃらなかった",
+        "polite": "います・きます・いきます ￫ いらっしゃいますVerb［ている］ ￫ Verb［て］+ いらっしゃいますConjugationsVerb［る］ ￫ いらっしゃいますVerb［ない］ ￫ いらっしゃいませんVerb［た］ ￫ いらっしゃいましたVerb［なかった］ ￫ いらっしゃいませんでした"
+      }
+    },
+    {
+      "slug": "お-する",
+      "title": "お〜する",
+      "title_with_furigana": "お〜する",
+      "patterns": [
+        "お + Verb［stem］+ するご(1) + する［Verb］ + する(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する",
+        "お + Verb［stem］+ しますご(1) + する［Verb］ + します(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する"
+      ],
+      "variants": {
+        "standard": "お + Verb［stem］+ するご(1) + する［Verb］ + する(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する",
+        "polite": "お + Verb［stem］+ しますご(1) + する［Verb］ + します(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する"
+      }
+    },
+    {
+      "slug": "おわる",
+      "title": "おわる",
+      "title_with_furigana": "終（お）わる",
+      "patterns": [
+        "Verb［stem］+ 終（お）わる",
+        "Verb［stem］+ 終（お）わります"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ 終（お）わる",
+        "polite": "Verb［stem］+ 終（お）わります"
+      }
+    },
+    {
+      "slug": "お-ください",
+      "title": "お～ください ",
+      "title_with_furigana": "お～ください",
+      "patterns": [
+        "お + Verb［stem］+ ください"
+      ],
+      "variants": {
+        "standard": "お + Verb［stem］+ ください",
+        "polite": null
+      }
+    },
+    {
+      "slug": "お-になる",
+      "title": "お～になる ",
+      "title_with_furigana": "お～になる",
+      "patterns": [
+        "お + Verb［stem］+ になるご(1) + ［する］Verb + になるいく・くる・いる ￫ おいでになる(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する",
+        "お + Verb［stem］+ になりますご(1) + ［する］Verb + になりますいきます・きます・います ￫ おいでになります(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する"
+      ],
+      "variants": {
+        "standard": "お + Verb［stem］+ になるご(1) + ［する］Verb + になるいく・くる・いる ￫ おいでになる(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する",
+        "polite": "お + Verb［stem］+ になりますご(1) + ［する］Verb + になりますいきます・きます・います ￫ おいでになります(1) お, limited to ［する］Verbs like: 電話（でんわ）する、勉強（べんきょう）する、散歩（さんぽ）する"
+      }
+    },
+    {
+      "slug": "かい",
+      "title": "かい",
+      "title_with_furigana": "かい",
+      "patterns": [
+        "Verb + （の） + かい ［い］Adjective + （の） + かい Noun + （なの） + かい ［な］Adjective + （なの） + かい"
+      ],
+      "variants": {
+        "standard": "Verb + （の） + かい ［い］Adjective + （の） + かい Noun + （なの） + かい ［な］Adjective + （なの） + かい",
+        "polite": null
+      }
+    },
+    {
+      "slug": "かしら",
+      "title": "かしら",
+      "title_with_furigana": "かしら",
+      "patterns": [
+        "Phrase + かしら"
+      ],
+      "variants": {
+        "standard": "Phrase + かしら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "かた",
+      "title": "かた",
+      "title_with_furigana": "方（かた）",
+      "patterns": [
+        "Verb［stem］+ 方（かた）［する］Verb + の + 仕方（しかた）Noun + の + Verb［stem］+ 方（かた）Examples:飲（の）みます + 方（かた）勉強（べんきょう）+ の + 仕方（しかた）"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ 方（かた）［する］Verb + の + 仕方（しかた）Noun + の + Verb［stem］+ 方（かた）Examples:飲（の）みます + 方（かた）勉強（べんきょう）+ の + 仕方（しかた）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "かどうか",
+      "title": "かどうか",
+      "title_with_furigana": "かどうか",
+      "patterns": [
+        "Verb + か + どう + か + Phrase［い］Adjective + か + どう + か + Phrase［な］Adjective + か + どう + か + PhraseNoun + か + どう + か + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb + か + どう + か + Phrase［い］Adjective + か + どう + か + Phrase［な］Adjective + か + どう + か + PhraseNoun + か + どう + か + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "かな",
+      "title": "かな",
+      "title_with_furigana": "かな",
+      "patterns": [
+        "Sentence + かな"
+      ],
+      "variants": {
+        "standard": "Sentence + かな",
+        "polite": null
+      }
+    }
+  ]
+}

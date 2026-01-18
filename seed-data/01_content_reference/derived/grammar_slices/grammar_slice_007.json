@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "slice_index": 7,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "をもって",
+      "title": "をもって",
+      "title_with_furigana": "をもって",
+      "patterns": [
+        "Time-Related Expression + をもって以上（いじょう）(1) + をもって(1) これ",
+        "Time-Related Expression + をもちまして以上（いじょう）(1) + をもちまして(1) これ"
+      ],
+      "variants": {
+        "standard": "Time-Related Expression + をもって以上（いじょう）(1) + をもって(1) これ",
+        "polite": "Time-Related Expression + をもちまして以上（いじょう）(1) + をもちまして(1) これ"
+      }
+    },
+    {
+      "slug": "をものともせず",
+      "title": "をものともせず",
+      "title_with_furigana": "をものともせず",
+      "patterns": [
+        "Verb + の + をものともせず（に）［い］Adjective + の + をものともせず（に）［な］Adjective + な + の + をものともせず（に）Noun + をものともせず（に）"
+      ],
+      "variants": {
+        "standard": "Verb + の + をものともせず（に）［い］Adjective + の + をものともせず（に）［な］Adjective + な + の + をものともせず（に）Noun + をものともせず（に）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "をよそに",
+      "title": "をよそに",
+      "title_with_furigana": "を余所（よそ）に",
+      "patterns": [
+        "Noun + をよそにPhrase + の + をよそに"
+      ],
+      "variants": {
+        "standard": "Noun + をよそにPhrase + の + をよそに",
+        "polite": null
+      }
+    },
+    {
+      "slug": "を以て",
+      "title": "を以て",
+      "title_with_furigana": "を以（もっ）て",
+      "patterns": [
+        "Noun + をもって"
+      ],
+      "variants": {
+        "standard": "Noun + をもって",
+        "polite": null
+      }
+    },
+    {
+      "slug": "を余儀なくさせる",
+      "title": "を余儀なくさせる",
+      "title_with_furigana": "を余儀（よぎ）なくさせる",
+      "patterns": [
+        "Noun + を余儀（よぎ）なくさせるVerb + こと + を余儀（よぎ）なくさせる",
+        "Noun + を余儀（よぎ）なくさせますVerb + こと + を余儀（よぎ）なくさせます"
+      ],
+      "variants": {
+        "standard": "Noun + を余儀（よぎ）なくさせるVerb + こと + を余儀（よぎ）なくさせる",
+        "polite": "Noun + を余儀（よぎ）なくさせますVerb + こと + を余儀（よぎ）なくさせます"
+      }
+    },
+    {
+      "slug": "を余儀なくされる",
+      "title": "を余儀なくされる",
+      "title_with_furigana": "を余儀（よぎ）なくされる",
+      "patterns": [
+        "Noun + を余儀（よぎ）なくされる",
+        "Noun + を余儀（よぎ）なくされます"
+      ],
+      "variants": {
+        "standard": "Noun + を余儀（よぎ）なくされる",
+        "polite": "Noun + を余儀（よぎ）なくされます"
+      }
+    },
+    {
+      "slug": "を兼ねて",
+      "title": "を兼ねて",
+      "title_with_furigana": "を兼（か）ねて",
+      "patterns": [
+        "Noun + を(1) + 兼（か）ねて(1) も"
+      ],
+      "variants": {
+        "standard": "Noun + を(1) + 兼（か）ねて(1) も",
+        "polite": null
+      }
+    },
+    {
+      "slug": "を前提に",
+      "title": "を前提に",
+      "title_with_furigana": "を前提（ぜんてい）に",
+      "patterns": [
+        "Noun + を前提（ぜんてい）に(1)Verb + こと + を前提（ぜんてい）に(1)(1) として、にして"
+      ],
+      "variants": {
+        "standard": "Noun + を前提（ぜんてい）に(1)Verb + こと + を前提（ぜんてい）に(1)(1) として、にして",
+        "polite": null
+      }
+    },
+    {
+      "slug": "を機に",
+      "title": "を機に",
+      "title_with_furigana": "を機（き）に",
+      "patterns": [
+        "Verb + の + を機（き）に（して）Noun + を機（き）に（して）"
+      ],
+      "variants": {
+        "standard": "Verb + の + を機（き）に（して）Noun + を機（き）に（して）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "を皮切りに",
+      "title": "を皮切りに",
+      "title_with_furigana": "を皮切（かわき）りに",
+      "patterns": [
+        "Noun + を皮切（かわき）りにして(1)Verb［る］(2) + の + を皮切（かわき）りにして(1)(1) を皮切（かわき）りとして(2) Verb［た］"
+      ],
+      "variants": {
+        "standard": "Noun + を皮切（かわき）りにして(1)Verb［る］(2) + の + を皮切（かわき）りにして(1)(1) を皮切（かわき）りとして(2) Verb［た］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "を禁じ得ない",
+      "title": "を禁じ得ない",
+      "title_with_furigana": "を禁（きん）じ得（え）ない",
+      "patterns": [
+        "Noun + を禁（きん）じ得（え）ないVerb + の + を禁（きん）じ得（え）ない",
+        "Noun + を禁（きん）じ得（え）ませんVerb + の + を禁（きん）じ得（え）ません"
+      ],
+      "variants": {
+        "standard": "Noun + を禁（きん）じ得（え）ないVerb + の + を禁（きん）じ得（え）ない",
+        "polite": "Noun + を禁（きん）じ得（え）ませんVerb + の + を禁（きん）じ得（え）ません"
+      }
+    },
+    {
+      "slug": "を経て",
+      "title": "を経て",
+      "title_with_furigana": "を経（へ）て",
+      "patterns": [
+        "Noun + を経（へ）て"
+      ],
+      "variants": {
+        "standard": "Noun + を経（へ）て",
+        "polite": null
+      }
+    },
+    {
+      "slug": "を踏まえて",
+      "title": "を踏まえて",
+      "title_with_furigana": "を踏（ふ）まえて",
+      "patterns": [
+        "Noun + を踏（ふ）まえ（て）(1)Noun (A) + を踏（ふ）まえた(2) + Noun (B)(1) を踏（ふ）まえた上で(2) を踏（ふ）まえての"
+      ],
+      "variants": {
+        "standard": "Noun + を踏（ふ）まえ（て）(1)Noun (A) + を踏（ふ）まえた(2) + Noun (B)(1) を踏（ふ）まえた上で(2) を踏（ふ）まえての",
+        "polite": null
+      }
+    },
+    {
+      "slug": "を限りに",
+      "title": "を限りに",
+      "title_with_furigana": "を限（かぎ）りに",
+      "patterns": [
+        "Noun + を限（かぎ）りにNoun + 限（かぎ）りで"
+      ],
+      "variants": {
+        "standard": "Noun + を限（かぎ）りにNoun + 限（かぎ）りで",
+        "polite": null
+      }
+    },
+    {
+      "slug": "んがため-に",
+      "title": "んがため(に)",
+      "title_with_furigana": "んが為（ため）に",
+      "patterns": [
+        "Verb［ない］+ ん + が + ため（に）Verb［ない］+ ん + が + ため + の + NounExceptions:する ￫ せんがため"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ ん + が + ため（に）Verb［ない］+ ん + が + ため + の + NounExceptions:する ￫ せんがため",
+        "polite": null
+      }
+    },
+    {
+      "slug": "んばかりに",
+      "title": "んばかりに",
+      "title_with_furigana": "んばかりに",
+      "patterns": [
+        "Verb［ない］+ ん + ばかり + にVerb［ない］+ ん + ばかり + の + Noun"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ ん + ばかり + にVerb［ない］+ ん + ばかり + の + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "並み",
+      "title": "並み",
+      "title_with_furigana": "並（な）み",
+      "patterns": [
+        "Noun + 並（な）み + だNoun + 並（な）み + の + NounNoun + 並（な）み + に + Phrase",
+        "Noun + 並（な）み + ですNoun + 並（な）み + の + NounNoun + 並（な）み + に + Phrase"
+      ],
+      "variants": {
+        "standard": "Noun + 並（な）み + だNoun + 並（な）み + の + NounNoun + 並（な）み + に + Phrase",
+        "polite": "Noun + 並（な）み + ですNoun + 並（な）み + の + NounNoun + 並（な）み + に + Phrase"
+      }
+    },
+    {
+      "slug": "以前",
+      "title": "以前",
+      "title_with_furigana": "以前（いぜん）",
+      "patterns": [
+        "Noun(1) + 以前（いぜん）（に） Noun(1) (A) + 以前（いぜん） + の + Noun (B) (1) A(2) + (Antonym) A(2), Verb (A) + Verb (A)［ない］(2) (2) ［な］Adjective、［い］Adjective"
+      ],
+      "variants": {
+        "standard": "Noun(1) + 以前（いぜん）（に） Noun(1) (A) + 以前（いぜん） + の + Noun (B) (1) A(2) + (Antonym) A(2), Verb (A) + Verb (A)［ない］(2) (2) ［な］Adjective、［い］Adjective",
+        "polite": null
+      }
+    },
+    {
+      "slug": "塗れ",
+      "title": "塗れ",
+      "title_with_furigana": "塗（まみ）れ",
+      "patterns": [
+        "Noun + まみれNoun + まみれ + の + NounNoun + まみれ + になって + Phrase"
+      ],
+      "variants": {
+        "standard": "Noun + まみれNoun + まみれ + の + NounNoun + まみれ + になって + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "如く-如き-如し",
+      "title": "如く・如き・如し",
+      "title_with_furigana": "如（ごと）く",
+      "patterns": [
+        "Noun + の(1) + ごとし。Noun + の(1) + ごとくNoun + の(1) + ごとき + NounVerb + が(2) + ごとし。Verb + が(2) + ごとくVerb + が(2) + ごとき + Noun,(1)であるが(2) かの"
+      ],
+      "variants": {
+        "standard": "Noun + の(1) + ごとし。Noun + の(1) + ごとくNoun + の(1) + ごとき + NounVerb + が(2) + ごとし。Verb + が(2) + ごとくVerb + が(2) + ごとき + Noun,(1)であるが(2) かの",
+        "polite": null
+      }
+    },
+    {
+      "slug": "如何",
+      "title": "如何",
+      "title_with_furigana": "如何（いかん）",
+      "patterns": [
+        "Noun + （の）+ 如何（いかん） + で（は） (1)Noun + （の）+ 如何（いかん） + だ(2)。(1) によって（は）(2) である"
+      ],
+      "variants": {
+        "standard": "Noun + （の）+ 如何（いかん） + で（は） (1)Noun + （の）+ 如何（いかん） + だ(2)。(1) によって（は）(2) である",
+        "polite": null
+      }
+    },
+    {
+      "slug": "始末だ",
+      "title": "始末だ",
+      "title_with_furigana": "始末（しまつ）だ",
+      "patterns": [
+        "Verb[る] + 始末（しまつ）だこの始末（しまつ）だ"
+      ],
+      "variants": {
+        "standard": "Verb[る] + 始末（しまつ）だこの始末（しまつ）だ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "折には",
+      "title": "折には",
+      "title_with_furigana": "折（おり）には",
+      "patterns": [
+        "Verb + 折（おり）（に(1)）［い］Adjective + 折（おり）（に(1)）［な］Adjective + な + 折（おり）（に(1)）Noun + の + 折（おり）（に(1)）(1) には、は"
+      ],
+      "variants": {
+        "standard": "Verb + 折（おり）（に(1)）［い］Adjective + 折（おり）（に(1)）［な］Adjective + な + 折（おり）（に(1)）Noun + の + 折（おり）（に(1)）(1) には、は",
+        "polite": null
+      }
+    },
+    {
+      "slug": "極まりない-極まる",
+      "title": "極まりない・極まる",
+      "title_with_furigana": "極（きわ）まりない",
+      "patterns": [
+        "［な］Adjective + （な + こと） + 極（きわ）まりない［な］Adjective + （な + こと） + 極（きわ）まりない + Noun［な］Adjective + 極（きわ）まる［な］Adjective + 極（きわ）まる + Noun ［い］Adjective + こと + 極（きわ）まりない［い］Adjective + こと + 極（きわ）まりない + Noun"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + （な + こと） + 極（きわ）まりない［な］Adjective + （な + こと） + 極（きわ）まりない + Noun［な］Adjective + 極（きわ）まる［な］Adjective + 極（きわ）まる + Noun ［い］Adjective + こと + 極（きわ）まりない［い］Adjective + こと + 極（きわ）まりない + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "次第です",
+      "title": "次第です",
+      "title_with_furigana": "次第（しだい）です",
+      "patterns": [
+        "Verb + 次第（しだい） + です"
+      ],
+      "variants": {
+        "standard": "Verb + 次第（しだい） + です",
+        "polite": null
+      }
+    }
+  ]
+}

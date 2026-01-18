@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "slice_index": 11,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "てならない",
+      "title": "てならない",
+      "title_with_furigana": "～てならない",
+      "patterns": [
+        "Verb［て］+ ならない［い］Adjective［て］+ ならない［な］Adjective + で + ならない",
+        "Verb［て］+ ならない［い］Adjective［て］+ なりません［な］Adjective + で + なりません"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ ならない［い］Adjective［て］+ ならない［な］Adjective + で + ならない",
+        "polite": "Verb［て］+ ならない［い］Adjective［て］+ なりません［な］Adjective + で + なりません"
+      }
+    },
+    {
+      "slug": "ては",
+      "title": "ては",
+      "title_with_furigana": "～ては",
+      "patterns": [
+        "Verb［て］+ は(1)［い］Adjective［て］+ は［な］Adjective + では(2)Noun + では(2)(1) Verb［て］ + ちゃ(2) じゃ"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ は(1)［い］Adjective［て］+ は［な］Adjective + では(2)Noun + では(2)(1) Verb［て］ + ちゃ(2) じゃ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ては-ては",
+      "title": "ては〜ては",
+      "title_with_furigana": "～ては〜ては",
+      "patterns": [
+        "Verb［て］(A) + は + Verb［て］(B) + はVerb［て］(A) + は + Verb［て］(A) + は"
+      ],
+      "variants": {
+        "standard": "Verb［て］(A) + は + Verb［て］(B) + はVerb［て］(A) + は + Verb［て］(A) + は",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てはいられない",
+      "title": "てはいられない",
+      "title_with_furigana": "～ては居（い）られない",
+      "patterns": [
+        "Verb［て］+ はいられない［い］Adjective［て］+ はいられない［な］Adjective + では(1) + いられないNoun + では(1) + いられない(1) じゃ",
+        "Verb［て］+ はいられません［い］Adjective［て］+ はいられません［な］Adjective + では(1) + いられませんNoun + では(1) + いられません(1) じゃ"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ はいられない［い］Adjective［て］+ はいられない［な］Adjective + では(1) + いられないNoun + では(1) + いられない(1) じゃ",
+        "polite": "Verb［て］+ はいられません［い］Adjective［て］+ はいられません［な］Adjective + では(1) + いられませんNoun + では(1) + いられません(1) じゃ"
+      }
+    },
+    {
+      "slug": "てはならない",
+      "title": "てはならない",
+      "title_with_furigana": "～ては成（な）らない",
+      "patterns": [
+        "Verb［て］+ はならない",
+        "Verb［て］+ はなりません"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ はならない",
+        "polite": "Verb［て］+ はなりません"
+      }
+    },
+    {
+      "slug": "て当然だ",
+      "title": "て当然だ",
+      "title_with_furigana": "～て当然（とうぜん）だ",
+      "patterns": [
+        "Verb［て］+ 当然（とうぜん） + だ［い］Adjective［て］+ 当然（とうぜん） + だ［な］Adjective + で + 当然（とうぜん） + だ",
+        "Verb［て］+ 当然（とうぜん） + です［い］Adjective［て］+ 当然（とうぜん） + です［な］Adjective + で + 当然（とうぜん） + です"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ 当然（とうぜん） + だ［い］Adjective［て］+ 当然（とうぜん） + だ［な］Adjective + で + 当然（とうぜん） + だ",
+        "polite": "Verb［て］+ 当然（とうぜん） + です［い］Adjective［て］+ 当然（とうぜん） + です［な］Adjective + で + 当然（とうぜん） + です"
+      }
+    },
+    {
+      "slug": "でしかない",
+      "title": "でしかない",
+      "title_with_furigana": "でしかない",
+      "patterns": [
+        "Noun + でしかない",
+        "Noun + でしかありません"
+      ],
+      "variants": {
+        "standard": "Noun + でしかない",
+        "polite": "Noun + でしかありません"
+      }
+    },
+    {
+      "slug": "ということは",
+      "title": "ということは",
+      "title_with_furigana": "と言（い）う事（こと）は",
+      "patterns": [
+        "Phrase + ということは + Phrase"
+      ],
+      "variants": {
+        "standard": "Phrase + ということは + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "というものだ",
+      "title": "というものだ",
+      "title_with_furigana": "と言（い）うものだ",
+      "patterns": [
+        "Phrase + というものだ",
+        "Phrase + というものです"
+      ],
+      "variants": {
+        "standard": "Phrase + というものだ",
+        "polite": "Phrase + というものです"
+      }
+    },
+    {
+      "slug": "というものでもない",
+      "title": "というものでもない",
+      "title_with_furigana": "と言（い）うものでもない",
+      "patterns": [
+        "Verb + というものではない(1)［な］Adjective + というものではない(1)［い］Adjective + というものではない(1)Noun + というものではない(1)(1) でもない、じゃない",
+        "Verb + というものではありません(1)［な］Adjective + というものではありません(1)［い］Adjective + というものではありません(1)Noun + というものではありません(1)(1) でもありません、じゃありません"
+      ],
+      "variants": {
+        "standard": "Verb + というものではない(1)［な］Adjective + というものではない(1)［い］Adjective + というものではない(1)Noun + というものではない(1)(1) でもない、じゃない",
+        "polite": "Verb + というものではありません(1)［な］Adjective + というものではありません(1)［い］Adjective + というものではありません(1)Noun + というものではありません(1)(1) でもありません、じゃありません"
+      }
+    },
+    {
+      "slug": "というわけではない",
+      "title": "というわけではない",
+      "title_with_furigana": "と言（い）う訳（わけ）ではない",
+      "patterns": [
+        "Verb + という + わけでは(1)ない［い］Adjective + という + わけでは(1)ない［な］Adjective +（だ）+ という + わけでは(1)ない Noun +（だ）+ という + わけでは(1)ない(1) じゃ",
+        "Verb + という + わけでは(1)ありません［い］Adjective + という + わけでは(1)ありません(2)［な］Adjective +（だ）+ という + わけでは(1)ありません(2) Noun +（だ）+ という + わけでは(1)ありません(2)(1) じゃ(2) ないです"
+      ],
+      "variants": {
+        "standard": "Verb + という + わけでは(1)ない［い］Adjective + という + わけでは(1)ない［な］Adjective +（だ）+ という + わけでは(1)ない Noun +（だ）+ という + わけでは(1)ない(1) じゃ",
+        "polite": "Verb + という + わけでは(1)ありません［い］Adjective + という + わけでは(1)ありません(2)［な］Adjective +（だ）+ という + わけでは(1)ありません(2) Noun +（だ）+ という + わけでは(1)ありません(2)(1) じゃ(2) ないです"
+      }
+    },
+    {
+      "slug": "という点から考えると",
+      "title": "という点から考えると",
+      "title_with_furigana": "と言（い）う点（てん）から考（かんが）えると",
+      "patterns": [
+        "Noun + の点（てん）から考（かんが）えるとNoun + という点（てん）から考（かんが）えるとVerb + という点（てん）から考（かんが）えるとその(1) + 点（てん）から考（かんが）えると(1) そうした、そういう"
+      ],
+      "variants": {
+        "standard": "Noun + の点（てん）から考（かんが）えるとNoun + という点（てん）から考（かんが）えるとVerb + という点（てん）から考（かんが）えるとその(1) + 点（てん）から考（かんが）えると(1) そうした、そういう",
+        "polite": null
+      }
+    },
+    {
+      "slug": "という風に",
+      "title": "という風に",
+      "title_with_furigana": "と言（い）う風（ふう）に",
+      "patterns": [
+        "Verb + というふうに + Phrase(Topic)は(Method) + というふうに + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb + というふうに + Phrase(Topic)は(Method) + というふうに + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "といった",
+      "title": "といった",
+      "title_with_furigana": "といった",
+      "patterns": [
+        "Noun + といった + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + といった + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とか",
+      "title": "とか",
+      "title_with_furigana": "とか",
+      "patterns": [
+        "Verb + とか［い］Adjective + とか［な］Adjective + とかNoun + とか"
+      ],
+      "variants": {
+        "standard": "Verb + とか［い］Adjective + とか［な］Adjective + とかNoun + とか",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ところだった2",
+      "title": "ところだった ②",
+      "title_with_furigana": "ところだった ②",
+      "patterns": [
+        "Verb［る］ + ところだった",
+        "Verb［る］ + ところでした"
+      ],
+      "variants": {
+        "standard": "Verb［る］ + ところだった",
+        "polite": "Verb［る］ + ところでした"
+      }
+    },
+    {
+      "slug": "ところを見ると",
+      "title": "ところを見ると",
+      "title_with_furigana": "ところを見（み）ると",
+      "patterns": [
+        "Verb + ところを見（み）ると"
+      ],
+      "variants": {
+        "standard": "Verb + ところを見（み）ると",
+        "polite": null
+      }
+    },
+    {
+      "slug": "としては",
+      "title": "としては",
+      "title_with_furigana": "としては",
+      "patterns": [
+        "Noun + としては"
+      ],
+      "variants": {
+        "standard": "Noun + としては",
+        "polite": null
+      }
+    },
+    {
+      "slug": "としても",
+      "title": "としても",
+      "title_with_furigana": "としても",
+      "patterns": [
+        "Verb + としても［い］Adjective + としても［な］Adjective + （だ）+ としてもNoun + （だ）+ としても"
+      ],
+      "variants": {
+        "standard": "Verb + としても［い］Adjective + としても［な］Adjective + （だ）+ としてもNoun + （だ）+ としても",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とっくに",
+      "title": "とっくに",
+      "title_with_furigana": "疾（と）っくに",
+      "patterns": [
+        "とっくに + Phrase"
+      ],
+      "variants": {
+        "standard": "とっくに + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とも",
+      "title": "とも",
+      "title_with_furigana": "とも",
+      "patterns": [
+        "Verb［おう］ + ともVerb［なくて］ + とも［な］Adjective + であろう + とも［い］Adjective［く］(1) + とも(1) ［い］Adjective［かろう］"
+      ],
+      "variants": {
+        "standard": "Verb［おう］ + ともVerb［なくて］ + とも［な］Adjective + であろう + とも［い］Adjective［く］(1) + とも(1) ［い］Adjective［かろう］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "と考えられる",
+      "title": "と考えられる",
+      "title_with_furigana": "と考（かんが）えられる",
+      "patterns": [
+        "Phrase + と考（かんが）えられる",
+        "Phrase + と考（かんが）えられます"
+      ],
+      "variants": {
+        "standard": "Phrase + と考（かんが）えられる",
+        "polite": "Phrase + と考（かんが）えられます"
+      }
+    },
+    {
+      "slug": "どうせ",
+      "title": "どうせ",
+      "title_with_furigana": "どうせ",
+      "patterns": [
+        "どうせ + Phrase"
+      ],
+      "variants": {
+        "standard": "どうせ + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "どうやら",
+      "title": "どうやら",
+      "title_with_furigana": "どうやら",
+      "patterns": [
+        "どうやら + Phrase + みたいだ(1)(1) ようだ、そうだ 、らしい、って 感じだ"
+      ],
+      "variants": {
+        "standard": "どうやら + Phrase + みたいだ(1)(1) ようだ、そうだ 、らしい、って 感じだ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "どころではない",
+      "title": "どころではない",
+      "title_with_furigana": "どころではない",
+      "patterns": [
+        "Phrase + どころ + ではないPhrase + どころ + じゃない",
+        "Phrase + どころ + ではありませんPhrase + どころ + じゃありません"
+      ],
+      "variants": {
+        "standard": "Phrase + どころ + ではないPhrase + どころ + じゃない",
+        "polite": "Phrase + どころ + ではありませんPhrase + どころ + じゃありません"
+      }
+    }
+  ]
+}

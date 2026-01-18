@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "slice_index": 23,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "ほど",
+      "title": "ほど",
+      "title_with_furigana": "程（ほど）",
+      "patterns": [
+        "Verb + ほど［い］Adjective + ほど［な］Adjective + な + ほどNoun + ほど"
+      ],
+      "variants": {
+        "standard": "Verb + ほど［い］Adjective + ほど［な］Adjective + な + ほどNoun + ほど",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ほど～ない",
+      "title": "ほど～ない",
+      "title_with_furigana": "程（ほど）～ない",
+      "patterns": [
+        "Verb + ほど + Verb［ない］(1)Noun + ほど + Verb［ない］(1)(1) ［い］Adjective［ない］、［な］Adjective + ではない、［な］Adjective + じゃない"
+      ],
+      "variants": {
+        "standard": "Verb + ほど + Verb［ない］(1)Noun + ほど + Verb［ない］(1)(1) ［い］Adjective［ない］、［な］Adjective + ではない、［な］Adjective + じゃない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "まさか",
+      "title": "まさか",
+      "title_with_furigana": "まさか",
+      "patterns": [
+        "まさか + Phrase"
+      ],
+      "variants": {
+        "standard": "まさか + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ますます",
+      "title": "ますます",
+      "title_with_furigana": "益々（ますます）",
+      "patterns": [
+        "ますます + Phrase"
+      ],
+      "variants": {
+        "standard": "ますます + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "まま",
+      "title": "まま(に)",
+      "title_with_furigana": "ままに (As Is)",
+      "patterns": [
+        "Verb［た］(1) + まま［い］Adjective + まま［な］Adjective + な + ままNoun + の + まま(1) Verb［ない］"
+      ],
+      "variants": {
+        "standard": "Verb［た］(1) + まま［い］Adjective + まま［な］Adjective + な + ままNoun + の + まま(1) Verb［ない］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "まるで-ようだ",
+      "title": "まるで…ようだ",
+      "title_with_furigana": "まるで～様（よう）だ",
+      "patterns": [
+        "まるで + Verb + みたい(1) + だまるで + ［い］Adjective + みたい(1) + だまるで + ［な］Adjective + みたい(2) + だまるで + Noun + みたい(3) + だ(1) よう(2) なよう(3) のよう",
+        "まるで + Verb + みたい(1) + ですまるで + ［い］Adjective + みたい(1) + ですまるで + ［な］Adjective + みたい(2) + ですまるで + Noun + みたい(3) + です(1) よう(2) なよう(3) のよう"
+      ],
+      "variants": {
+        "standard": "まるで + Verb + みたい(1) + だまるで + ［い］Adjective + みたい(1) + だまるで + ［な］Adjective + みたい(2) + だまるで + Noun + みたい(3) + だ(1) よう(2) なよう(3) のよう",
+        "polite": "まるで + Verb + みたい(1) + ですまるで + ［い］Adjective + みたい(1) + ですまるで + ［な］Adjective + みたい(2) + ですまるで + Noun + みたい(3) + です(1) よう(2) なよう(3) のよう"
+      }
+    },
+    {
+      "slug": "み",
+      "title": "み",
+      "title_with_furigana": "味（み）",
+      "patterns": [
+        "［な］Adjective + み［い］Adjective［い］+ み"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + み［い］Adjective［い］+ み",
+        "polite": null
+      }
+    },
+    {
+      "slug": "むしろ",
+      "title": "むしろ",
+      "title_with_furigana": "むしろ",
+      "patterns": [
+        "むしろ + (Preferred Choice) Phrase"
+      ],
+      "variants": {
+        "standard": "むしろ + (Preferred Choice) Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "めったに-ない",
+      "title": "めったに〜ない",
+      "title_with_furigana": "滅多（めった）に〜ない",
+      "patterns": [
+        "めったに + Verb［ない］Noun + は + めったにない",
+        "めったに + Verb［ない］Noun + は + めったにありません"
+      ],
+      "variants": {
+        "standard": "めったに + Verb［ない］Noun + は + めったにない",
+        "polite": "めったに + Verb［ない］Noun + は + めったにありません"
+      }
+    },
+    {
+      "slug": "もしかしたら",
+      "title": "もしかしたら",
+      "title_with_furigana": "もしかしたら",
+      "patterns": [
+        "もしかしたら(1) + Phrase +（かもしれない）(1) もしかして、もしかすると"
+      ],
+      "variants": {
+        "standard": "もしかしたら(1) + Phrase +（かもしれない）(1) もしかして、もしかすると",
+        "polite": null
+      }
+    },
+    {
+      "slug": "もしも～なら・もしも～でも",
+      "title": "もしも～なら・もしも～でも",
+      "title_with_furigana": "もしも～なら",
+      "patterns": [
+        "もしも + Phrase［なら］(1)(1) Phrase［ば］、Phrase［と］、Phrase［ても］"
+      ],
+      "variants": {
+        "standard": "もしも + Phrase［なら］(1)(1) Phrase［ば］、Phrase［と］、Phrase［ても］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "もっとも",
+      "title": "もっとも",
+      "title_with_furigana": "尤（もっと）も",
+      "patterns": [
+        "Phrase (A)。もっとも + Phrase (B)。"
+      ],
+      "variants": {
+        "standard": "Phrase (A)。もっとも + Phrase (B)。",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ものだ",
+      "title": "ものだ",
+      "title_with_furigana": "ものだ",
+      "patterns": [
+        "Verb + もの(1) + だ(2)［い］Adjective + もの(1) + だ(2)［な］Adjective + な + もの(1) + だ(2)(1) もん(2) ではない、じゃない"
+      ],
+      "variants": {
+        "standard": "Verb + もの(1) + だ(2)［い］Adjective + もの(1) + だ(2)［な］Adjective + な + もの(1) + だ(2)(1) もん(2) ではない、じゃない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "もの-もん",
+      "title": "もの・もん",
+      "title_with_furigana": "もの・もん",
+      "patterns": [
+        "Verb + （んだ） + もの(1)い-Adj + （んだ） + もの(1)な-Adj + （なん） + だ + もの(1)Noun + （なん） + だ + もの(1)(1) もん",
+        "Verb + （んです） + もの(1)い-Adj + （んです） + もの(1)な-Adj + （なん） + です + もの(1)Noun + （なん） + です + もの(1)(1) もん"
+      ],
+      "variants": {
+        "standard": "Verb + （んだ） + もの(1)い-Adj + （んだ） + もの(1)な-Adj + （なん） + だ + もの(1)Noun + （なん） + だ + もの(1)(1) もん",
+        "polite": "Verb + （んです） + もの(1)い-Adj + （んです） + もの(1)な-Adj + （なん） + です + もの(1)Noun + （なん） + です + もの(1)(1) もん"
+      }
+    },
+    {
+      "slug": "ような気がする",
+      "title": "ような気がする",
+      "title_with_furigana": "様（よう）な気（き）がする",
+      "patterns": [
+        "Verb + （ような） + 気（き）がする［い］Adjective + （ような） + 気（き）がするNoun + （の + ような ）気（き）がする［な］Adjective + （な(1) + ような） + 気（き）がする(1) の",
+        "Verb + （ような） + 気（き）がします［い］Adjective + （ような） + 気（き）がしますNoun + （の + ような ）気（き）がします［な］Adjective + （な(1) + ような） + 気（き）がします(1) の"
+      ],
+      "variants": {
+        "standard": "Verb + （ような） + 気（き）がする［い］Adjective + （ような） + 気（き）がするNoun + （の + ような ）気（き）がする［な］Adjective + （な(1) + ような） + 気（き）がする(1) の",
+        "polite": "Verb + （ような） + 気（き）がします［い］Adjective + （ような） + 気（き）がしますNoun + （の + ような ）気（き）がします［な］Adjective + （な(1) + ような） + 気（き）がします(1) の"
+      }
+    },
+    {
+      "slug": "わけがない",
+      "title": "わけがない",
+      "title_with_furigana": "訳（わけ）がない",
+      "patterns": [
+        "Verb［る］(1) + わけがない［な］Adjective + な + わけがない［い］Adjective + わけがない(1) Verb［た］",
+        "Verb［る］(1) + わけがありません［な］Adjective + な + わけがありません［い］Adjective + わけがありません(1) Verb［た］"
+      ],
+      "variants": {
+        "standard": "Verb［る］(1) + わけがない［な］Adjective + な + わけがない［い］Adjective + わけがない(1) Verb［た］",
+        "polite": "Verb［る］(1) + わけがありません［な］Adjective + な + わけがありません［い］Adjective + わけがありません(1) Verb［た］"
+      }
+    },
+    {
+      "slug": "わけだ",
+      "title": "わけだ",
+      "title_with_furigana": "訳（わけ）だ",
+      "patterns": [
+        "Verb + (という) + わけだ［い］Adjective + (という) + わけだ［な］Adjective + な(1) + わけだNoun + の(1) + わけだ(1) という",
+        "Verb + (という) + わけ + です［い］Adjective + (という) + わけ + です［な］Adjective + な(1) + わけ + ですNoun + の(1) + わけ + です(1) という"
+      ],
+      "variants": {
+        "standard": "Verb + (という) + わけだ［い］Adjective + (という) + わけだ［な］Adjective + な(1) + わけだNoun + の(1) + わけだ(1) という",
+        "polite": "Verb + (という) + わけ + です［い］Adjective + (という) + わけ + です［な］Adjective + な(1) + わけ + ですNoun + の(1) + わけ + です(1) という"
+      }
+    },
+    {
+      "slug": "わけではない",
+      "title": "わけではない",
+      "title_with_furigana": "訳（わけ）ではない",
+      "patterns": [
+        "Verb + わけではない(1)［い］Adjective + わけではない(1)［な］Adjective + な + わけではない(1)Noun + の(2) + わけではない(1)(1)わけじゃない(2) である",
+        "Verb + わけではありません(1)［い］Adjective + わけではありません(1)［な］Adjective + な + わけではありません(1)Noun + の(2) + わけではない(1)(1)わけじゃありません(2) である"
+      ],
+      "variants": {
+        "standard": "Verb + わけではない(1)［い］Adjective + わけではない(1)［な］Adjective + な + わけではない(1)Noun + の(2) + わけではない(1)(1)わけじゃない(2) である",
+        "polite": "Verb + わけではありません(1)［い］Adjective + わけではありません(1)［な］Adjective + な + わけではありません(1)Noun + の(2) + わけではない(1)(1)わけじゃありません(2) である"
+      }
+    },
+    {
+      "slug": "わけにはいかない",
+      "title": "わけにはいかない",
+      "title_with_furigana": "訳（わけ）には行（い）かない",
+      "patterns": [
+        "Verb + わけにはいかない",
+        "Verb + わけにはいきません"
+      ],
+      "variants": {
+        "standard": "Verb + わけにはいかない",
+        "polite": "Verb + わけにはいきません"
+      }
+    },
+    {
+      "slug": "わざわざ",
+      "title": "わざわざ",
+      "title_with_furigana": "わざわざ",
+      "patterns": [
+        "わざわざ + Phrase"
+      ],
+      "variants": {
+        "standard": "わざわざ + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "をはじめ",
+      "title": "をはじめ",
+      "title_with_furigana": "を始（はじ）め",
+      "patterns": [
+        "Noun + をはじめ(として)Noun + をはじめとする + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + をはじめ(として)Noun + をはじめとする + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "んじゃない",
+      "title": "んじゃない",
+      "title_with_furigana": "んじゃない",
+      "patterns": [
+        "Verb + んじゃない"
+      ],
+      "variants": {
+        "standard": "Verb + んじゃない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "んだって",
+      "title": "んだって",
+      "title_with_furigana": "んだって",
+      "patterns": [
+        "Verb + んだって［い］Adjective + んだって［な］Adjective + な + んだってNoun + な + んだって"
+      ],
+      "variants": {
+        "standard": "Verb + んだって［い］Adjective + んだって［な］Adjective + な + んだってNoun + な + んだって",
+        "polite": null
+      }
+    },
+    {
+      "slug": "一体",
+      "title": "一体",
+      "title_with_furigana": "一体（いったい）",
+      "patterns": [
+        "いったい + Question Word + Phrase"
+      ],
+      "variants": {
+        "standard": "いったい + Question Word + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "一方だ",
+      "title": "一方だ",
+      "title_with_furigana": "一方（いっぽう）だ",
+      "patterns": [
+        "Verb + 一方（いっぽう）だVerb + 一方（いっぽう）で + Phrase",
+        "Verb + 一方（いっぽう）ですVerb + 一方（いっぽう）で + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb + 一方（いっぽう）だVerb + 一方（いっぽう）で + Phrase",
+        "polite": "Verb + 一方（いっぽう）ですVerb + 一方（いっぽう）で + Phrase"
+      }
+    }
+  ]
+}

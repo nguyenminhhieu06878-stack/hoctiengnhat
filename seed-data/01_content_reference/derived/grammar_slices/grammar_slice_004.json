@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "slice_index": 4,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "どうにか",
+      "title": "どうにか",
+      "title_with_furigana": "どうにか",
+      "patterns": [
+        "どうにか + Phrase"
+      ],
+      "variants": {
+        "standard": "どうにか + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "どうにも",
+      "title": "どうにも",
+      "title_with_furigana": "どうにも",
+      "patterns": [
+        "どうにも（こうにも） + (Negative)Verb［できる］どうにも（こうにも） + Verb［stem］+ ようがないどうにもできないどうにも（こうにも）ならない"
+      ],
+      "variants": {
+        "standard": "どうにも（こうにも） + (Negative)Verb［できる］どうにも（こうにも） + Verb［stem］+ ようがないどうにもできないどうにも（こうにも）ならない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ないでもない",
+      "title": "ないでもない",
+      "title_with_furigana": "ないでもない",
+      "patterns": [
+        "Verb［ない］+ （もの）+ でも(1) + ない(1)では"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ （もの）+ でも(1) + ない(1)では",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ないまでも",
+      "title": "ないまでも",
+      "title_with_furigana": "ないまでも",
+      "patterns": [
+        "Verb［ない］+ までも + PhraseNoun + ではない(1) + までも + Phrase(1) じゃない"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ までも + PhraseNoun + ではない(1) + までも + Phrase(1) じゃない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ながらに",
+      "title": "ながらに",
+      "title_with_furigana": "ながら + に",
+      "patterns": [
+        "Verb［stem］+ ながら（に）Noun + ながら（に）Verb［stem］+ ながら + の + NounNoun (A) + ながら + の + Noun (B)生（い）きる ￫ 生（い）きながら（にして）生（う）まれる ￫ 生（う）まれながら（にして）昔（むかし） ￫ 昔（むかし）ながらいつも ￫ いつもながら毎回（まいかい） ￫ 毎回（まいかい）ながら涙（なみだ） ￫ 涙（なみだ）ながらに溜（た）め息（いき） ￫ 溜（た）め息（いき）ながらいる ￫ いながら（にして）"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ ながら（に）Noun + ながら（に）Verb［stem］+ ながら + の + NounNoun (A) + ながら + の + Noun (B)生（い）きる ￫ 生（い）きながら（にして）生（う）まれる ￫ 生（う）まれながら（にして）昔（むかし） ￫ 昔（むかし）ながらいつも ￫ いつもながら毎回（まいかい） ￫ 毎回（まいかい）ながら涙（なみだ） ￫ 涙（なみだ）ながらに溜（た）め息（いき） ￫ 溜（た）め息（いき）ながらいる ￫ いながら（にして）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "なくして-は",
+      "title": "なくして(は)",
+      "title_with_furigana": "なくしては",
+      "patterns": [
+        "Noun + なくして(は)Verb + ことなくして(は)"
+      ],
+      "variants": {
+        "standard": "Noun + なくして(は)Verb + ことなくして(は)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "なら-で",
+      "title": "なら〜で",
+      "title_with_furigana": "なら〜で",
+      "patterns": [
+        "Verb［る］+ なら(1) + Verb［る］+ で［い］Adjective + なら(1) + ［い］Adjective + で［な］Adjective + なら + ［な］Adjective + でNoun + なら + Noun + で(1) のなら"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ なら(1) + Verb［る］+ で［い］Adjective + なら(1) + ［い］Adjective + で［な］Adjective + なら + ［な］Adjective + でNoun + なら + Noun + で(1) のなら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ならばいざ知らず",
+      "title": "ならいざ知らず",
+      "title_with_furigana": "ならいざ知（し）らず",
+      "patterns": [
+        "Most common pattern:Noun + なら(1) + いざ知（し）らずLess common patterns:Verb + （の）+ なら(1) + いざ知（し）らず［い］Adjective + （の）+ なら(1) + いざ知（し）らずNoun + であれば(2) + いざ知（し）らずNoun + は + いざ知（し）らず(1) ならば(2) だったら"
+      ],
+      "variants": {
+        "standard": "Most common pattern:Noun + なら(1) + いざ知（し）らずLess common patterns:Verb + （の）+ なら(1) + いざ知（し）らず［い］Adjective + （の）+ なら(1) + いざ知（し）らずNoun + であれば(2) + いざ知（し）らずNoun + は + いざ知（し）らず(1) ならば(2) だったら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ならでは",
+      "title": "ならでは",
+      "title_with_furigana": "ならでは",
+      "patterns": [
+        "More common patterns:Noun + ならでは + の + NounNoun + ならでは + だ。Less common patterns:Noun + ならでは + Verb［できる］［ない］+ Noun",
+        "More common patterns:Noun + ならでは + の + NounNoun + ならでは + です。Less common patterns:Noun + ならでは + Verb［できる］［ない］+ Noun"
+      ],
+      "variants": {
+        "standard": "More common patterns:Noun + ならでは + の + NounNoun + ならでは + だ。Less common patterns:Noun + ならでは + Verb［できる］［ない］+ Noun",
+        "polite": "More common patterns:Noun + ならでは + の + NounNoun + ならでは + です。Less common patterns:Noun + ならでは + Verb［できる］［ない］+ Noun"
+      }
+    },
+    {
+      "slug": "ならまだしも",
+      "title": "ならまだしも",
+      "title_with_furigana": "ならまだしも",
+      "patterns": [
+        "Phrase (A) + ならまだしも + Phrase (B)"
+      ],
+      "variants": {
+        "standard": "Phrase (A) + ならまだしも + Phrase (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "なり",
+      "title": "なり",
+      "title_with_furigana": "なり",
+      "patterns": [
+        "Verb［る］+ なり"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ なり",
+        "polite": null
+      }
+    },
+    {
+      "slug": "なりとも",
+      "title": "なりとも",
+      "title_with_furigana": "なりとも",
+      "patterns": [
+        "Noun + なりとも"
+      ],
+      "variants": {
+        "standard": "Noun + なりとも",
+        "polite": null
+      }
+    },
+    {
+      "slug": "なりに",
+      "title": "なりに",
+      "title_with_furigana": "なりに",
+      "patterns": [
+        "Noun + なりにそれ + なりに［い］Adjective + なりに［な］Adjective + なりにNoun (A) + なり + の + Noun (B)それ + なりの + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + なりにそれ + なりに［い］Adjective + なりに［な］Adjective + なりにNoun (A) + なり + の + Noun (B)それ + なりの + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にあって",
+      "title": "にあって",
+      "title_with_furigana": "にあって",
+      "patterns": [
+        "Noun + にあってに + ある ￫ にあって"
+      ],
+      "variants": {
+        "standard": "Noun + にあってに + ある ￫ にあって",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にかかっている",
+      "title": "にかかっている",
+      "title_with_furigana": "にかかっている",
+      "patterns": [
+        "Noun + （如何（いかん））+ にかかっているPhrase + かどうか(1) + （如何（いかん））+ にかかっているWH-Word + Phrase + か + （如何（いかん））+ にかかっている(1) か否（いな）か",
+        "Noun + （如何（いかん））+ にかかっていますPhrase + かどうか(1) + （如何（いかん））+ にかかっていますWH-Word + Phrase + か + （如何（いかん））+ にかかっています(1) か否（いな）か"
+      ],
+      "variants": {
+        "standard": "Noun + （如何（いかん））+ にかかっているPhrase + かどうか(1) + （如何（いかん））+ にかかっているWH-Word + Phrase + か + （如何（いかん））+ にかかっている(1) か否（いな）か",
+        "polite": "Noun + （如何（いかん））+ にかかっていますPhrase + かどうか(1) + （如何（いかん））+ にかかっていますWH-Word + Phrase + か + （如何（いかん））+ にかかっています(1) か否（いな）か"
+      }
+    },
+    {
+      "slug": "にかこつけて",
+      "title": "にかこつけて",
+      "title_with_furigana": "に託（かこつ）けて",
+      "patterns": [
+        "Noun + にかこつけてVerb + の(1) + にかこつけて(1) こと"
+      ],
+      "variants": {
+        "standard": "Noun + にかこつけてVerb + の(1) + にかこつけて(1) こと",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にしたところで",
+      "title": "にしたところで",
+      "title_with_furigana": "にしたところで",
+      "patterns": [
+        "Noun + にしたところで(1)Less formal:Noun + にしたって(2)(1)としたところで(2)としたって"
+      ],
+      "variants": {
+        "standard": "Noun + にしたところで(1)Less formal:Noun + にしたって(2)(1)としたところで(2)としたって",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にして1",
+      "title": "にして①",
+      "title_with_furigana": "にして ①",
+      "patterns": [
+        "Number + Counter + にしてNoun + にして"
+      ],
+      "variants": {
+        "standard": "Number + Counter + にしてNoun + にして",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にして2",
+      "title": "にして②",
+      "title_with_furigana": "にして ②",
+      "patterns": [
+        "Noun + にして［な］Adjective + にして"
+      ],
+      "variants": {
+        "standard": "Noun + にして［な］Adjective + にして",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にしてみれば",
+      "title": "にしてみれば",
+      "title_with_furigana": "にして + 見（み）れば",
+      "patterns": [
+        "Noun + にしてみれば(1)(1) にしてみたら"
+      ],
+      "variants": {
+        "standard": "Noun + にしてみれば(1)(1) にしてみたら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にとどまらず",
+      "title": "にとどまらず",
+      "title_with_furigana": "に止（とど）まらず",
+      "patterns": [
+        "Verb + にとどまらずNoun + （である）+ にとどまらず［な］Adjective + である + にとどまらず"
+      ],
+      "variants": {
+        "standard": "Verb + にとどまらずNoun + （である）+ にとどまらず［な］Adjective + である + にとどまらず",
+        "polite": null
+      }
+    },
+    {
+      "slug": "には及ばない1",
+      "title": "には及ばない①",
+      "title_with_furigana": "には及（およ）ばない ①",
+      "patterns": [
+        "Verb + には及（およ）ばない［する］Verb + （する）+ には及（およ）ばない（お）+ 礼（れい） + には及（およ）ばない（ご）+ 心配（しんぱい） + には及（およ）ばないそれには及（およ）ばない",
+        "Verb + には及（およ）びません［する］Verb + （する）+ には及（およ）びません（お）+ 礼（れい） + には及（およ）びません（ご）+ 心配（しんぱい） + には及（およ）びませんそれには及（およ）びません"
+      ],
+      "variants": {
+        "standard": "Verb + には及（およ）ばない［する］Verb + （する）+ には及（およ）ばない（お）+ 礼（れい） + には及（およ）ばない（ご）+ 心配（しんぱい） + には及（およ）ばないそれには及（およ）ばない",
+        "polite": "Verb + には及（およ）びません［する］Verb + （する）+ には及（およ）びません（お）+ 礼（れい） + には及（およ）びません（ご）+ 心配（しんぱい） + には及（およ）びませんそれには及（およ）びません"
+      }
+    },
+    {
+      "slug": "には及ばない②",
+      "title": "には及ばない②",
+      "title_with_furigana": "には及（およ）ばない ②",
+      "patterns": [
+        "Noun + には(1) + 及（およ）ばないSet expression:Noun + の足元（あしもと）にも及（およ）ばない(1) に",
+        "Noun + には(1) + 及（およ）びませんSet expression:Noun + の足元（あしもと）にも及（およ）びません(1) に"
+      ],
+      "variants": {
+        "standard": "Noun + には(1) + 及（およ）ばないSet expression:Noun + の足元（あしもと）にも及（およ）ばない(1) に",
+        "polite": "Noun + には(1) + 及（およ）びませんSet expression:Noun + の足元（あしもと）にも及（およ）びません(1) に"
+      }
+    },
+    {
+      "slug": "には当たらない",
+      "title": "には当たらない",
+      "title_with_furigana": "には当（あ）たらない",
+      "patterns": [
+        "Verb + には(1) + あたらない(1)に",
+        "Verb + には(1) + あたりません(1)に"
+      ],
+      "variants": {
+        "standard": "Verb + には(1) + あたらない(1)に",
+        "polite": "Verb + には(1) + あたりません(1)に"
+      }
+    },
+    {
+      "slug": "にひきかえ",
+      "title": "にひきかえ",
+      "title_with_furigana": "に引（ひ）き換（か）え",
+      "patterns": [
+        "Noun＋にひきかえ［な］Adjective＋な・である＋の＋にひきかえ［い］Adjective＋の＋にひきかえVerb＋の＋にひきかえPhrase (A)。それにひきかえ、Noun は＋Phrase (B)"
+      ],
+      "variants": {
+        "standard": "Noun＋にひきかえ［な］Adjective＋な・である＋の＋にひきかえ［い］Adjective＋の＋にひきかえVerb＋の＋にひきかえPhrase (A)。それにひきかえ、Noun は＋Phrase (B)",
+        "polite": null
+      }
+    }
+  ]
+}

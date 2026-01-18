@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "slice_index": 34,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "か",
+      "title": "か",
+      "title_with_furigana": "か",
+      "patterns": [
+        "Phrase + か"
+      ],
+      "variants": {
+        "standard": "Phrase + か",
+        "polite": null
+      }
+    },
+    {
+      "slug": "から-because",
+      "title": "から",
+      "title_with_furigana": "から",
+      "patterns": [
+        "Verb + から［い］Adjective + から［な］Adjective + だからNoun + だ + から"
+      ],
+      "variants": {
+        "standard": "Verb + から［い］Adjective + から［な］Adjective + だからNoun + だ + から",
+        "polite": null
+      }
+    },
+    {
+      "slug": "から",
+      "title": "から",
+      "title_with_furigana": "から",
+      "patterns": [
+        "Starting Point + から"
+      ],
+      "variants": {
+        "standard": "Starting Point + から",
+        "polite": null
+      }
+    },
+    {
+      "slug": "が-but",
+      "title": "が",
+      "title_with_furigana": "が",
+      "patterns": [
+        "Verb + が ［い］Adjective + が ［な］Adjective + だ + が Noun + だ + が",
+        "Verb (Polite) + が［い］Adjective + です + が［な］Adjective + です + がNoun + です + が"
+      ],
+      "variants": {
+        "standard": "Verb + が ［い］Adjective + が ［な］Adjective + だ + が Noun + だ + が",
+        "polite": "Verb (Polite) + が［い］Adjective + です + が［な］Adjective + です + がNoun + です + が"
+      }
+    },
+    {
+      "slug": "が",
+      "title": "が",
+      "title_with_furigana": "が",
+      "patterns": [
+        "Subject + が"
+      ],
+      "variants": {
+        "standard": "Subject + が",
+        "polite": null
+      }
+    },
+    {
+      "slug": "がある",
+      "title": "がある",
+      "title_with_furigana": "が有（あ）る",
+      "patterns": [
+        "Noun + が + ある",
+        "Noun + が + あります"
+      ],
+      "variants": {
+        "standard": "Noun + が + ある",
+        "polite": "Noun + が + あります"
+      }
+    },
+    {
+      "slug": "がある-noun",
+      "title": "がある + Noun",
+      "title_with_furigana": "がある + (Noun)",
+      "patterns": [
+        "Noun + がある(1) + Noun(1) のある"
+      ],
+      "variants": {
+        "standard": "Noun + がある(1) + Noun(1) のある",
+        "polite": null
+      }
+    },
+    {
+      "slug": "がいる",
+      "title": "がいる",
+      "title_with_furigana": "が居（い）る",
+      "patterns": [
+        "Noun + が + いる",
+        "Noun + が + います"
+      ],
+      "variants": {
+        "standard": "Noun + が + いる",
+        "polite": "Noun + が + います"
+      }
+    },
+    {
+      "slug": "きらい",
+      "title": "きらい",
+      "title_with_furigana": "嫌（きら）い",
+      "patterns": [
+        "Noun + が + 嫌（きら）い嫌（きら）い + な + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + が + 嫌（きら）い嫌（きら）い + な + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "くらい1",
+      "title": "くらい ①",
+      "title_with_furigana": "くらい ①",
+      "patterns": [
+        "Number/counter + くらい or ぐらい"
+      ],
+      "variants": {
+        "standard": "Number/counter + くらい or ぐらい",
+        "polite": null
+      }
+    },
+    {
+      "slug": "くる",
+      "title": "くる",
+      "title_with_furigana": "来（く）る",
+      "patterns": [
+        "くる",
+        "きます"
+      ],
+      "variants": {
+        "standard": "くる",
+        "polite": "きます"
+      }
+    },
+    {
+      "slug": "くれる",
+      "title": "くれる",
+      "title_with_furigana": "くれる",
+      "patterns": [
+        "Giver(*)は(1) + Recipient(*)に + Object(*)をくれるRecipient(*)に + Giver(*)は(1) + Object(*)をくれるGiver(*)は(1) + Object(*)を + Recipient(*)にくれる(*) Giver, Recipient and Object are Nouns(1) が",
+        "Giver(*)は(1) + Recipient(*)に + Object(*)をくれますRecipient(*)に + Giver(*)は(1) + Object(*)をくれますGiver(*)は(1) + Object(*)を + Recipient(*)にくれます(*) Giver, Recipient and Object are Nouns(1) が"
+      ],
+      "variants": {
+        "standard": "Giver(*)は(1) + Recipient(*)に + Object(*)をくれるRecipient(*)に + Giver(*)は(1) + Object(*)をくれるGiver(*)は(1) + Object(*)を + Recipient(*)にくれる(*) Giver, Recipient and Object are Nouns(1) が",
+        "polite": "Giver(*)は(1) + Recipient(*)に + Object(*)をくれますRecipient(*)に + Giver(*)は(1) + Object(*)をくれますGiver(*)は(1) + Object(*)を + Recipient(*)にくれます(*) Giver, Recipient and Object are Nouns(1) が"
+      }
+    },
+    {
+      "slug": "けっこう",
+      "title": "けっこう",
+      "title_with_furigana": "結構（けっこう）",
+      "patterns": [
+        "けっこう + Phrase Set Expressions: けっこうだ",
+        "けっこう + Phrase Set Expressions: けっこうです"
+      ],
+      "variants": {
+        "standard": "けっこう + Phrase Set Expressions: けっこうだ",
+        "polite": "けっこう + Phrase Set Expressions: けっこうです"
+      }
+    },
+    {
+      "slug": "けど-だけど",
+      "title": "けど・だけど",
+      "title_with_furigana": "けど",
+      "patterns": [
+        "Verb + けど［い］Adjective + けど［な］Adjective + だ + けどNoun + だ + けど"
+      ],
+      "variants": {
+        "standard": "Verb + けど［い］Adjective + けど［な］Adjective + だ + けどNoun + だ + けど",
+        "polite": null
+      }
+    },
+    {
+      "slug": "けれども",
+      "title": "けれども",
+      "title_with_furigana": "けれども",
+      "patterns": [
+        "Verb + けれども［い］Adjective + けれども［な］Adjective + だ + けれどもNoun + だ + けれども",
+        "Verb (Polite) + けれども［い］Adjective + です + けれども［な］Adjective + です + けれどもNoun + です + けれども"
+      ],
+      "variants": {
+        "standard": "Verb + けれども［い］Adjective + けれども［な］Adjective + だ + けれどもNoun + だ + けれども",
+        "polite": "Verb (Polite) + けれども［い］Adjective + です + けれども［な］Adjective + です + けれどもNoun + です + けれども"
+      }
+    },
+    {
+      "slug": "ここ",
+      "title": "ここ",
+      "title_with_furigana": "ここ",
+      "patterns": [
+        "DemonstrativePlace near the speaker"
+      ],
+      "variants": {
+        "standard": "DemonstrativePlace near the speaker",
+        "polite": null
+      }
+    },
+    {
+      "slug": "この",
+      "title": "この",
+      "title_with_furigana": "この",
+      "patterns": [
+        "この + (Near The Speaker) Noun"
+      ],
+      "variants": {
+        "standard": "この + (Near The Speaker) Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "これ",
+      "title": "これ",
+      "title_with_furigana": "これ",
+      "patterns": [
+        "Demonstrative noun"
+      ],
+      "variants": {
+        "standard": "Demonstrative noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "じゃない",
+      "title": "じゃない",
+      "title_with_furigana": "じゃない",
+      "patterns": [
+        "［な］Adjective + では(1) + ないNoun + では(1) + ない(1)じゃ",
+        "［な］Adjective + では(1) + ありません(2)Noun + では(1) + ありません(2)(1)じゃ(2) ないです"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + では(1) + ないNoun + では(1) + ない(1)じゃ",
+        "polite": "［な］Adjective + では(1) + ありません(2)Noun + では(1) + ありません(2)(1)じゃ(2) ないです"
+      }
+    },
+    {
+      "slug": "じゃなかった",
+      "title": "じゃなかった",
+      "title_with_furigana": "じゃなかった",
+      "patterns": [
+        "［な］Adjective + では(1) + なかったNoun + では(1) + なかった(1)じゃ",
+        "［な］Adjective + では(1) + ありませんでした(2)Noun + では(1) + ありませんでした(2)(1)じゃ (2) なかったです"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + では(1) + なかったNoun + では(1) + なかった(1)じゃ",
+        "polite": "［な］Adjective + では(1) + ありませんでした(2)Noun + では(1) + ありませんでした(2)(1)じゃ (2) なかったです"
+      }
+    },
+    {
+      "slug": "すぎる",
+      "title": "すぎる",
+      "title_with_furigana": "過（す）ぎる",
+      "patterns": [
+        "Verb［stem］+ すぎる［い］Adjective［い］+ すぎる［な］Adjective + すぎるNegative:Verb［ない］+ な(1) + すぎる［い］Adjective［く］［ない］ + なさ + すぎる［な］Adjective + では(2)ない + なさ + すぎる(1) なさ(2) じゃ",
+        "Verb［stem］+ すぎます［い］Adjective［い］+ すぎます［な］Adjective + すぎますNegative:Verb［ない］+ な(1) + すぎます［い］Adjective ［く］［ない］ + なさ + すぎます［な］Adjective + では(2)ない + なさ + すぎます(1) なさ(2) じゃ"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ すぎる［い］Adjective［い］+ すぎる［な］Adjective + すぎるNegative:Verb［ない］+ な(1) + すぎる［い］Adjective［く］［ない］ + なさ + すぎる［な］Adjective + では(2)ない + なさ + すぎる(1) なさ(2) じゃ",
+        "polite": "Verb［stem］+ すぎます［い］Adjective［い］+ すぎます［な］Adjective + すぎますNegative:Verb［ない］+ な(1) + すぎます［い］Adjective ［く］［ない］ + なさ + すぎます［な］Adjective + では(2)ない + なさ + すぎます(1) なさ(2) じゃ"
+      }
+    },
+    {
+      "slug": "する",
+      "title": "する",
+      "title_with_furigana": "する",
+      "patterns": [
+        "する",
+        "します"
+      ],
+      "variants": {
+        "standard": "する",
+        "polite": "します"
+      }
+    },
+    {
+      "slug": "そこ",
+      "title": "そこ",
+      "title_with_furigana": "そこ",
+      "patterns": [
+        "DemonstrativePlace near the listener, Previously mentioned place"
+      ],
+      "variants": {
+        "standard": "DemonstrativePlace near the listener, Previously mentioned place",
+        "polite": null
+      }
+    },
+    {
+      "slug": "その",
+      "title": "その",
+      "title_with_furigana": "その",
+      "patterns": [
+        "Demonstrative, その + Noun"
+      ],
+      "variants": {
+        "standard": "Demonstrative, その + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "それ",
+      "title": "それ",
+      "title_with_furigana": "それ",
+      "patterns": [
+        "Demonstrative noun"
+      ],
+      "variants": {
+        "standard": "Demonstrative noun",
+        "polite": null
+      }
+    }
+  ]
+}

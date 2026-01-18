@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "slice_index": 3,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "てやまない",
+      "title": "てやまない",
+      "title_with_furigana": "～て止（や）まない",
+      "patterns": [
+        "Verb［て］+ やまない",
+        "Verb［て］+ やみません"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ やまない",
+        "polite": "Verb［て］+ やみません"
+      }
+    },
+    {
+      "slug": "であれ",
+      "title": "であれ",
+      "title_with_furigana": "であれ",
+      "patterns": [
+        "Noun + であれ［な］Adjective + であれWH-Word + であれ"
+      ],
+      "variants": {
+        "standard": "Noun + であれ［な］Adjective + であれWH-Word + であれ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "であれ-であれ",
+      "title": "であれ〜であれ",
+      "title_with_furigana": "であれ〜であれ",
+      "patterns": [
+        "Noun (A) + であれ + Noun (B) + であれ［な］Adjective (A) + であれ + ［な］Adjective (B) + であれ"
+      ],
+      "variants": {
+        "standard": "Noun (A) + であれ + Noun (B) + であれ［な］Adjective (A) + であれ + ［な］Adjective (B) + であれ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "でなくてなんだろう",
+      "title": "でなくてなんだろう",
+      "title_with_furigana": "でなくてなんだろう",
+      "patterns": [
+        "Noun + でなくてなん + だろう(1)（か）(1)であろう"
+      ],
+      "variants": {
+        "standard": "Noun + でなくてなん + だろう(1)（か）(1)であろう",
+        "polite": null
+      }
+    },
+    {
+      "slug": "でもなんでもない",
+      "title": "でもなんでもない",
+      "title_with_furigana": "でもなんでもない",
+      "patterns": [
+        "Noun + でもなんでもない［な］Adjective + でもなんでもない",
+        "Noun + でもなんでもないです［な］Adjective + でもなんでもないです"
+      ],
+      "variants": {
+        "standard": "Noun + でもなんでもない［な］Adjective + でもなんでもない",
+        "polite": "Noun + でもなんでもないです［な］Adjective + でもなんでもないです"
+      }
+    },
+    {
+      "slug": "とあって",
+      "title": "とあって",
+      "title_with_furigana": "とあって",
+      "patterns": [
+        "Verb + とあって［い］Adjective + とあって［な］Adjective + （だ）+ とあってNoun + （だ）+ とあって"
+      ],
+      "variants": {
+        "standard": "Verb + とあって［い］Adjective + とあって［な］Adjective + （だ）+ とあってNoun + （だ）+ とあって",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とあれば",
+      "title": "とあれば",
+      "title_with_furigana": "とあれば",
+      "patterns": [
+        "Noun + （だ）+ とあれば"
+      ],
+      "variants": {
+        "standard": "Noun + （だ）+ とあれば",
+        "polite": null
+      }
+    },
+    {
+      "slug": "という",
+      "title": "という",
+      "title_with_furigana": "と言（い）う",
+      "patterns": [
+        "Noun (A) + という + Noun (A)"
+      ],
+      "variants": {
+        "standard": "Noun (A) + という + Noun (A)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "というところ",
+      "title": "というところ",
+      "title_with_furigana": "と言（い）うところ",
+      "patterns": [
+        "Phrase + というところ(1) + だ(1) といったところ、ってとこ",
+        "Phrase + というところ(1) + です(1) といったところ、ってとこ"
+      ],
+      "variants": {
+        "standard": "Phrase + というところ(1) + だ(1) といったところ、ってとこ",
+        "polite": "Phrase + というところ(1) + です(1) といったところ、ってとこ"
+      }
+    },
+    {
+      "slug": "といえども",
+      "title": "といえども",
+      "title_with_furigana": "といえども",
+      "patterns": [
+        "Verb + といえどもNoun + といえども［な］Adjective + (だ) + といえども［い］Adjective + といえども"
+      ],
+      "variants": {
+        "standard": "Verb + といえどもNoun + といえども［な］Adjective + (だ) + といえども［い］Adjective + といえども",
+        "polite": null
+      }
+    },
+    {
+      "slug": "といおうか",
+      "title": "といおうか",
+      "title_with_furigana": "と言（い）おうか",
+      "patterns": [
+        "AといおうかBといおうか + (Phrase)where A and B can be Noun, い [Adjective], な [Adjective] or Verb"
+      ],
+      "variants": {
+        "standard": "AといおうかBといおうか + (Phrase)where A and B can be Noun, い [Adjective], な [Adjective] or Verb",
+        "polite": null
+      }
+    },
+    {
+      "slug": "といわず",
+      "title": "といわず",
+      "title_with_furigana": "と言（い）わず",
+      "patterns": [
+        "Noun (A) + といわず + Noun (B) + といわず"
+      ],
+      "variants": {
+        "standard": "Noun (A) + といわず + Noun (B) + といわず",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ときたら1",
+      "title": "ときたら",
+      "title_with_furigana": "と来（き）たら ①",
+      "patterns": [
+        "Noun + ときたら"
+      ],
+      "variants": {
+        "standard": "Noun + ときたら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ところを",
+      "title": "ところを",
+      "title_with_furigana": "ところを",
+      "patterns": [
+        "Verb + ところ（を）［い］Adjective + ところ（を）［な］Adjective + ところ（を）Noun + の + ところ（を）"
+      ],
+      "variants": {
+        "standard": "Verb + ところ（を）［い］Adjective + ところ（を）［な］Adjective + ところ（を）Noun + の + ところ（を）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "との",
+      "title": "との",
+      "title_with_furigana": "との",
+      "patterns": [
+        "Verb + との + Noun ［い］Adjective + との + Noun ［な］Adjective + (だ) + との + Noun Noun + (だ) + との + Noun"
+      ],
+      "variants": {
+        "standard": "Verb + との + Noun ［い］Adjective + との + Noun ［な］Adjective + (だ) + との + Noun Noun + (だ) + との + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とは",
+      "title": "とは",
+      "title_with_furigana": "とは",
+      "patterns": [
+        "Verb + （など）+ とはNoun + （だ(1)）+ （など）+ とは［い］Adjective + （など）+ とは［な］Adjective + （だ(1)）+ （など）+ とは(1) だった"
+      ],
+      "variants": {
+        "standard": "Verb + （など）+ とはNoun + （だ(1)）+ （など）+ とは［い］Adjective + （など）+ とは［な］Adjective + （だ(1)）+ （など）+ とは(1) だった",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とはいえ",
+      "title": "とはいえ",
+      "title_with_furigana": "とは言（い）え",
+      "patterns": [
+        "Verb + とはいえ + Phrase［い］Adjective + とはいえ + PhraseNoun + （だ）+ とはいえ + Phrase［な］Adjective + （だ）+ とはいえ + PhrasePhrase (A)。とはいえ + Phrase (B)"
+      ],
+      "variants": {
+        "standard": "Verb + とはいえ + Phrase［い］Adjective + とはいえ + PhraseNoun + （だ）+ とはいえ + Phrase［な］Adjective + （だ）+ とはいえ + PhrasePhrase (A)。とはいえ + Phrase (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とは比べものにならない",
+      "title": "とは比べものにならない",
+      "title_with_furigana": "とは比（くら）べものにならない",
+      "patterns": [
+        "Noun + とは比（くら）べものにならない",
+        "Noun + とは比（くら）べものになりません"
+      ],
+      "variants": {
+        "standard": "Noun + とは比（くら）べものにならない",
+        "polite": "Noun + とは比（くら）べものになりません"
+      }
+    },
+    {
+      "slug": "とは言うものの",
+      "title": "とは言うものの",
+      "title_with_furigana": "とは言（い）うものの",
+      "patterns": [
+        "Verb + とは言（い）うものの + Phrase［い］Adjective + とは言う（い）ものの + Phrase［な］Adjective + （だ）+ とは言（い）うものの + PhraseNoun + （だ）+ とは言（い）うものの + PhrasePhrase (A)。とは言（い）うものの + Phrase (B)"
+      ],
+      "variants": {
+        "standard": "Verb + とは言（い）うものの + Phrase［い］Adjective + とは言う（い）ものの + Phrase［な］Adjective + （だ）+ とは言（い）うものの + PhraseNoun + （だ）+ とは言（い）うものの + PhrasePhrase (A)。とは言（い）うものの + Phrase (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とばかり",
+      "title": "とばかり（に）",
+      "title_with_furigana": "とばかりに",
+      "patterns": [
+        "Quote + とばかり（に）Noun +（だ）+ とばかり（に）"
+      ],
+      "variants": {
+        "standard": "Quote + とばかり（に）Noun +（だ）+ とばかり（に）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ともあろう",
+      "title": "ともあろう",
+      "title_with_furigana": "ともあろう",
+      "patterns": [
+        "Noun + ともあろう + もの(1) + が (1) 方（かた）、人（ひと）"
+      ],
+      "variants": {
+        "standard": "Noun + ともあろう + もの(1) + が (1) 方（かた）、人（ひと）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ともなく-ともなしに",
+      "title": "ともなく・ともなしに",
+      "title_with_furigana": "とも無（な）く",
+      "patterns": [
+        "Verb［る］(A) + ともなく(1) + Verb［たら］(2)(A)(1) ともなしに(2) Verb + と"
+      ],
+      "variants": {
+        "standard": "Verb［る］(A) + ともなく(1) + Verb［たら］(2)(A)(1) ともなしに(2) Verb + と",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ともなると-にもなると",
+      "title": "ともなると・にもなると",
+      "title_with_furigana": "となると",
+      "patterns": [
+        "Noun + と(1) + （も） + なると(2)Verb［る］+ と + （も） + なると(2)(1) に(2) なれば"
+      ],
+      "variants": {
+        "standard": "Noun + と(1) + （も） + なると(2)Verb［る］+ と + （も） + なると(2)(1) に(2) なれば",
+        "polite": null
+      }
+    },
+    {
+      "slug": "と思いきや",
+      "title": "と思いきや",
+      "title_with_furigana": "と思（おも）いきや",
+      "patterns": [
+        "Verb + （か）+ と思（おも）いきや + Phrase［た］［い］Adjective + （か）+ と思（おも）いきや + Phrase［た］［な］Adjective + (か(1)）+ と思（おも）いきや + Phrase［た］Noun + (か(1)）+ と思（おも）いきや + Phrase［た］(1)（だ）"
+      ],
+      "variants": {
+        "standard": "Verb + （か）+ と思（おも）いきや + Phrase［た］［い］Adjective + （か）+ と思（おも）いきや + Phrase［た］［な］Adjective + (か(1)）+ と思（おも）いきや + Phrase［た］Noun + (か(1)）+ と思（おも）いきや + Phrase［た］(1)（だ）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ときたら2",
+      "title": "と来たら",
+      "title_with_furigana": "と来（き）たら ②",
+      "patterns": [
+        "Phrase + ときたら"
+      ],
+      "variants": {
+        "standard": "Phrase + ときたら",
+        "polite": null
+      }
+    }
+  ]
+}

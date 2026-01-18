@@ -1,0 +1,315 @@
+{
+  "meta": {
+    "slice_index": 6,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "べからず",
+      "title": "べからず",
+      "title_with_furigana": "べからず",
+      "patterns": [
+        "Verb + べからずExceptions:する ￫ す(1) + べからず Verb + べからざる + Nounwhich is generally limited to: 許（ゆる）すべからざる + Noun ありうべからざる + Noun 欠（か）くべからざる + Noun(1) する"
+      ],
+      "variants": {
+        "standard": "Verb + べからずExceptions:する ￫ す(1) + べからず Verb + べからざる + Nounwhich is generally limited to: 許（ゆる）すべからざる + Noun ありうべからざる + Noun 欠（か）くべからざる + Noun(1) する",
+        "polite": null
+      }
+    },
+    {
+      "slug": "べく",
+      "title": "べく",
+      "title_with_furigana": "べく",
+      "patterns": [
+        "Verb［る］+ べくExceptions:す(1) + べく(1) する"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ べくExceptions:す(1) + べく(1) する",
+        "polite": null
+      }
+    },
+    {
+      "slug": "べくして",
+      "title": "べくして",
+      "title_with_furigana": "べくして",
+      "patterns": [
+        "(Intransitive) Verb［る］+ べくして + (Intransitive) Verb1［る］(1)Verb［られる］［る］+ べくして + Verb［られる］［る］(1)(1)Verb［られる］［た］"
+      ],
+      "variants": {
+        "standard": "(Intransitive) Verb［る］+ べくして + (Intransitive) Verb1［る］(1)Verb［られる］［る］+ べくして + Verb［られる］［る］(1)(1)Verb［られる］［た］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "べくもない",
+      "title": "べくもない",
+      "title_with_furigana": "べくもない",
+      "patterns": [
+        "Verb + べくもないExceptions:［する］Verb + す(1) + べくもない(1) する",
+        "Verb + べくもありませんExceptions:［する］Verb + す(1) + べくもありません(1) する"
+      ],
+      "variants": {
+        "standard": "Verb + べくもないExceptions:［する］Verb + す(1) + べくもない(1) する",
+        "polite": "Verb + べくもありませんExceptions:［する］Verb + す(1) + べくもありません(1) する"
+      }
+    },
+    {
+      "slug": "まくる",
+      "title": "まくる",
+      "title_with_furigana": "捲（まく）る",
+      "patterns": [
+        "Verb［stem］(*) + まくるVerb［て］+ Verb［て］+ Verb［stem］(*) + まくる(*) Verb has to be volitional (can be controlled by the will of a doer)"
+      ],
+      "variants": {
+        "standard": "Verb［stem］(*) + まくるVerb［て］+ Verb［て］+ Verb［stem］(*) + まくる(*) Verb has to be volitional (can be controlled by the will of a doer)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "まじき",
+      "title": "まじき",
+      "title_with_furigana": "まじき",
+      "patterns": [
+        "Noun (A) + にある(1) + まじき + Noun (B)許すまじき + Noun(1)としてある"
+      ],
+      "variants": {
+        "standard": "Noun (A) + にある(1) + まじき + Noun (B)許すまじき + Noun(1)としてある",
+        "polite": null
+      }
+    },
+    {
+      "slug": "までもない",
+      "title": "までもない",
+      "title_with_furigana": "までもない",
+      "patterns": [
+        "More common patterns:Verb［る］+ までもないVerb［る］+ までもなく + PhraseLess common patterns:Verb［る］+ までもなくて + Phrase",
+        "More common patterns:Verb［る］+ までもありませんVerb［る］+ までもなく + PhraseLess common patterns:Verb［る］+ までもなくて + Phrase"
+      ],
+      "variants": {
+        "standard": "More common patterns:Verb［る］+ までもないVerb［る］+ までもなく + PhraseLess common patterns:Verb［る］+ までもなくて + Phrase",
+        "polite": "More common patterns:Verb［る］+ までもありませんVerb［る］+ までもなく + PhraseLess common patterns:Verb［る］+ までもなくて + Phrase"
+      }
+    },
+    {
+      "slug": "ままに",
+      "title": "まま(に)",
+      "title_with_furigana": "ままに (As Desired)",
+      "patterns": [
+        "Verb［る］+ （が）+ まま（に）"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ （が）+ まま（に）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "めく-めいた",
+      "title": "めく・めいた",
+      "title_with_furigana": "めく",
+      "patterns": [
+        "Noun + めいてNoun + めいているNoun［Season］ + めいてきた​​ Noun + めいた + Noun",
+        "Noun + めいてNoun + めいていますNoun［Season］ + めいてきましたNoun + めいた + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + めいてNoun + めいているNoun［Season］ + めいてきた​​ Noun + めいた + Noun",
+        "polite": "Noun + めいてNoun + めいていますNoun［Season］ + めいてきましたNoun + めいた + Noun"
+      }
+    },
+    {
+      "slug": "もさることながら",
+      "title": "もさることながら",
+      "title_with_furigana": "もさることながら",
+      "patterns": [
+        "Noun + もさることながら"
+      ],
+      "variants": {
+        "standard": "Noun + もさることながら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ものとして",
+      "title": "ものとして",
+      "title_with_furigana": "ものとして",
+      "patterns": [
+        "Verb + ものとして［い］Adjective + ものとして［な］Adjective + な(1) + ものとしてNoun + である + ものとして(1) である"
+      ],
+      "variants": {
+        "standard": "Verb + ものとして［い］Adjective + ものとして［な］Adjective + な(1) + ものとしてNoun + である + ものとして(1) である",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ものとする",
+      "title": "ものとする",
+      "title_with_furigana": "ものとする",
+      "patterns": [
+        "Verb + ものとする",
+        "Verb + ものとします"
+      ],
+      "variants": {
+        "standard": "Verb + ものとする",
+        "polite": "Verb + ものとします"
+      }
+    },
+    {
+      "slug": "ものと思う",
+      "title": "ものと思う",
+      "title_with_furigana": "ものと思（おも）う",
+      "patterns": [
+        "Verb + ものと思（おも）う ［い］Adjective + ものと思（おも）う［な］Adjective + な + ものと思（おも）う Noun + な + ものと思（おも）う",
+        "Verb + ものと思（おも）います ［い］Adjective + ものと思（おも）います［な］Adjective + な + ものと思（おも）います Noun + な + ものと思（おも）います"
+      ],
+      "variants": {
+        "standard": "Verb + ものと思（おも）う ［い］Adjective + ものと思（おも）う［な］Adjective + な + ものと思（おも）う Noun + な + ものと思（おも）う",
+        "polite": "Verb + ものと思（おも）います ［い］Adjective + ものと思（おも）います［な］Adjective + な + ものと思（おも）います Noun + な + ものと思（おも）います"
+      }
+    },
+    {
+      "slug": "ものと思っていた",
+      "title": "ものと思っていた",
+      "title_with_furigana": "ものと思（おも）っていた",
+      "patterns": [
+        "Verb + ものと思（おも）っていた ［い］Adjective + ものと思（おも）っていた ［な］Adjective + な + ものと思（おも）っていた Noun + の + ものと思（おも）っていた",
+        "Verb + ものと思（おも）っていました ［い］Adjective + ものと思（おも）っていました ［な］Adjective + な + ものと思（おも）っていました Noun + の + ものと思（おも）っていました"
+      ],
+      "variants": {
+        "standard": "Verb + ものと思（おも）っていた ［い］Adjective + ものと思（おも）っていた ［な］Adjective + な + ものと思（おも）っていた Noun + の + ものと思（おも）っていた",
+        "polite": "Verb + ものと思（おも）っていました ［い］Adjective + ものと思（おも）っていました ［な］Adjective + な + ものと思（おも）っていました Noun + の + ものと思（おも）っていました"
+      }
+    },
+    {
+      "slug": "ものなら②",
+      "title": "ものなら②",
+      "title_with_furigana": "ものなら ②",
+      "patterns": [
+        "Verb[volitional] + ものなら/もんなら + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb[volitional] + ものなら/もんなら + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ものを",
+      "title": "ものを",
+      "title_with_furigana": "ものを",
+      "patterns": [
+        "Verb［ば］(1) + Verb + ものを(2)Verb［ば］(1) + ［い］Adjective + ものを(2)Verb［ば］(1) + ［な］Adjective + な + ものを(2)Verb［ば］(1) + Noun + の + ものを(2)(1) Verb［たら］、Verb + と(2) ものを"
+      ],
+      "variants": {
+        "standard": "Verb［ば］(1) + Verb + ものを(2)Verb［ば］(1) + ［い］Adjective + ものを(2)Verb［ば］(1) + ［な］Adjective + な + ものを(2)Verb［ば］(1) + Noun + の + ものを(2)(1) Verb［たら］、Verb + と(2) ものを",
+        "polite": null
+      }
+    },
+    {
+      "slug": "や否や",
+      "title": "や否や",
+      "title_with_furigana": "や否（いな）や",
+      "patterns": [
+        "Verb［る］+ や否（いな）や(1) + Phrase［た］(1)や"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ や否（いな）や(1) + Phrase［た］(1)や",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ゆえに",
+      "title": "ゆえに",
+      "title_with_furigana": "故（ゆえ）に",
+      "patterns": [
+        "Noun + （の(1)) + ゆえ + （に）Noun + （の(1)) + ゆえ + の + Noun［な］Adjective + （な(1)）+ ゆえ + （に）［な］Adjective + （な(1)）+ ゆえ + の + Noun［い］Adjective + （が）+ ゆえ + （に）［い］Adjective + （が）+ ゆえ + の + NounVerb + （が）+ ゆえ + （に）Verb + （が）+ ゆえ + の + NounPhrase (A)。（その(2)）+ ゆえ + に+Phrase (B) (1) である、が、であるが(2) それ、それが"
+      ],
+      "variants": {
+        "standard": "Noun + （の(1)) + ゆえ + （に）Noun + （の(1)) + ゆえ + の + Noun［な］Adjective + （な(1)）+ ゆえ + （に）［な］Adjective + （な(1)）+ ゆえ + の + Noun［い］Adjective + （が）+ ゆえ + （に）［い］Adjective + （が）+ ゆえ + の + NounVerb + （が）+ ゆえ + （に）Verb + （が）+ ゆえ + の + NounPhrase (A)。（その(2)）+ ゆえ + に+Phrase (B) (1) である、が、であるが(2) それ、それが",
+        "polite": null
+      }
+    },
+    {
+      "slug": "-よう--う-まい-が-と",
+      "title": "ようが～まいが",
+      "title_with_furigana": "う・よう + が～まいが",
+      "patterns": [
+        "Even if / No matter whatVerb ［おう］ + が(1)Verb［まい］ + が(1)Noun + だろう.(2) + が(1)［な］Adjective + だろう(2) + が(1)［い］Adjective［い］+ かろう + が(1)Whether or notVerb ［おう］ + が(1) + Verb［まい］ + が(1)Noun (A) + だろう(2) + が(1) + Noun (B) だろう(2) + が(1)［な］Adjective１ + だろう(2) + が(1) + ［な］Adjective２ + だろう(2) + が(1) ［い］Adjective［い］+ かろう + が(1) + ［い］Adjective［い］+ かろう + が(1)(1) と(2) であろう"
+      ],
+      "variants": {
+        "standard": "Even if / No matter whatVerb ［おう］ + が(1)Verb［まい］ + が(1)Noun + だろう.(2) + が(1)［な］Adjective + だろう(2) + が(1)［い］Adjective［い］+ かろう + が(1)Whether or notVerb ［おう］ + が(1) + Verb［まい］ + が(1)Noun (A) + だろう(2) + が(1) + Noun (B) だろう(2) + が(1)［な］Adjective１ + だろう(2) + が(1) + ［な］Adjective２ + だろう(2) + が(1) ［い］Adjective［い］+ かろう + が(1) + ［い］Adjective［い］+ かろう + が(1)(1) と(2) であろう",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ようによっては",
+      "title": "ようによっては",
+      "title_with_furigana": "様（よう）によっては",
+      "patterns": [
+        "Verb［stem］+ ようによっては + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ ようによっては + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verb-passive-ままに",
+      "title": "れる・られる + ままに",
+      "title_with_furigana": "れる・られる + ままに",
+      "patterns": [
+        "Verb［られる］+ (が) + まま + (に)"
+      ],
+      "variants": {
+        "standard": "Verb［られる］+ (が) + まま + (に)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "わ-わ",
+      "title": "わ〜わ",
+      "title_with_furigana": "わ〜わ",
+      "patterns": [
+        "Verb［る］+ わ + Verb［る］+ わ(*)(*) The same verb has to be repeated"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ わ + Verb［る］+ わ(*)(*) The same verb has to be repeated",
+        "polite": null
+      }
+    },
+    {
+      "slug": "わ-わで",
+      "title": "わ〜わ（で）",
+      "title_with_furigana": "わ〜わで",
+      "patterns": [
+        "(A) (1)+ わ + (B) (1) + わ（で）(1) Verb［る］、［い］Adjective、［な］Adjective + だ、Noun + だ"
+      ],
+      "variants": {
+        "standard": "(A) (1)+ わ + (B) (1) + わ（で）(1) Verb［る］、［い］Adjective、［な］Adjective + だ、Noun + だ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "をいいことに",
+      "title": "をいいことに",
+      "title_with_furigana": "を良（い）い事（こと）に",
+      "patterns": [
+        "Verb + の + をいいことに（して）Noun + （なの）+ をいいことに（して）［い］Adjective + の + をいいことに（して）［な］Adjective + なの + をいいことに（して）"
+      ],
+      "variants": {
+        "standard": "Verb + の + をいいことに（して）Noun + （なの）+ をいいことに（して）［い］Adjective + の + をいいことに（して）［な］Adjective + なの + をいいことに（して）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "をおいてほかに-ない",
+      "title": "をおいてほかに〜ない",
+      "title_with_furigana": "を措（お）いて他（ほか）に〜ない",
+      "patterns": [
+        "Noun + をおいてほか + には(1) + … + ない(1)に"
+      ],
+      "variants": {
+        "standard": "Noun + をおいてほか + には(1) + … + ない(1)に",
+        "polite": null
+      }
+    }
+  ]
+}

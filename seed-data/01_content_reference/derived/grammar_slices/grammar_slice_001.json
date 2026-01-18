@@ -1,0 +1,315 @@
+{
+  "meta": {
+    "slice_index": 1,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "adj限りだ",
+      "title": "Adj限りだ",
+      "title_with_furigana": "(Adjective) + 限（かぎ）りだ",
+      "patterns": [
+        "［い］Adjective + 限（かぎ）り + だ［な］Adjective + な + 限（かぎ）り + だ",
+        "［い］Adjective + 限（かぎ）り + です［な］Adjective + な + 限（かぎ）り + です"
+      ],
+      "variants": {
+        "standard": "［い］Adjective + 限（かぎ）り + だ［な］Adjective + な + 限（かぎ）り + だ",
+        "polite": "［い］Adjective + 限（かぎ）り + です［な］Adjective + な + 限（かぎ）り + です"
+      }
+    },
+    {
+      "slug": "verb-だに",
+      "title": "Verb + だに",
+      "title_with_furigana": "(Verb) + だに",
+      "patterns": [
+        "Verb + だに"
+      ],
+      "variants": {
+        "standard": "Verb + だに",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verb-て-みせる",
+      "title": "Verb[て] + みせる",
+      "title_with_furigana": "～て見（み）せる",
+      "patterns": [
+        "Verb［て］+ みせる",
+        "Verb［て］+ みせます"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ みせる",
+        "polite": "Verb［て］+ みせます"
+      }
+    },
+    {
+      "slug": "verb-ないもの-だろうか",
+      "title": "Verb[ない]もの(だろう)か",
+      "title_with_furigana": "ないものだろうか",
+      "patterns": [
+        "Verb［できる］［ない］+ もの + （だろう）+ か",
+        "Verb［できる］［ない］+ もの + （でしょう）+ か"
+      ],
+      "variants": {
+        "standard": "Verb［できる］［ない］+ もの + （だろう）+ か",
+        "polite": "Verb［できる］［ない］+ もの + （でしょう）+ か"
+      }
+    },
+    {
+      "slug": "-に-ない",
+      "title": "〜に〜ない",
+      "title_with_furigana": "～に〜ない",
+      "patterns": [
+        "Verb［る］(A) + に + Verb［できる］［ない］(A)"
+      ],
+      "variants": {
+        "standard": "Verb［る］(A) + に + Verb［できる］［ない］(A)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "あくまでも",
+      "title": "あくまでも",
+      "title_with_furigana": "飽（あ）くまでも",
+      "patterns": [
+        "あくまで（も） + Phrase"
+      ],
+      "variants": {
+        "standard": "あくまで（も） + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "あっての",
+      "title": "あっての",
+      "title_with_furigana": "あっての",
+      "patterns": [
+        "Noun (A) + （が）+ あっての + Noun (B)"
+      ],
+      "variants": {
+        "standard": "Noun (A) + （が）+ あっての + Noun (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "い-adj-く-もなんともない",
+      "title": "い-Adj[く] + もなんともない",
+      "title_with_furigana": "く + もなんともない",
+      "patterns": [
+        "［い］Adjective［く］+ もなんともない"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［く］+ もなんともない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "いかなる",
+      "title": "いかなる",
+      "title_with_furigana": "如何（いか）なる",
+      "patterns": [
+        "いかなる + Noun"
+      ],
+      "variants": {
+        "standard": "いかなる + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "いかん-ず",
+      "title": "いかん〜ず",
+      "title_with_furigana": "いかん〜ず",
+      "patterns": [
+        "Noun + (の) + いかん + に関（かか）わらず(1)(1) によらず、を問（と）わず"
+      ],
+      "variants": {
+        "standard": "Noun + (の) + いかん + に関（かか）わらず(1)(1) によらず、を問（と）わず",
+        "polite": null
+      }
+    },
+    {
+      "slug": "かたがた",
+      "title": "かたがた",
+      "title_with_furigana": "旁（かたがた）",
+      "patterns": [
+        "Noun + かたがた［する］Verb + かたがた"
+      ],
+      "variants": {
+        "standard": "Noun + かたがた［する］Verb + かたがた",
+        "polite": null
+      }
+    },
+    {
+      "slug": "かたわら",
+      "title": "かたわら",
+      "title_with_furigana": "傍（かたわ）ら",
+      "patterns": [
+        "Verb［る］+ かたわらNoun + の + かたわら"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ かたわらNoun + の + かたわら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "からある",
+      "title": "からある",
+      "title_with_furigana": "からある",
+      "patterns": [
+        "Number + Counter + からあるNumber + Counter + からある + NounNumber + Counter + からいるNumber + Counter + からいる + Noun",
+        "Number + Counter + からありますNumber + Counter + からある + NounNumber + Counter + からいますNumber + Counter + からいる + Noun"
+      ],
+      "variants": {
+        "standard": "Number + Counter + からあるNumber + Counter + からある + NounNumber + Counter + からいるNumber + Counter + からいる + Noun",
+        "polite": "Number + Counter + からありますNumber + Counter + からある + NounNumber + Counter + からいますNumber + Counter + からいる + Noun"
+      }
+    },
+    {
+      "slug": "からする",
+      "title": "からする",
+      "title_with_furigana": "からする",
+      "patterns": [
+        "Number + Counter + からするNumber + Counter + からする + NounNumber + Counter + からの + Noun",
+        "Number + Counter + からしますNumber + Counter + からする + NounNumber + Counter + からの + Noun"
+      ],
+      "variants": {
+        "standard": "Number + Counter + からするNumber + Counter + からする + NounNumber + Counter + からの + Noun",
+        "polite": "Number + Counter + からしますNumber + Counter + からする + NounNumber + Counter + からの + Noun"
+      }
+    },
+    {
+      "slug": "かれ-かれ",
+      "title": "かれ〜かれ",
+      "title_with_furigana": "かれ〜かれ",
+      "patterns": [
+        "［い］Adjective［い］+ かれ + ［い］Adjective［い］(Antonym) + かれ遅（おそ）かれ早（はや）かれ - sooner or later多（おお）かれ少（すく）なかれ - more or lessto a greater or lesser extent良（よ）かれ悪（あ）しかれ - good or badfor better or worse"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［い］+ かれ + ［い］Adjective［い］(Antonym) + かれ遅（おそ）かれ早（はや）かれ - sooner or later多（おお）かれ少（すく）なかれ - more or lessto a greater or lesser extent良（よ）かれ悪（あ）しかれ - good or badfor better or worse",
+        "polite": null
+      }
+    },
+    {
+      "slug": "か否か",
+      "title": "か否か",
+      "title_with_furigana": "か否（いな）か",
+      "patterns": [
+        "Verb + か否（いな）か［い］Adjective + か否（いな）か［な］Adjective + （である）+ か否（いな）かNoun + （である）+ か否（いな）か"
+      ],
+      "variants": {
+        "standard": "Verb + か否（いな）か［い］Adjective + か否（いな）か［な］Adjective + （である）+ か否（いな）かNoun + （である）+ か否（いな）か",
+        "polite": null
+      }
+    },
+    {
+      "slug": "がてら",
+      "title": "がてら",
+      "title_with_furigana": "がてら",
+      "patterns": [
+        "Verb［stem］+ がてらNoun + がてら,"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ がてらNoun + がてら,",
+        "polite": null
+      }
+    },
+    {
+      "slug": "がん-totally",
+      "title": "がん～",
+      "title_with_furigana": "がん～",
+      "patterns": [
+        "ガン見ガン + Verb［stem］"
+      ],
+      "variants": {
+        "standard": "ガン見ガン + Verb［stem］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "が早いか",
+      "title": "が早いか",
+      "title_with_furigana": "が早（はや）いか",
+      "patterns": [
+        "Verb［る］(1) + が早（はや）いか + Phrase［た］(1) Verb［た］"
+      ],
+      "variants": {
+        "standard": "Verb［る］(1) + が早（はや）いか + Phrase［た］(1) Verb［た］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "きらいがある",
+      "title": "きらいがある",
+      "title_with_furigana": "嫌（きら）いがある",
+      "patterns": [
+        "Verb［る］+ きらいがあるVerb［ない］+ きらいがあるNoun + の + きらいがある",
+        "Verb［る］+ きらいがありますVerb［ない］+ きらいがありますNoun + の + きらいがあります"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ きらいがあるVerb［ない］+ きらいがあるNoun + の + きらいがある",
+        "polite": "Verb［る］+ きらいがありますVerb［ない］+ きらいがありますNoun + の + きらいがあります"
+      }
+    },
+    {
+      "slug": "ぐらいなら",
+      "title": "ぐらいなら",
+      "title_with_furigana": "くらいなら",
+      "patterns": [
+        "Verb［る］+ ぐらいなら(1) + Phrase(1) くらいなら"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ ぐらいなら(1) + Phrase(1) くらいなら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ぐるみで",
+      "title": "ぐるみで",
+      "title_with_furigana": "包（ぐる）みで",
+      "patterns": [
+        "Noun + ぐるみで Noun + ぐるみ + の + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + ぐるみで Noun + ぐるみ + の + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "こそすれ-ない",
+      "title": "こそすれ〜ない",
+      "title_with_furigana": "こそすれ〜ない",
+      "patterns": [
+        "［する］Verb + こそすれVerb［stem］+ こそすれ"
+      ],
+      "variants": {
+        "standard": "［する］Verb + こそすれVerb［stem］+ こそすれ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ことだし",
+      "title": "ことだし",
+      "title_with_furigana": "ことだし",
+      "patterns": [
+        "Verb + ことだし ［い］Adjective + ことだし ［な］Adjective + な(1) + ことだし Noun + の(1) + ことだし (1) である"
+      ],
+      "variants": {
+        "standard": "Verb + ことだし ［い］Adjective + ことだし ［な］Adjective + な(1) + ことだし Noun + の(1) + ことだし (1) である",
+        "polite": null
+      }
+    },
+    {
+      "slug": "こととて",
+      "title": "こととて",
+      "title_with_furigana": "こととて",
+      "patterns": [
+        "Verb + こととてVerb［ない］+ ぬ(1) + こととてNoun + の + こととて(1) ない"
+      ],
+      "variants": {
+        "standard": "Verb + こととてVerb［ない］+ ぬ(1) + こととてNoun + の + こととて(1) ない",
+        "polite": null
+      }
+    }
+  ]
+}

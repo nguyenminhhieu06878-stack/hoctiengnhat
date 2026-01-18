@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "slice_index": 33,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "adjective-の-は",
+      "title": "Adjective + の(は)",
+      "title_with_furigana": "(Adjective) + のは",
+      "patterns": [
+        "［な］Adjective + な + の + は(1)［い］Adjective + の + は(1)(1) が、も"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + な + の + は(1)［い］Adjective + の + は(1)(1) が、も",
+        "polite": null
+      }
+    },
+    {
+      "slug": "noun-まで",
+      "title": "Noun + まで",
+      "title_with_furigana": "Noun + まで",
+      "patterns": [
+        "Ending Point + まで Noun + まで"
+      ],
+      "variants": {
+        "standard": "Ending Point + まで Noun + まで",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verb-て",
+      "title": "Verb + て",
+      "title_with_furigana": "～て (Conjunction)",
+      "patterns": [
+        "Examples:［る1］Verb ￫ 見（み）る + て［る5］Verb ￫ 座（すわ）る + って［う］Verb ￫ 歌（うた）う + って ［つ］Verb ￫ 打（う）つ + って［く］Verb ￫ 歩（ある）く + いて［ぐ］Verb ￫ 泳（およ）ぐ + いで［ぬ］Verb ￫ 死（し）ぬ + んで［ぶ］Verb ￫ 飛（と）ぶ + んで ［む］Verb ￫ 休（やす）む + んで［す］Verb ￫ 話（はな）す + してExceptions: 行（い）く ￫ 行（い）ってする ￫ してくる ￫ きて問（と）う ￫ 問（と）うて請（こ）う ￫ 請（こ）うて"
+      ],
+      "variants": {
+        "standard": "Examples:［る1］Verb ￫ 見（み）る + て［る5］Verb ￫ 座（すわ）る + って［う］Verb ￫ 歌（うた）う + って ［つ］Verb ￫ 打（う）つ + って［く］Verb ￫ 歩（ある）く + いて［ぐ］Verb ￫ 泳（およ）ぐ + いで［ぬ］Verb ￫ 死（し）ぬ + んで［ぶ］Verb ￫ 飛（と）ぶ + んで ［む］Verb ￫ 休（やす）む + んで［す］Verb ￫ 話（はな）す + してExceptions: 行（い）く ￫ 行（い）ってする ￫ してくる ￫ きて問（と）う ￫ 問（と）うて請（こ）う ￫ 請（こ）うて",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verb-て-b",
+      "title": "Verb + て+ B",
+      "title_with_furigana": "～て (Sequence)",
+      "patterns": [
+        "Verb［て］+ (Action) Phrase"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ (Action) Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verb-てもいい",
+      "title": "Verb + てもいい",
+      "title_with_furigana": "～てもいい (Verb)",
+      "patterns": [
+        "Verb［て］+ も + いい",
+        "Verb［て］+ も + いい + です"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ も + いい",
+        "polite": "Verb［て］+ も + いい + です"
+      }
+    },
+    {
+      "slug": "verb-にいく",
+      "title": "Verb + にいく",
+      "title_with_furigana": "～に行（い）く",
+      "patterns": [
+        "Verb［stem］+ に + 行（い）く",
+        "Verb［stem］+ に + 行（い）きます"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ に + 行（い）く",
+        "polite": "Verb［stem］+ に + 行（い）きます"
+      }
+    },
+    {
+      "slug": "v-まで",
+      "title": "Verb + まで",
+      "title_with_furigana": "Verb + まで",
+      "patterns": [
+        "Verb + まで"
+      ],
+      "variants": {
+        "standard": "Verb + まで",
+        "polite": null
+      }
+    },
+    {
+      "slug": "verb-non-past",
+      "title": "Verbs (Non-past)",
+      "title_with_furigana": "Verb (Non-Past)",
+      "patterns": [
+        "Examples:食（た）べる洗（あら）う",
+        "Examples:食（た）べます洗（あら）います"
+      ],
+      "variants": {
+        "standard": "Examples:食（た）べる洗（あら）う",
+        "polite": "Examples:食（た）べます洗（あら）います"
+      }
+    },
+    {
+      "slug": "verb-た-noun",
+      "title": "Verb［た・ている］+ Noun",
+      "title_with_furigana": "～た + (Noun)",
+      "patterns": [
+        "Verb［た］(*) + NounVerb［ている］(*) + Noun(*) Only verbs in short (plain) form can modify nouns. Do not use polite-ます."
+      ],
+      "variants": {
+        "standard": "Verb［た］(*) + NounVerb［ている］(*) + Noun(*) Only verbs in short (plain) form can modify nouns. Do not use polite-ます.",
+        "polite": null
+      }
+    },
+    {
+      "slug": "あげる",
+      "title": "あげる",
+      "title_with_furigana": "あげる",
+      "patterns": [
+        "Giver(*)は(1) + Recipient(*)に + Object(*)をあげるRecipient(*)に + Giver(*)は(1) + Object(*)をあげるGiver(*)は(1) + Object(*)を + Recipient(*)にあげる(*) Giver, Recipient and Object are Nouns(1) が",
+        "Giver(*)は(1) + Recipient(*)に + Object(*)をあげますRecipient(*)に + Giver(*)は(1) + Object(*)をあげますGiver(*)は(1) + Object(*)を + Recipient(*)にあげます(*) Giver, Recipient and Object are Nouns(1) が"
+      ],
+      "variants": {
+        "standard": "Giver(*)は(1) + Recipient(*)に + Object(*)をあげるRecipient(*)に + Giver(*)は(1) + Object(*)をあげるGiver(*)は(1) + Object(*)を + Recipient(*)にあげる(*) Giver, Recipient and Object are Nouns(1) が",
+        "polite": "Giver(*)は(1) + Recipient(*)に + Object(*)をあげますRecipient(*)に + Giver(*)は(1) + Object(*)をあげますGiver(*)は(1) + Object(*)を + Recipient(*)にあげます(*) Giver, Recipient and Object are Nouns(1) が"
+      }
+    },
+    {
+      "slug": "あそこ",
+      "title": "あそこ",
+      "title_with_furigana": "あそこ",
+      "patterns": [
+        "あそこPlace separated from both the speaker and the listener"
+      ],
+      "variants": {
+        "standard": "あそこPlace separated from both the speaker and the listener",
+        "polite": null
+      }
+    },
+    {
+      "slug": "あの",
+      "title": "あの",
+      "title_with_furigana": "あの",
+      "patterns": [
+        "Demonstrative, あの + Noun"
+      ],
+      "variants": {
+        "standard": "Demonstrative, あの + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "あれ",
+      "title": "あれ",
+      "title_with_furigana": "あれ",
+      "patterns": [
+        "Demonstrative noun (located away from both the speaker and the listener)"
+      ],
+      "variants": {
+        "standard": "Demonstrative noun (located away from both the speaker and the listener)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "past-tense-い-adjectives",
+      "title": "い-Adjective (Past)",
+      "title_with_furigana": "い-Adjective (Past)",
+      "patterns": [
+        "［い］Adjective［い］+ かったExamples:おもしろい + かった 新（あたら）しい + かった",
+        "［い］Adjective［い］+ かった + ですExamples:おもしろい + かった + です新（あたら）しい + かった + です"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［い］+ かったExamples:おもしろい + かった 新（あたら）しい + かった",
+        "polite": "［い］Adjective［い］+ かった + ですExamples:おもしろい + かった + です新（あたら）しい + かった + です"
+      }
+    },
+    {
+      "slug": "い-adjective-predicate",
+      "title": "い-Adjective (Predicate)",
+      "title_with_furigana": "い-Adjective + です (Predicate)",
+      "patterns": [
+        "Examples:かわいい新（あたら）しい寒（さむ）い",
+        "Examples:かわいい + です新（あたら）しい + です寒（さむ）い + です"
+      ],
+      "variants": {
+        "standard": "Examples:かわいい新（あたら）しい寒（さむ）い",
+        "polite": "Examples:かわいい + です新（あたら）しい + です寒（さむ）い + です"
+      }
+    },
+    {
+      "slug": "い-adjective-noun",
+      "title": "い-Adjective + Noun",
+      "title_with_furigana": "い-Adjective + (Noun)",
+      "patterns": [
+        "［い］Adjective + NounExamples:かわいい + 猫（ねこ）新（あたら）しい + 車（くるま）寒（さむ）い + 冬（ふゆ）"
+      ],
+      "variants": {
+        "standard": "［い］Adjective + NounExamples:かわいい + 猫（ねこ）新（あたら）しい + 車（くるま）寒（さむ）い + 冬（ふゆ）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "い-Adjective-くなかった",
+      "title": "い-Adjective くなかった",
+      "title_with_furigana": "くなかった ",
+      "patterns": [
+        "［い］Adjective［く］+ なかったExamples:おもしろく + なかった新（あたら）しく + なかった",
+        "［い］Adjective［く］+ なかった + です［い］Adjective［く］+ ありませんでしたExamples:おもしろく + なかった + ですおもしろく + ありませんでした新（あたら）しく + なかった + です新（あたら）しく + ありませんでした"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［く］+ なかったExamples:おもしろく + なかった新（あたら）しく + なかった",
+        "polite": "［い］Adjective［く］+ なかった + です［い］Adjective［く］+ ありませんでしたExamples:おもしろく + なかった + ですおもしろく + ありませんでした新（あたら）しく + なかった + です新（あたら）しく + ありませんでした"
+      }
+    },
+    {
+      "slug": "い-adjectives",
+      "title": "い-Adjectives",
+      "title_with_furigana": "い-Adjective",
+      "patterns": [
+        "おおきい, おいしい, はやい"
+      ],
+      "variants": {
+        "standard": "おおきい, おいしい, はやい",
+        "polite": null
+      }
+    },
+    {
+      "slug": "negative-い-adjectives",
+      "title": "い-Adjectives くない",
+      "title_with_furigana": "くない",
+      "patterns": [
+        "［い］Adjective［く］+ ないExamples:おもしろく + ない新（あたら）しく + ない",
+        "［い］Adjective［く］+ ない + です［い］Adjective［く］+ ありませんExamples:おもしろく + ない + ですおもしろく + ありません新（あたら）しく + ない + です新（あたら）しく + ありません"
+      ],
+      "variants": {
+        "standard": "［い］Adjective［く］+ ないExamples:おもしろく + ない新（あたら）しく + ない",
+        "polite": "［い］Adjective［く］+ ない + です［い］Adjective［く］+ ありませんExamples:おもしろく + ない + ですおもしろく + ありません新（あたら）しく + ない + です新（あたら）しく + ありません"
+      }
+    },
+    {
+      "slug": "いい",
+      "title": "いい",
+      "title_with_furigana": "良（い）い",
+      "patterns": [
+        "Non-Past Form: いいNon-Past Negative Form: よくないPast Form: よかったPast Negative Form: よくなかった",
+        "Polite Non-Past Form: いい＋ですPolite Non-Past Negative Form: よくない＋ですPolite Past Form: よかった＋ですPolite Past Negative Form: よくなかった＋です"
+      ],
+      "variants": {
+        "standard": "Non-Past Form: いいNon-Past Negative Form: よくないPast Form: よかったPast Negative Form: よくなかった",
+        "polite": "Polite Non-Past Form: いい＋ですPolite Non-Past Negative Form: よくない＋ですPolite Past Form: よかった＋ですPolite Past Negative Form: よくなかった＋です"
+      }
+    },
+    {
+      "slug": "う-Verbs",
+      "title": "う-Verb (Dictionary)",
+      "title_with_furigana": "う-Verb (Dictionary)",
+      "patterns": [
+        "Examples:座（すわ）る歌（うた）う歩（ある）く話（はな）す打（う）つ死（し）ぬ飛（と）ぶ休（やす）む泳（およ）ぐ",
+        "Examples:座（すわ）る + ります歌（うた）う + います歩（ある）く + きます話（はな）す + します打（う）つ + ちます死（し）ぬ + にます飛（と）ぶ + びます休（やす）む + みます泳（およ）ぐ + ぎます"
+      ],
+      "variants": {
+        "standard": "Examples:座（すわ）る歌（うた）う歩（ある）く話（はな）す打（う）つ死（し）ぬ飛（と）ぶ休（やす）む泳（およ）ぐ",
+        "polite": "Examples:座（すわ）る + ります歌（うた）う + います歩（ある）く + きます話（はな）す + します打（う）つ + ちます死（し）ぬ + にます飛（と）ぶ + びます休（やす）む + みます泳（およ）ぐ + ぎます"
+      }
+    },
+    {
+      "slug": "うverb--ない",
+      "title": "う-Verb (Negative)",
+      "title_with_furigana": "う-Verb (Negative)",
+      "patterns": [
+        "Examples:座（すわ）る + らない歌（うた）う + わない歩（ある）く + かない話（はな）す + さない打（う）つ + たない死（し）ぬ + なない飛（と）ぶ + ばない休（やす）む + まない泳（およ）ぐ + がないExceptions:ある ￫ ない",
+        "Examples:座（すわ）る + りません座（すわ）る + らないです歌（うた）う + いません歌（うた）う + わないです歩（ある）く + きません歩（ある）く + かないです話（はな）す + しません話（はな）す + さないです打（う）つ + ちません打（う）つ + たないです死（し）ぬ + にません死（し）ぬ + なないです飛（と）ぶ + びません飛（と）ぶ + ばないです休（やす）む + みません 休（やす）む + まないです泳（およ）ぐ + ぎません泳（およ）ぐ + がないですExceptions:ある ￫ ありませんないです"
+      ],
+      "variants": {
+        "standard": "Examples:座（すわ）る + らない歌（うた）う + わない歩（ある）く + かない話（はな）す + さない打（う）つ + たない死（し）ぬ + なない飛（と）ぶ + ばない休（やす）む + まない泳（およ）ぐ + がないExceptions:ある ￫ ない",
+        "polite": "Examples:座（すわ）る + りません座（すわ）る + らないです歌（うた）う + いません歌（うた）う + わないです歩（ある）く + きません歩（ある）く + かないです話（はな）す + しません話（はな）す + さないです打（う）つ + ちません打（う）つ + たないです死（し）ぬ + にません死（し）ぬ + なないです飛（と）ぶ + びません飛（と）ぶ + ばないです休（やす）む + みません 休（やす）む + まないです泳（およ）ぐ + ぎません泳（およ）ぐ + がないですExceptions:ある ￫ ありませんないです"
+      }
+    },
+    {
+      "slug": "う-verb-neg-past",
+      "title": "う-Verb (Negative-Past)",
+      "title_with_furigana": "う-Verb (Negative-Past)",
+      "patterns": [
+        "座（すわ）る + らなかった歌（うた）う + わなかった歩（ある）く + かなかった話（はな）す + さなかった打（う）つ + たなかった死（し）ぬ + ななかった飛（と）ぶ + ばなかった休（やす）む + まなかった泳（およ）ぐ + がなかったExceptions:ある ￫ なかった",
+        "Examples:座（すわ）る + りませんでした座（すわ）る + らなかったです歌（うた）う + いませんでした歌（うた）う + わなかったです歩（ある）く + きませんでした歩（ある）く + かなかったです話（はな）す + しませんでした話（はな）す + さなかったです打（う）つ + ちませんでした打（う）つ + たなかったです死（し）ぬ + にませんでした死（し）ぬ + ななかったです飛（と）ぶ + びませんでした飛（と）ぶ + ばなかったです休（やす）む + みませんでした 休（やす）む + まなかったです泳（およ）ぐ + ぎませんでした泳（およ）ぐ + がなかったですExceptions:ある ￫ ありませんでしたなかったです"
+      ],
+      "variants": {
+        "standard": "座（すわ）る + らなかった歌（うた）う + わなかった歩（ある）く + かなかった話（はな）す + さなかった打（う）つ + たなかった死（し）ぬ + ななかった飛（と）ぶ + ばなかった休（やす）む + まなかった泳（およ）ぐ + がなかったExceptions:ある ￫ なかった",
+        "polite": "Examples:座（すわ）る + りませんでした座（すわ）る + らなかったです歌（うた）う + いませんでした歌（うた）う + わなかったです歩（ある）く + きませんでした歩（ある）く + かなかったです話（はな）す + しませんでした話（はな）す + さなかったです打（う）つ + ちませんでした打（う）つ + たなかったです死（し）ぬ + にませんでした死（し）ぬ + ななかったです飛（と）ぶ + びませんでした飛（と）ぶ + ばなかったです休（やす）む + みませんでした 休（やす）む + まなかったです泳（およ）ぐ + ぎませんでした泳（およ）ぐ + がなかったですExceptions:ある ￫ ありませんでしたなかったです"
+      }
+    },
+    {
+      "slug": "う-verb-past",
+      "title": "う-Verb (Past)",
+      "title_with_furigana": "う-Verb (Past)",
+      "patterns": [
+        "Examples:［る5］Verb ￫ 座（すわ）る + った［う］Verb ￫ 歌（うた）う + った ［つ］Verb ￫ 打（う）つ + った［く］Verb ￫ 歩（ある）く + いた［ぐ］Verb ￫ 泳（およ）ぐ + いだ［ぬ］Verb ￫ 死（し）ぬ + んだ［ぶ］Verb ￫ 飛（と）ぶ + んだ［む］Verb ￫ 休（やす）む + んだ［す］Verb ￫ 話（はな）す + したExceptions: 行（い）く ￫ 行（い）ったする ￫ したくる ￫ きた問（と）う ￫ 問（と）うた請（こ）う ￫ 請（こ）うた",
+        "Examples:［る5］Verb ￫ 座（すわ）る + りました［う］Verb ￫ 歌（うた）う + いました［つ］Verb ￫ 打（う）つ + ちました［く］Verb ￫ 歩（ある）く + きました［ぐ］Verb ￫ 泳（およ）ぐ + ぎました［ぬ］Verb ￫ 死（し）ぬ + にました［ぶ］Verb ￫ 飛（と）ぶ + びました［む］Verb ￫ 休（やす）む + みました［す］Verb ￫ 話（はな）す + しましたExceptions: 行（い）く ￫ 行（い）きましたする ￫ しましたくる ￫ きました問（と）う ￫ 問（と）いました請（こ）う ￫ 請（こ）いました"
+      ],
+      "variants": {
+        "standard": "Examples:［る5］Verb ￫ 座（すわ）る + った［う］Verb ￫ 歌（うた）う + った ［つ］Verb ￫ 打（う）つ + った［く］Verb ￫ 歩（ある）く + いた［ぐ］Verb ￫ 泳（およ）ぐ + いだ［ぬ］Verb ￫ 死（し）ぬ + んだ［ぶ］Verb ￫ 飛（と）ぶ + んだ［む］Verb ￫ 休（やす）む + んだ［す］Verb ￫ 話（はな）す + したExceptions: 行（い）く ￫ 行（い）ったする ￫ したくる ￫ きた問（と）う ￫ 問（と）うた請（こ）う ￫ 請（こ）うた",
+        "polite": "Examples:［る5］Verb ￫ 座（すわ）る + りました［う］Verb ￫ 歌（うた）う + いました［つ］Verb ￫ 打（う）つ + ちました［く］Verb ￫ 歩（ある）く + きました［ぐ］Verb ￫ 泳（およ）ぐ + ぎました［ぬ］Verb ￫ 死（し）ぬ + にました［ぶ］Verb ￫ 飛（と）ぶ + びました［む］Verb ￫ 休（やす）む + みました［す］Verb ￫ 話（はな）す + しましたExceptions: 行（い）く ￫ 行（い）きましたする ￫ しましたくる ￫ きました問（と）う ￫ 問（と）いました請（こ）う ￫ 請（こ）いました"
+      }
+    },
+    {
+      "slug": "か-or",
+      "title": "か",
+      "title_with_furigana": "か",
+      "patterns": [
+        "Verb (A) + か + Verb (B) + か ［い］Adjective (A) + か + ［い］Adjective (B) + か ［な］Adjective (A) + か + ［な］Adjective (B) + かNoun (A) + か + Noun (B) + か"
+      ],
+      "variants": {
+        "standard": "Verb (A) + か + Verb (B) + か ［い］Adjective (A) + か + ［い］Adjective (B) + か ［な］Adjective (A) + か + ［な］Adjective (B) + かNoun (A) + か + Noun (B) + か",
+        "polite": null
+      }
+    }
+  ]
+}

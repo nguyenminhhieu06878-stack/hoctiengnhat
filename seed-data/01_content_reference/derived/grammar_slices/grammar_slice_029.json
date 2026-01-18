@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "slice_index": 29,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "てくれてありがとう",
+      "title": "てくれてありがとう",
+      "title_with_furigana": "～てくれてありがとう",
+      "patterns": [
+        "Verb［て］ + くれて + ありがとう",
+        "Verb［て］ + くれて + ありがとう + ございます"
+      ],
+      "variants": {
+        "standard": "Verb［て］ + くれて + ありがとう",
+        "polite": "Verb［て］ + くれて + ありがとう + ございます"
+      }
+    },
+    {
+      "slug": "てくれない-てもらえない",
+      "title": "てくれない・てもらえない",
+      "title_with_furigana": "～て + くれない",
+      "patterns": [
+        "Verb［て］+ くれない (か) ？Verb［て］+ もらえない (か) ？Could you notVerb［ないで］+ くれない (か) ？Verb［ないで］+ もらえない (か) ？Levels of politeness",
+        "Verb［て］+ くれません (か) ？Verb［て］+ もらえません (か) ？Could you notVerb［ないで］+ くれません (か) ？Verb［ないで］+ もらえません (か) ？Levels of politeness"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ くれない (か) ？Verb［て］+ もらえない (か) ？Could you notVerb［ないで］+ くれない (か) ？Verb［ないで］+ もらえない (か) ？Levels of politeness",
+        "polite": "Verb［て］+ くれません (か) ？Verb［て］+ もらえません (か) ？Could you notVerb［ないで］+ くれません (か) ？Verb［ないで］+ もらえません (か) ？Levels of politeness"
+      }
+    },
+    {
+      "slug": "てくれる",
+      "title": "てくれる",
+      "title_with_furigana": "～てくれる",
+      "patterns": [
+        "Verb［て］+ くれるVerb［ないで］+ くれるPoliteness Levels",
+        "Verb［て］+ くれますかVerb［ないで］+ くれますかPoliteness Levels"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ くれるVerb［ないで］+ くれるPoliteness Levels",
+        "polite": "Verb［て］+ くれますかVerb［ないで］+ くれますかPoliteness Levels"
+      }
+    },
+    {
+      "slug": "てしまう-ちゃう",
+      "title": "てしまう・ちゃう",
+      "title_with_furigana": "～てしまう",
+      "patterns": [
+        "Verb［て］+ しまうVerb［て］ + ちゃう(1)(1) じゃう(*)(*) Used when Verb［て］ends with で",
+        "Verb［て］+ しまいますVerb［て］ + ちゃいます(1)(1) じゃいます(*)(*) Used when Verb［て］ends with で"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ しまうVerb［て］ + ちゃう(1)(1) じゃう(*)(*) Used when Verb［て］ends with で",
+        "polite": "Verb［て］+ しまいますVerb［て］ + ちゃいます(1)(1) じゃいます(*)(*) Used when Verb［て］ends with で"
+      }
+    },
+    {
+      "slug": "てすみません",
+      "title": "てすみません",
+      "title_with_furigana": "～てすみません",
+      "patterns": [
+        "Verb［て］+ すみません"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ すみません",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てほしい",
+      "title": "てほしい",
+      "title_with_furigana": "～て欲（ほ）しい",
+      "patterns": [
+        "Verb［て］+ ほしい",
+        "Verb［て］+ ほしい + です"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ ほしい",
+        "polite": "Verb［て］+ ほしい + です"
+      }
+    },
+    {
+      "slug": "てみる",
+      "title": "てみる",
+      "title_with_furigana": "～てみる",
+      "patterns": [
+        "Verb［て］+ みる",
+        "Verb［て］+ みます"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ みる",
+        "polite": "Verb［て］+ みます"
+      }
+    },
+    {
+      "slug": "ても",
+      "title": "ても",
+      "title_with_furigana": "～ても・でも",
+      "patterns": [
+        "Verb［て］＋も［い］Adjective［て］＋も［な］Adjective＋で＋もNoun＋で＋もVerb［なくて］＋も［い］Adjective［なくて］＋も［な］Adjective＋でなくて(1)＋もNoun＋でなくて(1)＋も(1) じゃなくて"
+      ],
+      "variants": {
+        "standard": "Verb［て］＋も［い］Adjective［て］＋も［な］Adjective＋で＋もNoun＋で＋もVerb［なくて］＋も［い］Adjective［なくて］＋も［な］Adjective＋でなくて(1)＋もNoun＋でなくて(1)＋も(1) じゃなくて",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てもらう",
+      "title": "てもらう",
+      "title_with_furigana": "～てもらう",
+      "patterns": [
+        "Verb［て］+ もらうPoliteness Levels",
+        "Verb［て］+ もらいますPoliteness Levels"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ もらうPoliteness Levels",
+        "polite": "Verb［て］+ もらいますPoliteness Levels"
+      }
+    },
+    {
+      "slug": "てよかった",
+      "title": "てよかった",
+      "title_with_furigana": "～てよかった",
+      "patterns": [
+        "Verb［て］+ よかった［い］Adjective［て］ + よかった［な］Adjective + で + よかったNoun + で + よかったVerb［なくて］(*) + よかったVerb［ないで］(**) + よかった［い］Adjective［なくて］ + よかった［な］Adjective＋でなくて + で + よかったNoun＋でなくて + よかった(*) Mostly found in literary/written language(**) Mostly found in spoken language",
+        "Verb［て］+ よかった + です［い］Adjective［て］ + よかった + です［な］Adjective + で + よかった + ですNoun + で + よかった + ですVerb［なくて］(*) + よかった + ですVerb［ないで］(**) + よかった + です［い］Adjective［なくて］ + よかった + です［な］Adjective＋でなくて + で + よかった + ですNoun＋でなくて + よかった + です(*) Mostly found in literary/written language(**) Mostly found in spoken language"
+      ],
+      "variants": {
+        "standard": "Verb［て］+ よかった［い］Adjective［て］ + よかった［な］Adjective + で + よかったNoun + で + よかったVerb［なくて］(*) + よかったVerb［ないで］(**) + よかった［い］Adjective［なくて］ + よかった［な］Adjective＋でなくて + で + よかったNoun＋でなくて + よかった(*) Mostly found in literary/written language(**) Mostly found in spoken language",
+        "polite": "Verb［て］+ よかった + です［い］Adjective［て］ + よかった + です［な］Adjective + で + よかった + ですNoun + で + よかった + ですVerb［なくて］(*) + よかった + ですVerb［ないで］(**) + よかった + です［い］Adjective［なくて］ + よかった + です［な］Adjective＋でなくて + で + よかった + ですNoun＋でなくて + よかった + です(*) Mostly found in literary/written language(**) Mostly found in spoken language"
+      }
+    },
+    {
+      "slug": "でございます",
+      "title": "でございます",
+      "title_with_furigana": "で御座（ござ）います",
+      "patterns": [
+        "だ ￫ でござる",
+        "です ￫ でございます"
+      ],
+      "variants": {
+        "standard": "だ ￫ でござる",
+        "polite": "です ￫ でございます"
+      }
+    },
+    {
+      "slug": "でできる-からできる",
+      "title": "でできる・からできる",
+      "title_with_furigana": "でできる",
+      "patterns": [
+        "Noun + で(1) + できる(1) から",
+        "Noun + で(1) + できます(1) から"
+      ],
+      "variants": {
+        "standard": "Noun + で(1) + できる(1) から",
+        "polite": "Noun + で(1) + できます(1) から"
+      }
+    },
+    {
+      "slug": "でも",
+      "title": "でも",
+      "title_with_furigana": "でも",
+      "patterns": [
+        "Noun + でも + Suggestionだれでも - Anyoneなんでも - Anythingどこでも - Anywhereいつでも - Anytime"
+      ],
+      "variants": {
+        "standard": "Noun + でも + Suggestionだれでも - Anyoneなんでも - Anythingどこでも - Anywhereいつでも - Anytime",
+        "polite": null
+      }
+    },
+    {
+      "slug": "と-conditional",
+      "title": "と",
+      "title_with_furigana": "と",
+      "patterns": [
+        "Verb + と［い］Adjective + と［な］Adjective + だ + とNoun + だ + と"
+      ],
+      "variants": {
+        "standard": "Verb + と［い］Adjective + と［な］Adjective + だ + とNoun + だ + と",
+        "polite": null
+      }
+    },
+    {
+      "slug": "といい",
+      "title": "といい",
+      "title_with_furigana": "といい",
+      "patterns": [
+        "Verb + と + いい［い］Adjective + と + いい［な］Adjective + だ + と + いいNoun + だ + と + いいWishing for others:(Desired Outcome) Phrase + といい + ねWishing for oneself:(Desired Outcome) Phrase + といい + なぁ(Desired Outcome) Phrase + といい+んだ(1) + けど(2)(1) のだ (2) けれど、けども、けれども、が",
+        "Verb + と + いい + です［い］Adjective + と + いい + です［な］Adjective + だ + と + いい + ですNoun + だ + と + いい + ですWishing for others:(Desired Outcome) Phrase + といい + です + ねWishing for oneself:(Desired Outcome) Phrase + といい + です+なぁ(Desired Outcome) Phrase + といい+んです(1) + けど(2)(1) のです (2) けれど、けども、けれども、が"
+      ],
+      "variants": {
+        "standard": "Verb + と + いい［い］Adjective + と + いい［な］Adjective + だ + と + いいNoun + だ + と + いいWishing for others:(Desired Outcome) Phrase + といい + ねWishing for oneself:(Desired Outcome) Phrase + といい + なぁ(Desired Outcome) Phrase + といい+んだ(1) + けど(2)(1) のだ (2) けれど、けども、けれども、が",
+        "polite": "Verb + と + いい + です［い］Adjective + と + いい + です［な］Adjective + だ + と + いい + ですNoun + だ + と + いい + ですWishing for others:(Desired Outcome) Phrase + といい + です + ねWishing for oneself:(Desired Outcome) Phrase + といい + です+なぁ(Desired Outcome) Phrase + といい+んです(1) + けど(2)(1) のです (2) けれど、けども、けれども、が"
+      }
+    },
+    {
+      "slug": "ということ",
+      "title": "ということ",
+      "title_with_furigana": "と言（い）う事（こと）",
+      "patterns": [
+        "Phrase + ということ"
+      ],
+      "variants": {
+        "standard": "Phrase + ということ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "といってもいい",
+      "title": "といってもいい",
+      "title_with_furigana": "と言（い）ってもいい",
+      "patterns": [
+        "Verb + といってもいい［い］Adjective + といってもいい［な］Adjective + （だ） + といってもいいNoun + （だ） + といってもいい"
+      ],
+      "variants": {
+        "standard": "Verb + といってもいい［い］Adjective + といってもいい［な］Adjective + （だ） + といってもいいNoun + （だ） + といってもいい",
+        "polite": null
+      }
+    },
+    {
+      "slug": "といわれている",
+      "title": "といわれている",
+      "title_with_furigana": "と言（い）われている",
+      "patterns": [
+        "Phrase + といわれている",
+        "Phrase + といわれています"
+      ],
+      "variants": {
+        "standard": "Phrase + といわれている",
+        "polite": "Phrase + といわれています"
+      }
+    },
+    {
+      "slug": "とうとう",
+      "title": "とうとう",
+      "title_with_furigana": "到頭（とうとう）",
+      "patterns": [
+        "とうとう + Phrase"
+      ],
+      "variants": {
+        "standard": "とうとう + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とおもう",
+      "title": "とおもう",
+      "title_with_furigana": "と思（おも）う",
+      "patterns": [
+        "Verb + と思（おも）う(1)［い］Adjective + と思（おも）う(1)［な］Adjective + だ + と思（おも）う(1)Noun + だ + と思（おも）う(1)(1) と思（おも）っている",
+        "Verb + と思（おも）います(1)［い］Adjective + と思（おも）います(1)［な］Adjective + だ + と思（おも）います(1)Noun + だ + と思（おも）います(1)(1) と思（おも）っています"
+      ],
+      "variants": {
+        "standard": "Verb + と思（おも）う(1)［い］Adjective + と思（おも）う(1)［な］Adjective + だ + と思（おも）う(1)Noun + だ + と思（おも）う(1)(1) と思（おも）っている",
+        "polite": "Verb + と思（おも）います(1)［い］Adjective + と思（おも）います(1)［な］Adjective + だ + と思（おも）います(1)Noun + だ + と思（おも）います(1)(1) と思（おも）っています"
+      }
+    },
+    {
+      "slug": "とかんがえられている",
+      "title": "とかんがえられている",
+      "title_with_furigana": "と考（かんが）えられている",
+      "patterns": [
+        "Phrase + と考（かんが）えられているPhrase + と思（おも）われている",
+        "Phrase + と考（かんが）えられていますPhrase + と思（おも）われています"
+      ],
+      "variants": {
+        "standard": "Phrase + と考（かんが）えられているPhrase + と思（おも）われている",
+        "polite": "Phrase + と考（かんが）えられていますPhrase + と思（おも）われています"
+      }
+    },
+    {
+      "slug": "とか-とか",
+      "title": "とか～とか",
+      "title_with_furigana": "とか",
+      "patterns": [
+        "Verb (A) + とか + Verb (B) + （とか）Adjective (A) + (だ) + とか + Adjective (B) + (だ) +（とか）Noun (A) + とか + Noun (B) + （とか）"
+      ],
+      "variants": {
+        "standard": "Verb (A) + とか + Verb (B) + （とか）Adjective (A) + (だ) + とか + Adjective (B) + (だ) +（とか）Noun (A) + とか + Noun (B) + （とか）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "とき",
+      "title": "とき",
+      "title_with_furigana": "時（とき）",
+      "patterns": [
+        "Verb + とき［い］Adjective + とき［な］Adjective + な + ときNoun + の + とき"
+      ],
+      "variants": {
+        "standard": "Verb + とき［い］Adjective + とき［な］Adjective + な + ときNoun + の + とき",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ときいた",
+      "title": "ときいた",
+      "title_with_furigana": "と聞（き）いた",
+      "patterns": [
+        "Phrase + と聞（き）いたVerb + と聞（き）いた［い］Adjective + と聞（き）いた［な］Adjective + （だ） + と聞（き）いたNoun + （だ） + と聞（き）いた",
+        "Phrase + と聞（き）きましたVerb + と聞（き）きました［い］Adjective + と聞（き）きました［な］Adjective + （だ） + と聞（き）きましたNoun + （だ） + と聞（き）きました"
+      ],
+      "variants": {
+        "standard": "Phrase + と聞（き）いたVerb + と聞（き）いた［い］Adjective + と聞（き）いた［な］Adjective + （だ） + と聞（き）いたNoun + （だ） + と聞（き）いた",
+        "polite": "Phrase + と聞（き）きましたVerb + と聞（き）きました［い］Adjective + と聞（き）きました［な］Adjective + （だ） + と聞（き）きましたNoun + （だ） + と聞（き）きました"
+      }
+    },
+    {
+      "slug": "とされている",
+      "title": "とされている",
+      "title_with_furigana": "とされている",
+      "patterns": [
+        "Verb + とされている［い］Adjective + とされている［な］Adjective + （だ） + とされているNoun + （だ） + とされている",
+        "Verb + とされています［い］Adjective + とされています［な］Adjective + （だ） + とされていますNoun + （だ） + とされています"
+      ],
+      "variants": {
+        "standard": "Verb + とされている［い］Adjective + とされている［な］Adjective + （だ） + とされているNoun + （だ） + とされている",
+        "polite": "Verb + とされています［い］Adjective + とされています［な］Adjective + （だ） + とされていますNoun + （だ） + とされています"
+      }
+    }
+  ]
+}

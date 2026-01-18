@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "slice_index": 5,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "にまつわる",
+      "title": "にまつわる",
+      "title_with_furigana": "に纏（まつ）わる",
+      "patterns": [
+        "Noun (A) + にまつわる + Noun (B)"
+      ],
+      "variants": {
+        "standard": "Noun (A) + にまつわる + Noun (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にもほどがある",
+      "title": "にもほどがある",
+      "title_with_furigana": "にも程（ほど）がある",
+      "patterns": [
+        "Verb + にもほどがある［い］Adjective + にも + ほどがある［な］Adjective + にも + ほどがあるNoun + にも + ほどがある",
+        "Verb + にもほどがあります［い］Adjective + にも + ほどがあります［な］Adjective + にも + ほどがありますNoun + にも + ほどがあります"
+      ],
+      "variants": {
+        "standard": "Verb + にもほどがある［い］Adjective + にも + ほどがある［な］Adjective + にも + ほどがあるNoun + にも + ほどがある",
+        "polite": "Verb + にもほどがあります［い］Adjective + にも + ほどがあります［な］Adjective + にも + ほどがありますNoun + にも + ほどがあります"
+      }
+    },
+    {
+      "slug": "にもまして",
+      "title": "にもまして",
+      "title_with_furigana": "にもまして",
+      "patterns": [
+        "Noun + にもまして何（なに）にもまして誰（だれ）にもましていつにもまして"
+      ],
+      "variants": {
+        "standard": "Noun + にもまして何（なに）にもまして誰（だれ）にもましていつにもまして",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にも-ない",
+      "title": "にも～ない",
+      "title_with_furigana": "う・よう + にも～ない",
+      "patterns": [
+        "Verb1［おう］ + にも + Verb1［できる］［ない］Verb［おう］ + にも + (Reason) Phrase"
+      ],
+      "variants": {
+        "standard": "Verb1［おう］ + にも + Verb1［できる］［ない］Verb［おう］ + にも + (Reason) Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に先駆けて",
+      "title": "に先駆けて",
+      "title_with_furigana": "に先駆（さきが）けて",
+      "patterns": [
+        "Noun + に先駆（さきが）け（て）"
+      ],
+      "variants": {
+        "standard": "Noun + に先駆（さきが）け（て）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に則って-に則り",
+      "title": "に則って・に則り",
+      "title_with_furigana": "に則（のっと）って",
+      "patterns": [
+        "Noun + に則（のっと）って(1)Noun (A) + に則（のっと）った(2) + Noun (B)(1)に則（のっと）り(2)に則（のっと）っての"
+      ],
+      "variants": {
+        "standard": "Noun + に則（のっと）って(1)Noun (A) + に則（のっと）った(2) + Noun (B)(1)に則（のっと）り(2)に則（のっと）っての",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に即して",
+      "title": "に即して",
+      "title_with_furigana": "に即（そく）して",
+      "patterns": [
+        "Noun + に即（そく）し(1)（て）Noun + に即（そく）した(1) + Noun(1) に則（そく）した"
+      ],
+      "variants": {
+        "standard": "Noun + に即（そく）し(1)（て）Noun + に即（そく）した(1) + Noun(1) に則（そく）した",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に堪えない",
+      "title": "に堪えない",
+      "title_with_furigana": "に堪（た）えない",
+      "patterns": [
+        "Verb + に堪（た）えないAdverb + に堪（た）えない"
+      ],
+      "variants": {
+        "standard": "Verb + に堪（た）えないAdverb + に堪（た）えない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に恥じない",
+      "title": "に恥じない",
+      "title_with_furigana": "に恥（は）じない",
+      "patterns": [
+        "Noun + に恥（は）じないNoun + に恥（は）じない + Noun",
+        "Noun + に恥（は）じませんNoun + に恥（は）じません + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + に恥（は）じないNoun + に恥（は）じない + Noun",
+        "polite": "Noun + に恥（は）じませんNoun + に恥（は）じません + Noun"
+      }
+    },
+    {
+      "slug": "に照らして・に照らすと",
+      "title": "に照らして・に照らすと",
+      "title_with_furigana": "に照（て）らして",
+      "patterns": [
+        "Noun + に照（て）らして(1)Noun (A) + に照（て）らした + Noun (B)(1)に照（て）らすと"
+      ],
+      "variants": {
+        "standard": "Noun + に照（て）らして(1)Noun (A) + に照（て）らした + Noun (B)(1)に照（て）らすと",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に至っては",
+      "title": "に至っては",
+      "title_with_furigana": "に至（いた）っては",
+      "patterns": [
+        "Noun + に至（いた）っては"
+      ],
+      "variants": {
+        "standard": "Noun + に至（いた）っては",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に至っても",
+      "title": "に至っても",
+      "title_with_furigana": "に至（いた）っても",
+      "patterns": [
+        "Verb + に至（いた）ってもNoun + に至（いた）っても"
+      ],
+      "variants": {
+        "standard": "Verb + に至（いた）ってもNoun + に至（いた）っても",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に至って-に至り",
+      "title": "に至って・に至り",
+      "title_with_furigana": "に至（いた）って",
+      "patterns": [
+        "Verb + に至（いた）って(1)Noun + に至（いた）って(1)(1)に至（いた）り"
+      ],
+      "variants": {
+        "standard": "Verb + に至（いた）って(1)Noun + に至（いた）って(1)(1)に至（いた）り",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に至るまで",
+      "title": "に至るまで",
+      "title_with_furigana": "に至（いた）るまで",
+      "patterns": [
+        "(Noun (A) + から(1)）+ Noun (B) + に至（いた）るまで(Noun (A) + から(1)）+ Noun (B) + に至（いた）るまで + の + Noun (C)(1) より"
+      ],
+      "variants": {
+        "standard": "(Noun (A) + から(1)）+ Noun (B) + に至（いた）るまで(Noun (A) + から(1)）+ Noun (B) + に至（いた）るまで + の + Noun (C)(1) より",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に言わせれば",
+      "title": "に言わせれば・に言わせると・に言わせたら",
+      "title_with_furigana": "に言（い）わせると",
+      "patterns": [
+        "Noun + に言（い）わせれば(1)(1) に言（い）わせると、に言（い）わせたら"
+      ],
+      "variants": {
+        "standard": "Noun + に言（い）わせれば(1)(1) に言（い）わせると、に言（い）わせたら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に足りない",
+      "title": "に足りない",
+      "title_with_furigana": "に足（た）りない",
+      "patterns": [
+        "Verb + に足（た）りない"
+      ],
+      "variants": {
+        "standard": "Verb + に足（た）りない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に足る",
+      "title": "に足る",
+      "title_with_furigana": "に足（た）る",
+      "patterns": [
+        "Verb［る］+ に足（た）る + NounNoun (A) + に足（た）る + Noun (B)"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ に足（た）る + NounNoun (A) + に足（た）る + Noun (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に限ったことではない",
+      "title": "に限ったことではない",
+      "title_with_furigana": "に限（かぎ）ったことではない",
+      "patterns": [
+        "Noun + に限（かぎ）ったことではない",
+        "Noun + に限（かぎ）ったことではありません"
+      ],
+      "variants": {
+        "standard": "Noun + に限（かぎ）ったことではない",
+        "polite": "Noun + に限（かぎ）ったことではありません"
+      }
+    },
+    {
+      "slug": "に難くない",
+      "title": "に難くない",
+      "title_with_furigana": "に難（かた）くない",
+      "patterns": [
+        "Most common pattern:想像（そうぞう） + （する）+ に難（かた）くないLess common patterns:予想（よそう） + （する）+ に難（かた）くない察（さっ）する + に難（かた）くない理解（りかい） + （する）+ に難（かた）くない推測（すいそく） + （する）+ に難（かた）くない",
+        "Most common pattern:想像（そうぞう） + （する）+ に難（かた）くありませんLess common patterns:予想（よそう） + （する）+ に難（かた）くありません察（さっ）する + に難（かた）くありません理解（りかい） + （する）+ に難（かた）くありません推測（すいそく） + （する）+ に難（かた）くありません"
+      ],
+      "variants": {
+        "standard": "Most common pattern:想像（そうぞう） + （する）+ に難（かた）くないLess common patterns:予想（よそう） + （する）+ に難（かた）くない察（さっ）する + に難（かた）くない理解（りかい） + （する）+ に難（かた）くない推測（すいそく） + （する）+ に難（かた）くない",
+        "polite": "Most common pattern:想像（そうぞう） + （する）+ に難（かた）くありませんLess common patterns:予想（よそう） + （する）+ に難（かた）くありません察（さっ）する + に難（かた）くありません理解（りかい） + （する）+ に難（かた）くありません推測（すいそく） + （する）+ に難（かた）くありません"
+      }
+    },
+    {
+      "slug": "のなんのって",
+      "title": "のなんのって",
+      "title_with_furigana": "のなんのって",
+      "patterns": [
+        "Verb + のなんのって［い］Adjective + のなんのって［な］Adjective + な + のなんのって"
+      ],
+      "variants": {
+        "standard": "Verb + のなんのって［い］Adjective + のなんのって［な］Adjective + な + のなんのって",
+        "polite": null
+      }
+    },
+    {
+      "slug": "の極み",
+      "title": "の極み",
+      "title_with_furigana": "の極（きわ）み",
+      "patterns": [
+        "Noun + の + 極（きわ）み"
+      ],
+      "variants": {
+        "standard": "Noun + の + 極（きわ）み",
+        "polite": null
+      }
+    },
+    {
+      "slug": "の至り",
+      "title": "の至り",
+      "title_with_furigana": "の至（いた）り",
+      "patterns": [
+        "Noun + の + 至（いた）り + だ",
+        "Noun + の + 至（いた）り + です"
+      ],
+      "variants": {
+        "standard": "Noun + の + 至（いた）り + だ",
+        "polite": "Noun + の + 至（いた）り + です"
+      }
+    },
+    {
+      "slug": "はおろか",
+      "title": "はおろか",
+      "title_with_furigana": "は疎（おろ）か",
+      "patterns": [
+        "Noun (A) + はおろか + Noun (B) + さえ(1)(1)も、まで、すら"
+      ],
+      "variants": {
+        "standard": "Noun (A) + はおろか + Noun (B) + さえ(1)(1)も、まで、すら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "はさておき-はさておいて",
+      "title": "はさておき・はさておいて",
+      "title_with_furigana": "はさておき",
+      "patterns": [
+        "Noun + はさておき(1)Phrase + かどうか(2) + はさておき(1)(1) はさておいて(2) か"
+      ],
+      "variants": {
+        "standard": "Noun + はさておき(1)Phrase + かどうか(2) + はさておき(1)(1) はさておいて(2) か",
+        "polite": null
+      }
+    },
+    {
+      "slug": "びる",
+      "title": "びる",
+      "title_with_furigana": "びる",
+      "patterns": [
+        "Noun + びる［い］Adjective［い］ + びるNoun + びた + Noun［い］Adjective［い］ + びた + NounUsed with a limited set of expressions:・Common:おとなびる・おとなびた古（ふる）びたひなびた・Uncommon/sometimes used in literary language:田舎（いなか）びた物寂（ものさ）びる・Generally not used in modern language:ひねこびる神（かみ）さびるおさなびる"
+      ],
+      "variants": {
+        "standard": "Noun + びる［い］Adjective［い］ + びるNoun + びた + Noun［い］Adjective［い］ + びた + NounUsed with a limited set of expressions:・Common:おとなびる・おとなびた古（ふる）びたひなびた・Uncommon/sometimes used in literary language:田舎（いなか）びた物寂（ものさ）びる・Generally not used in modern language:ひねこびる神（かみ）さびるおさなびる",
+        "polite": null
+      }
+    }
+  ]
+}

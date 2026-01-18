@@ -1,0 +1,401 @@
+'use client';
+
+import { useState, useEffect } from 'react';
+import Link from 'next/link';
+import { ArrowLeft } from 'lucide-react';
+import axios from 'axios';
+import he from 'he';
+import WordDetailsSidebar from '@/components/WordDetailsSidebar';
+
+interface Subtitle {
+  offset: number;
+  duration: number;
+  text: string;
+}
+
+export default function YouTubeImmersionPage() {
+  const [inputUrl, setInputUrl] = useState('');
+  const [finalInputUrl, setFinalInputUrl] = useState('');
+  const [videoId, setVideoId] = useState('');
+  const [japaneseSubtitles, setJapaneseSubtitles] = useState<Record<number, string>>({});
+  const [englishSubtitles, setEnglishSubtitles] = useState<Record<number, string>>({});
+  const [loading, setLoading] = useState(false);
+  const [currentJapaneseSubtitle, setCurrentJapaneseSubtitle] = useState('');
+  const [currentEnglishSubtitle, setCurrentEnglishSubtitle] = useState('');
+  const [activeTab, setActiveTab] = useState(0);
+  const [currentSecond, setCurrentSecond] = useState(0);
+  const [selectedWord, setSelectedWord] = useState<string | null>(null);
+  const [showSidebar, setShowSidebar] = useState(false);
+
+  // Simulate video playback for demo
+  useEffect(() => {
+    if (videoId && Object.keys(japaneseSubtitles).length > 0) {
+      const interval = setInterval(() => {
+        setCurrentSecond((prev) => {
+          const next = prev + 1;
+          if (next > 50) return 0; // Loop back
+          return next;
+        });
+      }, 1000);
+
+      return () => clearInterval(interval);
+    }
+  }, [videoId, japaneseSubtitles]);
+
+  // Update subtitles based on current time
+  useEffect(() => {
+    if (currentSecond >= 0) {
+      const japSub = japaneseSubtitles[currentSecond] || '';
+      const engSub = englishSubtitles[currentSecond] || '';
+      setCurrentJapaneseSubtitle(he.decode(japSub));
+      setCurrentEnglishSubtitle(he.decode(engSub));
+    }
+  }, [currentSecond, japaneseSubtitles, englishSubtitles]);
+
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const trimmedInput = e.target.value.trim();
+    setInputUrl(trimmedInput);
+  };
+
+  const handleSubmit = () => {
+    const trimmedUrl = inputUrl.trim();
+    if (isYouTubeUrl(trimmedUrl)) {
+      setFinalInputUrl(trimmedUrl);
+    } else {
+      alert('Please enter a valid YouTube URL');
+    }
+  };
+
+  const isYouTubeUrl = (url: string): boolean => {
+    const regex = /^(https?:\/\/)?(www\.)?(youtube\.com|youtu\.?be)\/.+$/;
+    return regex.test(url);
+  };
+
+  useEffect(() => {
+    if (finalInputUrl) {
+      const url = new URL(finalInputUrl);
+      const params = new URLSearchParams(url.search);
+      const vParam = params.get('v');
+      if (vParam) {
+        setVideoId(vParam);
+      }
+
+      setLoading(true);
+
+      const fetchSubtitles = async () => {
+        // Try to fetch real subtitles first
+        const [fetchedJapaneseSubtitles, fetchedEnglishSubtitles] = await Promise.all([
+          getVideoSubtitles(finalInputUrl, 'ja'),
+          getVideoSubtitles(finalInputUrl, 'en'),
+        ]);
+
+        // If no subtitles found, use demo data
+        if (fetchedJapaneseSubtitles.length === 0 && fetchedEnglishSubtitles.length === 0) {
+          console.log('No subtitles found, using demo data');
+          const demoJapanese = generateDemoSubtitles('ja');
+          const demoEnglish = generateDemoSubtitles('en');
+          setSubtitles(demoJapanese, setJapaneseSubtitles);
+          setSubtitles(demoEnglish, setEnglishSubtitles);
+        } else {
+          setSubtitles(fetchedJapaneseSubtitles, setJapaneseSubtitles);
+          setSubtitles(fetchedEnglishSubtitles, setEnglishSubtitles);
+        }
+        
+        setLoading(false);
+      };
+
+      fetchSubtitles();
+    }
+  }, [finalInputUrl]);
+
+  const setSubtitles = (
+    subtitles: Subtitle[],
+    setSubtitlesState: React.Dispatch<React.SetStateAction<Record<number, string>>>
+  ) => {
+    if (subtitles.length > 0) {
+      const subtitlesObj: Record<number, string> = {};
+      subtitles.forEach((sub: Subtitle) => {
+        const endTime = sub.offset + sub.duration;
+        for (let i = Math.floor(sub.offset); i < Math.floor(endTime); i++) {
+          subtitlesObj[i] = sub.text;
+        }
+      });
+      setSubtitlesState(subtitlesObj);
+    } else {
+      setSubtitlesState({});
+    }
+  };
+
+  const getVideoSubtitles = async (videoURL: string, lang: string): Promise<Subtitle[]> => {
+    const cachedSubtitles = localStorage.getItem(`${videoURL}_${lang}`);
+    const url = `/api/youtube/parse?url=${encodeURIComponent(videoURL)}&lang=${lang}`;
+
+    if (cachedSubtitles) {
+      return JSON.parse(cachedSubtitles);
+    } else {
+      try {
+        const transcriptResponse = await axios.get(url);
+        
+        if (!transcriptResponse.data || !transcriptResponse.data.transcript) {
+          console.error('Invalid response:', transcriptResponse.data);
+          alert(`Không thể lấy phụ đề ${lang}. Video có thể không có phụ đề này.`);
+          return [];
+        }
+        
+        const fetchedSubtitles: Subtitle[] = transcriptResponse.data.transcript;
+        localStorage.setItem(`${videoURL}_${lang}`, JSON.stringify(fetchedSubtitles));
+        return fetchedSubtitles;
+      } catch (error: any) {
+        console.error('Failed to fetch subtitles:', error);
+        if (error.response) {
+          alert(`Lỗi: ${error.response.data?.error || 'Không thể lấy phụ đề'}`);
+        } else {
+          alert('Lỗi kết nối. Vui lòng thử lại.');
+        }
+        return [];
+      }
+    }
+  };
+
+  const handleOnReady = () => {
+    // Video ready
+  };
+
+  const handleOnProgress = (state: any) => {
+    // Handle progress
+  };
+
+  const handlePlayPause = () => {
+    // Handle play/pause
+  };
+
+  // Generate demo subtitles for testing
+  const generateDemoSubtitles = (lang: string): Subtitle[] => {
+    const japaneseTexts = [
+      'こんにちは、みなさん',
+      '今日は日本語の勉強をします',
+      'よろしくお願いします',
+      '私は学生です',
+      '日本語が好きです',
+      'これは本です',
+      'あれは車です',
+      '今日はいい天気ですね',
+      'ありがとうございます',
+      'さようなら',
+    ];
+
+    const englishTexts = [
+      'Hello everyone',
+      'Today we will study Japanese',
+      'Nice to meet you',
+      'I am a student',
+      'I like Japanese',
+      'This is a book',
+      'That is a car',
+      'Nice weather today',
+      'Thank you very much',
+      'Goodbye',
+    ];
+
+    const texts = lang === 'ja' ? japaneseTexts : englishTexts;
+    const subtitles: Subtitle[] = [];
+
+    texts.forEach((text, index) => {
+      subtitles.push({
+        offset: index * 5,
+        duration: 5,
+        text: text,
+      });
+    });
+
+    return subtitles;
+  };
+
+  const handleWordClick = (word: string) => {
+    setSelectedWord(word);
+    setShowSidebar(true);
+  };
+
+  const tabs = [
+    { label: 'Japanese', content: currentJapaneseSubtitle },
+    { label: 'English', content: currentEnglishSubtitle },
+    { label: 'Japanese+English', content: null },
+  ];
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-red-50 via-white to-orange-50">
+      <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
+        <div className="container mx-auto px-4 py-4">
+          <Link href="/" className="inline-flex items-center gap-2 text-gray-600 hover:text-primary transition">
+            <ArrowLeft className="w-5 h-5" />
+            Quay lại
+          </Link>
+        </div>
+      </header>
+
+      <main className="container mx-auto px-4 py-8 max-w-7xl">
+        <div className="grid lg:grid-cols-3 gap-6">
+          {/* Left Column - Video & Subtitles */}
+          <div className="lg:col-span-2">
+            <h1 className="text-4xl font-bold mb-2 bg-gradient-to-r from-red-600 to-orange-600 bg-clip-text text-transparent">
+              YouTube Immersion
+            </h1>
+            <p className="text-gray-600 mb-8">Học tiếng Nhật qua video YouTube với phụ đề tương tác</p>
+
+        {/* Demo Mode Info */}
+        <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-6">
+          <h3 className="font-semibold text-blue-900 mb-2">📺 Demo Mode:</h3>
+          <p className="text-sm text-blue-800 mb-2">
+            Nhiều video YouTube không cho phép lấy subtitle qua API. Khi không lấy được subtitle thật, app sẽ tự động dùng <strong>demo data</strong> để bạn thấy UI hoạt động.
+          </p>
+          <p className="text-sm text-blue-600">
+            Nhập bất kỳ URL YouTube nào và nhấn Go để xem demo!
+          </p>
+        </div>
+
+        {/* URL Input Form */}
+        <div className="flex justify-center gap-4 mb-8">
+          <div className="max-w-lg w-full">
+            <div className="flex items-center border border-gray-300 rounded bg-white text-gray-800">
+              <span className="px-3 py-2 bg-gray-200 border-r border-gray-300">URL</span>
+              <input
+                type="text"
+                className="flex-1 px-3 py-2 focus:outline-none"
+                placeholder="YouTube video URL (that has Japanese subtitles)"
+                value={inputUrl}
+                onChange={handleInputChange}
+              />
+            </div>
+          </div>
+          <button
+            className="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700"
+            onClick={handleSubmit}
+          >
+            Go
+          </button>
+        </div>
+
+        {/* Video Player */}
+        {videoId && (
+          <>
+            <div className="flex justify-center mb-5">
+              <div className="w-full max-w-4xl aspect-video">
+                <iframe
+                  width="100%"
+                  height="100%"
+                  src={`https://www.youtube.com/embed/${videoId}?enablejsapi=1`}
+                  title="YouTube video player"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="rounded-lg"
+                ></iframe>
+              </div>
+            </div>
+
+            {/* Tabs */}
+            <div className="bg-white rounded-xl shadow-md p-6">
+              <div className="flex border-b mb-4">
+                {tabs.map((tab, index) => (
+                  <button
+                    key={index}
+                    onClick={() => setActiveTab(index)}
+                    className={`px-4 py-2 font-medium transition ${
+                      activeTab === index
+                        ? 'border-b-2 border-red-600 text-red-600'
+                        : 'text-gray-600 hover:text-red-600'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                ))}
+              </div>
+
+              <div className="min-h-[200px]">
+                {activeTab === 0 && (
+                  <div className="flex justify-center text-4xl">
+                    <div className="bg-gray-200 bg-opacity-50 p-4 rounded min-h-[160px] w-full text-center">
+                      {currentJapaneseSubtitle ? (
+                        <span>
+                          {currentJapaneseSubtitle.split('').map((char, idx) => (
+                            <span
+                              key={idx}
+                              onClick={() => handleWordClick(char)}
+                              className="hover:bg-yellow-200 cursor-pointer rounded px-1 transition"
+                            >
+                              {char}
+                            </span>
+                          ))}
+                        </span>
+                      ) : (
+                        '\u00A0'
+                      )}
+                    </div>
+                  </div>
+                )}
+
+                {activeTab === 1 && (
+                  <div className="flex justify-center text-2xl">
+                    <div className="bg-gray-200 bg-opacity-50 p-4 rounded min-h-[100px] w-full text-center">
+                      {currentEnglishSubtitle || '\u00A0'}
+                    </div>
+                  </div>
+                )}
+
+                {activeTab === 2 && (
+                  <>
+                    <div className="flex justify-center text-4xl mb-4">
+                      <div className="bg-gray-200 bg-opacity-50 p-4 rounded min-h-[160px] w-full text-center">
+                        {currentJapaneseSubtitle ? (
+                          <span>
+                            {currentJapaneseSubtitle.split('').map((char, idx) => (
+                              <span
+                                key={idx}
+                                onClick={() => handleWordClick(char)}
+                                className="hover:bg-yellow-200 cursor-pointer rounded px-1 transition"
+                              >
+                                {char}
+                              </span>
+                            ))}
+                          </span>
+                        ) : (
+                          '\u00A0'
+                        )}
+                      </div>
+                    </div>
+                    <div className="flex justify-center text-2xl">
+                      <div className="bg-gray-200 bg-opacity-50 p-4 rounded min-h-[100px] w-full text-center">
+                        {currentEnglishSubtitle || '\u00A0'}
+                      </div>
+                    </div>
+                  </>
+                )}
+              </div>
+            </div>
+          </>
+        )}
+
+        {loading && (
+          <div className="text-center text-gray-600">
+            Loading subtitles...
+          </div>
+        )}
+          </div>
+
+          {/* Right Column - Word Details Sidebar */}
+          <div className="lg:col-span-1">
+            <div className="sticky top-24 bg-white rounded-xl shadow-lg border border-gray-200 h-[calc(100vh-120px)] overflow-hidden">
+              <WordDetailsSidebar
+                word={selectedWord}
+                onClose={() => {
+                  setSelectedWord(null);
+                  setShowSidebar(false);
+                }}
+              />
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  );
+}

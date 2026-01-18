@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "slice_index": 36,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "どこ",
+      "title": "どこ",
+      "title_with_furigana": "どこ",
+      "patterns": [
+        "Demonstrative"
+      ],
+      "variants": {
+        "standard": "Demonstrative",
+        "polite": null
+      }
+    },
+    {
+      "slug": "どの",
+      "title": "どの",
+      "title_with_furigana": "どの",
+      "patterns": [
+        "Demonstrative, どの + Noun"
+      ],
+      "variants": {
+        "standard": "Demonstrative, どの + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "どれ",
+      "title": "どれ",
+      "title_with_furigana": "どれ",
+      "patterns": [
+        "Noun + は + どれどれ + が(1) + Verbどれ + が + ［い］Adjective どれ + が + ［な］Adjective + だ どれ + が + Noun + だ (1) を",
+        "Noun + は + どれどれ + が(1) + Verb (Polite)どれ + が + ［い］Adjective + です どれ + が + ［な］Adjective + です どれ + が + Noun + です (1) を"
+      ],
+      "variants": {
+        "standard": "Noun + は + どれどれ + が(1) + Verbどれ + が + ［い］Adjective どれ + が + ［な］Adjective + だ どれ + が + Noun + だ (1) を",
+        "polite": "Noun + は + どれどれ + が(1) + Verb (Polite)どれ + が + ［い］Adjective + です どれ + が + ［な］Adjective + です どれ + が + Noun + です (1) を"
+      }
+    },
+    {
+      "slug": "な",
+      "title": "な",
+      "title_with_furigana": "な (Prohibitive)",
+      "patterns": [
+        "Verb + な"
+      ],
+      "variants": {
+        "standard": "Verb + な",
+        "polite": null
+      }
+    },
+    {
+      "slug": "な-adjective-noun",
+      "title": "な-Adjective + Noun",
+      "title_with_furigana": "な-Adjective + (Noun)",
+      "patterns": [
+        "［な］Adjective + な + NounExamples:静（しず）か + な + 夜（よる）元気（げんき） + な + 子供（こども）"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + な + NounExamples:静（しず）か + な + 夜（よる）元気（げんき） + な + 子供（こども）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "な-adjective-predicate",
+      "title": "な-Adjective だ",
+      "title_with_furigana": "な-Adjective + だ (Predicate)",
+      "patterns": [
+        "［な］Adjective + (だ)Examples:静（しず）か + だ元気（げんき） + だ",
+        "［な］Adjective + ですExamples:静（しず）か + です元気（げんき） + です"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + (だ)Examples:静（しず）か + だ元気（げんき） + だ",
+        "polite": "［な］Adjective + ですExamples:静（しず）か + です元気（げんき） + です"
+      }
+    },
+    {
+      "slug": "な-adjectives",
+      "title": "な-Adjectives",
+      "title_with_furigana": "な-Adjective",
+      "patterns": [
+        "［な］Adjective + だ［な］Adjective + な + Noun",
+        "［な］Adjective + です［な］Adjective + な + Noun"
+      ],
+      "variants": {
+        "standard": "［な］Adjective + だ［な］Adjective + な + Noun",
+        "polite": "［な］Adjective + です［な］Adjective + な + Noun"
+      }
+    },
+    {
+      "slug": "ないでください",
+      "title": "ないでください",
+      "title_with_furigana": "～ないで下（くだ）さい",
+      "patterns": [
+        "Verb［ないで］+ くださいPoliteness Levels"
+      ],
+      "variants": {
+        "standard": "Verb［ないで］+ くださいPoliteness Levels",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ないほうがいい",
+      "title": "ないほうがいい",
+      "title_with_furigana": "ない方（ほう）がいい",
+      "patterns": [
+        "Verb［ない］+ 方（ほう） + が + いい",
+        "Verb［ない］+ 方（ほう） + が + いい + です"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ 方（ほう） + が + いい",
+        "polite": "Verb［ない］+ 方（ほう） + が + いい + です"
+      }
+    },
+    {
+      "slug": "なくちゃ-なきゃ",
+      "title": "なくちゃ・なきゃ",
+      "title_with_furigana": "なくちゃ・なきゃ",
+      "patterns": [
+        "Verb［ない］ + なきゃ(1) + いけないVerb［ない］ + なくちゃ+ いけない(1) なけりゃ",
+        "Verb［ない］ + なきゃ(1) + いけませんVerb［ない］ + なくちゃ+ いけません(1) なけりゃ"
+      ],
+      "variants": {
+        "standard": "Verb［ない］ + なきゃ(1) + いけないVerb［ない］ + なくちゃ+ いけない(1) なけりゃ",
+        "polite": "Verb［ない］ + なきゃ(1) + いけませんVerb［ない］ + なくちゃ+ いけません(1) なけりゃ"
+      }
+    },
+    {
+      "slug": "なくてはいけない",
+      "title": "なくてはいけない",
+      "title_with_furigana": "なくてはいけない",
+      "patterns": [
+        "Verb［ない］+ なくては + いけないVerb［ない］+ なくちゃ + いけない",
+        "Verb［ない］+ なくては + いけませんVerb［ない］+ なくちゃ + いけません"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ なくては + いけないVerb［ない］+ なくちゃ + いけない",
+        "polite": "Verb［ない］+ なくては + いけませんVerb［ない］+ なくちゃ + いけません"
+      }
+    },
+    {
+      "slug": "なくてはならない",
+      "title": "なくてはならない",
+      "title_with_furigana": "なくてはならない",
+      "patterns": [
+        "Verb［ない］+ なくては + ならないVerb［ない］+ なくちゃ + ならない",
+        "Verb［ない］+ なくては + なりませんVerb［ない］+ なくちゃ + なりません"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ なくては + ならないVerb［ない］+ なくちゃ + ならない",
+        "polite": "Verb［ない］+ なくては + なりませんVerb［ない］+ なくちゃ + なりません"
+      }
+    },
+    {
+      "slug": "なにか-なにも",
+      "title": "なにか・なにも",
+      "title_with_furigana": "何（なに） + か",
+      "patterns": [
+        "何（なに）か + Phrase何（なに）も + Phrase［ない］"
+      ],
+      "variants": {
+        "standard": "何（なに）か + Phrase何（なに）も + Phrase［ない］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "に",
+      "title": "に",
+      "title_with_furigana": "に",
+      "patterns": [
+        "Noun + に"
+      ],
+      "variants": {
+        "standard": "Noun + に",
+        "polite": null
+      }
+    },
+    {
+      "slug": "にする",
+      "title": "にする",
+      "title_with_furigana": "にする",
+      "patterns": [
+        "Noun + に + する",
+        "Noun + に + します"
+      ],
+      "variants": {
+        "standard": "Noun + に + する",
+        "polite": "Noun + に + します"
+      }
+    },
+    {
+      "slug": "ね",
+      "title": "ね",
+      "title_with_furigana": "ね",
+      "patterns": [
+        "Sentence + ね"
+      ],
+      "variants": {
+        "standard": "Sentence + ね",
+        "polite": null
+      }
+    },
+    {
+      "slug": "の-noun-ommission",
+      "title": "の",
+      "title_with_furigana": "の",
+      "patterns": [
+        "Noun + の + (previously mentioned noun)Note: The previously mentioned noun is dropped."
+      ],
+      "variants": {
+        "standard": "Noun + の + (previously mentioned noun)Note: The previously mentioned noun is dropped.",
+        "polite": null
+      }
+    },
+    {
+      "slug": "の",
+      "title": "の",
+      "title_with_furigana": "の",
+      "patterns": [
+        "Noun (A) + の + Noun (B)"
+      ],
+      "variants": {
+        "standard": "Noun (A) + の + Noun (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "のは",
+      "title": "の",
+      "title_with_furigana": "のは・のが",
+      "patterns": [
+        "Verb + の"
+      ],
+      "variants": {
+        "standard": "Verb + の",
+        "polite": null
+      }
+    },
+    {
+      "slug": "のがじょうず",
+      "title": "のがじょうず",
+      "title_with_furigana": "のが上手（じょうず）",
+      "patterns": [
+        "Verb + の + が + 上手（じょうず）"
+      ],
+      "variants": {
+        "standard": "Verb + の + が + 上手（じょうず）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "のがすき",
+      "title": "のがすき",
+      "title_with_furigana": "のが好（す）き",
+      "patterns": [
+        "Verb［る］+ の + が + 好（す）き + だ",
+        "Verb［る］+ の + が + 好（す）き + です"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ の + が + 好（す）き + だ",
+        "polite": "Verb［る］+ の + が + 好（す）き + です"
+      }
+    },
+    {
+      "slug": "のがへた",
+      "title": "のがへた",
+      "title_with_furigana": "のが下手（へた）",
+      "patterns": [
+        "Verb + のが + 下手（へた）"
+      ],
+      "variants": {
+        "standard": "Verb + のが + 下手（へた）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ので",
+      "title": "ので",
+      "title_with_furigana": "ので",
+      "patterns": [
+        "Verb + ので + Phrase［い］Adjective + ので + Phrase［な］Adjective + な + ので + PhraseNoun + な + ので + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb + ので + Phrase［い］Adjective + ので + Phrase［な］Adjective + な + ので + PhraseNoun + な + ので + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "のなかで-がいちばん",
+      "title": "のなかで～がいちばん～",
+      "title_with_furigana": "の中（なか）で～が一番（いちばん）",
+      "patterns": [
+        "(Set of Elements) + の中（なか）で一番（いちばん）その(1) + 中（なか）で一番（いちばん）(1) この"
+      ],
+      "variants": {
+        "standard": "(Set of Elements) + の中（なか）で一番（いちばん）その(1) + 中（なか）で一番（いちばん）(1) この",
+        "polite": null
+      }
+    },
+    {
+      "slug": "は",
+      "title": "は",
+      "title_with_furigana": "は",
+      "patterns": [
+        "Sentence topic + は, Pronounced \"わ\""
+      ],
+      "variants": {
+        "standard": "Sentence topic + は, Pronounced \"わ\"",
+        "polite": null
+      }
+    }
+  ]
+}

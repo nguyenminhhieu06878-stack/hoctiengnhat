@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "slice_index": 2,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "さぞ",
+      "title": "さぞ",
+      "title_with_furigana": "さぞ",
+      "patterns": [
+        "さぞ + （かし）+ Phrase + （こと）+ だろう",
+        "さぞ + （かし）+ Phrase + （こと）+ でしょう(1)(1)でございましょう"
+      ],
+      "variants": {
+        "standard": "さぞ + （かし）+ Phrase + （こと）+ だろう",
+        "polite": "さぞ + （かし）+ Phrase + （こと）+ でしょう(1)(1)でございましょう"
+      }
+    },
+    {
+      "slug": "じゃあるまいし",
+      "title": "じゃあるまいし",
+      "title_with_furigana": "じゃあるまいし",
+      "patterns": [
+        "Noun + じゃある(1) + まいしVerb + ん + じゃある(1) + まいしVerb + わけ + じゃある(1) + まいし(1) ではある、でもある"
+      ],
+      "variants": {
+        "standard": "Noun + じゃある(1) + まいしVerb + ん + じゃある(1) + まいしVerb + わけ + じゃある(1) + まいし(1) ではある、でもある",
+        "polite": null
+      }
+    },
+    {
+      "slug": "すら",
+      "title": "すら",
+      "title_with_furigana": "すら",
+      "patterns": [
+        "Noun + （Particle）+ すら（も）"
+      ],
+      "variants": {
+        "standard": "Noun + （Particle）+ すら（も）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ずくめ",
+      "title": "ずくめ",
+      "title_with_furigana": "ずくめ",
+      "patterns": [
+        "Noun + ずくめNoun (A) + ずくめ + の + Noun (B)"
+      ],
+      "variants": {
+        "standard": "Noun + ずくめNoun (A) + ずくめ + の + Noun (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ずじまい",
+      "title": "ずじまい",
+      "title_with_furigana": "ずじまい",
+      "patterns": [
+        "Verb［ない］+ ず + じまい"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ ず + じまい",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ずとも",
+      "title": "ずとも",
+      "title_with_furigana": "ずとも",
+      "patterns": [
+        "Verb［ない］+ ず + ともNoun + ならずとも(1)1. なる［ない］ + ず + ともExceptions:する ￫ せずとも"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ ず + ともNoun + ならずとも(1)1. なる［ない］ + ず + ともExceptions:する ￫ せずとも",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ずにはおかない",
+      "title": "ずにはおかない",
+      "title_with_furigana": "ずには措（お）かない",
+      "patterns": [
+        "Verb [ない-stem] + ずには + おかないVerb [ない] + では + おかないException:する→せずにはおかないVerb [Negative] + では + おかない"
+      ],
+      "variants": {
+        "standard": "Verb [ない-stem] + ずには + おかないVerb [ない] + では + おかないException:する→せずにはおかないVerb [Negative] + では + おかない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ずにはすまない",
+      "title": "ずにはすまない",
+      "title_with_furigana": "ずにはすまない",
+      "patterns": [
+        "Verb[ない] + ずには + すまないVerb[ない] + では + すまないException:する→せずにはすまない"
+      ],
+      "variants": {
+        "standard": "Verb[ない] + ずには + すまないVerb[ない] + では + すまないException:する→せずにはすまない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "そばから",
+      "title": "そばから",
+      "title_with_furigana": "そばから",
+      "patterns": [
+        "Verb［る］+ そばから + Phrase Verb［た］+ そばから + Phrase"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ そばから + Phrase Verb［た］+ そばから + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "それまでだ",
+      "title": "それまでだ",
+      "title_with_furigana": "それまでだ",
+      "patterns": [
+        "Verb [たら] + それまでだVerb [ば] + それまでだ"
+      ],
+      "variants": {
+        "standard": "Verb [たら] + それまでだVerb [ば] + それまでだ",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ただ-のみ",
+      "title": "ただ〜のみ",
+      "title_with_furigana": "ただ〜のみ",
+      "patterns": [
+        "(ただ) + Verb［る］+ のみ + (だ(1))(ただ) + ［する］Verb + ある(2) + のみ + (だ(1))(1) である(2) する",
+        "(ただ) + Verb［る］+ のみ + (です(1))(ただ) + ［する］Verb + ある(2) + のみ + (です(1))(1) であります(2) する"
+      ],
+      "variants": {
+        "standard": "(ただ) + Verb［る］+ のみ + (だ(1))(ただ) + ［する］Verb + ある(2) + のみ + (だ(1))(1) である(2) する",
+        "polite": "(ただ) + Verb［る］+ のみ + (です(1))(ただ) + ［する］Verb + ある(2) + のみ + (です(1))(1) であります(2) する"
+      }
+    },
+    {
+      "slug": "たところで",
+      "title": "たところで",
+      "title_with_furigana": "～たところで",
+      "patterns": [
+        "Verb［た］+ ところで +Phrase［ない］"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ ところで +Phrase［ない］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たなり-なり",
+      "title": "たなり・なり",
+      "title_with_furigana": "～たなり",
+      "patterns": [
+        "Verb［た］+ なり + （で）+ Phrase"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ なり + （で）+ Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たら-で",
+      "title": "たら〜で",
+      "title_with_furigana": "たら〜で",
+      "patterns": [
+        "Verb［たら］(1) + Verb［た］+ で［い］Adjective［たら］(2) + ［い］Adjective(3) + で［な］Adjective + なら + ［な］Adjective + で(1) Verb［ば］(2) ［い］Adjective［ば］(3) ［い］Adjective［た］"
+      ],
+      "variants": {
+        "standard": "Verb［たら］(1) + Verb［た］+ で［い］Adjective［たら］(2) + ［い］Adjective(3) + で［な］Adjective + なら + ［な］Adjective + で(1) Verb［ば］(2) ［い］Adjective［ば］(3) ［い］Adjective［た］",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たら最後",
+      "title": "たら最後",
+      "title_with_furigana": "たら最後（さいご）",
+      "patterns": [
+        "Verb［た］+ が + 最後（さいご）Verb［たら］+ 最後（さいご）"
+      ],
+      "variants": {
+        "standard": "Verb［た］+ が + 最後（さいご）Verb［たら］+ 最後（さいご）",
+        "polite": null
+      }
+    },
+    {
+      "slug": "たる",
+      "title": "たる",
+      "title_with_furigana": "たるに",
+      "patterns": [
+        "Noun + たるにNoun + たる + Noun"
+      ],
+      "variants": {
+        "standard": "Noun + たるにNoun + たる + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だに-しない",
+      "title": "だに + しない",
+      "title_with_furigana": "だに + しない",
+      "patterns": [
+        "Noun + だに + しないExceptions:夢（ゆめ） + （に）+ だに + 思（おも）わない"
+      ],
+      "variants": {
+        "standard": "Noun + だに + しないExceptions:夢（ゆめ） + （に）+ だに + 思（おも）わない",
+        "polite": null
+      }
+    },
+    {
+      "slug": "だの",
+      "title": "だの",
+      "title_with_furigana": "だの",
+      "patterns": [
+        "A(1) + だの + B(1) + だのA(1) + だの + 何（なん）だの(1) Noun、Quotation"
+      ],
+      "variants": {
+        "standard": "A(1) + だの + B(1) + だのA(1) + だの + 何（なん）だの(1) Noun、Quotation",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ったらない・といったらない",
+      "title": "ったらない・といったらない",
+      "title_with_furigana": "といっ + たらない",
+      "patterns": [
+        "More common pairings:Noun + といったらない(1)［い］Adjective［さ］(2) + といったらない(1)Less common pairings:Verb + といったらない(1)［な］Adjective + といったらない(1)(1)ったらない(2)［い］Adjective",
+        "More common pairings:Noun + といったらありません(1)［い］Adjective［さ］(2) + といったらありません(1)Less common pairings:Verb + といったらありません(1)［な］Adjective + といったらありません(1)(1)ったらありません(2)［い］Adjective"
+      ],
+      "variants": {
+        "standard": "More common pairings:Noun + といったらない(1)［い］Adjective［さ］(2) + といったらない(1)Less common pairings:Verb + といったらない(1)［な］Adjective + といったらない(1)(1)ったらない(2)［い］Adjective",
+        "polite": "More common pairings:Noun + といったらありません(1)［い］Adjective［さ］(2) + といったらありません(1)Less common pairings:Verb + といったらありません(1)［な］Adjective + といったらありません(1)(1)ったらありません(2)［い］Adjective"
+      }
+    },
+    {
+      "slug": "ったら-といったら",
+      "title": "ったら・といったら",
+      "title_with_furigana": "ったら",
+      "patterns": [
+        "More common patterns:Noun + たら(1) + ありゃしない(2)［い］Adjective［さ］(3) + たら(1) + ありゃしない(2)Less common patterns:Verb + たら(1) + ありゃしない(2)［な］Adjective + たら(1) + ありゃしない(2)(1) といったら(2) ありはしない(3)［い］Adjective"
+      ],
+      "variants": {
+        "standard": "More common patterns:Noun + たら(1) + ありゃしない(2)［い］Adjective［さ］(3) + たら(1) + ありゃしない(2)Less common patterns:Verb + たら(1) + ありゃしない(2)［な］Adjective + たら(1) + ありゃしない(2)(1) といったら(2) ありはしない(3)［い］Adjective",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ってば-ったら",
+      "title": "ってば・ったら",
+      "title_with_furigana": "ってば",
+      "patterns": [
+        "Verb + ってば(1)。［い］Adjective + ってば(1)。［な］Adjective + （だ）+ ってば(1)。Noun + （だ）+ ってば(1)。(1) ったら"
+      ],
+      "variants": {
+        "standard": "Verb + ってば(1)。［い］Adjective + ってば(1)。［な］Adjective + （だ）+ ってば(1)。Noun + （だ）+ ってば(1)。(1) ったら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "つ-つ",
+      "title": "つ〜つ",
+      "title_with_furigana": "つ (Conjunctive)",
+      "patterns": [
+        "Verb［stem］+ つ + (Antonym) Verb［stem］+ つ Verb［stem］+ つ + (Antonym) Verb［stem］+ つ + の + NounVerb［stem］+ つ + Verb［られる］ーる + つ Verb［stem］+ つ + Verb［られる］ーる + つ + の + Noun行（ゆ）きつ戻（もど）りつ - going back and forth浮（う）きつ沈（しず）みつ - rising and falling (bobbing)見（み）えつ隠（かく）れつ - coming in and out of sightとつおいつ (from 取（と）りつ置（お）きつ) - wavering between矯（た）めつ眇（すが）めつ - taking a good look組（く）んず解（ほぐ）れつ - struggling with抜（ぬ）きつ抜（ぬ）かれつ - neck-and-neck持（も）ちつ持（も）たれつ - give-and-take押（お）しつ押（お）されつ - pull and be pulled追（お）いつ追（お）われつ - lead changing many times差（さ）しつ差（さ）されつ - taking turns filling cups"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ つ + (Antonym) Verb［stem］+ つ Verb［stem］+ つ + (Antonym) Verb［stem］+ つ + の + NounVerb［stem］+ つ + Verb［られる］ーる + つ Verb［stem］+ つ + Verb［られる］ーる + つ + の + Noun行（ゆ）きつ戻（もど）りつ - going back and forth浮（う）きつ沈（しず）みつ - rising and falling (bobbing)見（み）えつ隠（かく）れつ - coming in and out of sightとつおいつ (from 取（と）りつ置（お）きつ) - wavering between矯（た）めつ眇（すが）めつ - taking a good look組（く）んず解（ほぐ）れつ - struggling with抜（ぬ）きつ抜（ぬ）かれつ - neck-and-neck持（も）ちつ持（も）たれつ - give-and-take押（お）しつ押（お）されつ - pull and be pulled追（お）いつ追（お）われつ - lead changing many times差（さ）しつ差（さ）されつ - taking turns filling cups",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てからというもの",
+      "title": "てからというもの",
+      "title_with_furigana": "～てからと言（い）うもの",
+      "patterns": [
+        "Verb［て］ + から + というものPhrase (A)。 それから + というもの + Phrase (B)"
+      ],
+      "variants": {
+        "standard": "Verb［て］ + から + というものPhrase (A)。 それから + というもの + Phrase (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "てはかなわない",
+      "title": "てはかなわない",
+      "title_with_furigana": "ては叶（かな）わない",
+      "patterns": [
+        "Verb［られる］［て］＋ては(1)＋かなわない［い］Adjective［い］＋くては(1)＋かなわない［な］Adjective＋では(2)＋かなわないNoun＋では(2)＋かなわない(1) ちゃ(2)じゃ",
+        "Verb［られる］［て］＋ては(1)＋かないません［い］Adjective［い］＋くては(1)＋かないません［な］Adjective＋では(2)＋かないませんNoun＋では(2)＋かないません(1) ちゃ(2)じゃ"
+      ],
+      "variants": {
+        "standard": "Verb［られる］［て］＋ては(1)＋かなわない［い］Adjective［い］＋くては(1)＋かなわない［な］Adjective＋では(2)＋かなわないNoun＋では(2)＋かなわない(1) ちゃ(2)じゃ",
+        "polite": "Verb［られる］［て］＋ては(1)＋かないません［い］Adjective［い］＋くては(1)＋かないません［な］Adjective＋では(2)＋かないませんNoun＋では(2)＋かないません(1) ちゃ(2)じゃ"
+      }
+    },
+    {
+      "slug": "ても差し支えない",
+      "title": "ても差し支えない",
+      "title_with_furigana": "ても差（さ）し支（つか）えない",
+      "patterns": [
+        "Verb［ても］ + 差（さ）し支（つか）え + ありません(1)（か）Noun［でも］ + 差（さ）し支（つか）え + ありません(1)（か）［な］Adjective［でも］ + 差（さ）し支（つか）え + ありません(1)（か）［い］Adjective［ても］ + 差（さ）し支（つか）え + ありません(1)（か）(1) ないでしょう、ございません"
+      ],
+      "variants": {
+        "standard": "Verb［ても］ + 差（さ）し支（つか）え + ありません(1)（か）Noun［でも］ + 差（さ）し支（つか）え + ありません(1)（か）［な］Adjective［でも］ + 差（さ）し支（つか）え + ありません(1)（か）［い］Adjective［ても］ + 差（さ）し支（つか）え + ありません(1)（か）(1) ないでしょう、ございません",
+        "polite": null
+      }
+    }
+  ]
+}

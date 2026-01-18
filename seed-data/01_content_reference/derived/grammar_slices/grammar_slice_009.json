@@ -1,0 +1,317 @@
+{
+  "meta": {
+    "slice_index": 9,
+    "items_per_slice": 25,
+    "total_items": 938
+  },
+  "data": [
+    {
+      "slug": "かのようだ",
+      "title": "かのようだ",
+      "title_with_furigana": "かの様（よう）だ",
+      "patterns": [
+        "Verb + かのようだ(1)［い］Adjective + かのようだ(1)［な］Adjective + である + かのようだ(1)Noun + である + かのようだ(1)(1) かのように + Phrase、かのような + Noun",
+        "Verb + かのようです(1)［い］Adjective + かのようです(1)［な］Adjective + である + かのようです(1)Noun + である + かのようです(1)(1) かのように + Phrase、かのような + Noun"
+      ],
+      "variants": {
+        "standard": "Verb + かのようだ(1)［い］Adjective + かのようだ(1)［な］Adjective + である + かのようだ(1)Noun + である + かのようだ(1)(1) かのように + Phrase、かのような + Noun",
+        "polite": "Verb + かのようです(1)［い］Adjective + かのようです(1)［な］Adjective + である + かのようです(1)Noun + である + かのようです(1)(1) かのように + Phrase、かのような + Noun"
+      }
+    },
+    {
+      "slug": "からして",
+      "title": "からして",
+      "title_with_furigana": "からして",
+      "patterns": [
+        "Noun + からして"
+      ],
+      "variants": {
+        "standard": "Noun + からして",
+        "polite": null
+      }
+    },
+    {
+      "slug": "からすると-からすれば",
+      "title": "からすると・からすれば",
+      "title_with_furigana": "からすると",
+      "patterns": [
+        "Noun + からするとNoun + からすれば"
+      ],
+      "variants": {
+        "standard": "Noun + からするとNoun + からすれば",
+        "polite": null
+      }
+    },
+    {
+      "slug": "からといって",
+      "title": "からといって",
+      "title_with_furigana": "からといって",
+      "patterns": [
+        "Verb + からといって［い］Adjective + からといって［な］Adjective + だからといってNoun + だからといって"
+      ],
+      "variants": {
+        "standard": "Verb + からといって［い］Adjective + からといって［な］Adjective + だからといってNoun + だからといって",
+        "polite": null
+      }
+    },
+    {
+      "slug": "からには",
+      "title": "からには",
+      "title_with_furigana": "からには",
+      "patterns": [
+        "Verb［る］+ からにはVerb［た］+ からには［い］Adjective + からには［な］Adjective + である + からにはNoun + である + からには"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ からにはVerb［た］+ からには［い］Adjective + からには［な］Adjective + である + からにはNoun + である + からには",
+        "polite": null
+      }
+    },
+    {
+      "slug": "から見ると",
+      "title": "から見ると",
+      "title_with_furigana": "から見（み）ると",
+      "patterns": [
+        "Noun + から見（み）るとNoun + から見（み）ればNoun + から見（み）て Noun + から見（み）たら"
+      ],
+      "variants": {
+        "standard": "Noun + から見（み）るとNoun + から見（み）ればNoun + から見（み）て Noun + から見（み）たら",
+        "polite": null
+      }
+    },
+    {
+      "slug": "か何か",
+      "title": "か何か",
+      "title_with_furigana": "か何（なに）か",
+      "patterns": [
+        "Noun + か何（なに）か"
+      ],
+      "variants": {
+        "standard": "Noun + か何（なに）か",
+        "polite": null
+      }
+    },
+    {
+      "slug": "がけに",
+      "title": "がけに",
+      "title_with_furigana": "掛（が）けに",
+      "patterns": [
+        "Verb［stem］+ がけに"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ がけに",
+        "polite": null
+      }
+    },
+    {
+      "slug": "が気になる",
+      "title": "が気になる",
+      "title_with_furigana": "が気（き）になる",
+      "patterns": [
+        "Noun + が気（き）になるVerb + こと(1) + が気（き）になる(1) の",
+        "Noun + が気（き）になりますVerb + こと(1) + が気（き）になります(1) の"
+      ],
+      "variants": {
+        "standard": "Noun + が気（き）になるVerb + こと(1) + が気（き）になる(1) の",
+        "polite": "Noun + が気（き）になりますVerb + こと(1) + が気（き）になります(1) の"
+      }
+    },
+    {
+      "slug": "きっかけ",
+      "title": "きっかけ",
+      "title_with_furigana": "切（き）っ掛（か）け",
+      "patterns": [
+        "Verb + の(1) + をきっかけ + に(2)Noun + をきっかけ + に(2)Verb + の(1) + がきっかけ + で(3)Noun + がきっかけ + で(3)Verb + きっかけ + をPhrase(4)(1) こと(2) にして、として(3) になって、となって(4) はなんだ、になる、となる、だ、である"
+      ],
+      "variants": {
+        "standard": "Verb + の(1) + をきっかけ + に(2)Noun + をきっかけ + に(2)Verb + の(1) + がきっかけ + で(3)Noun + がきっかけ + で(3)Verb + きっかけ + をPhrase(4)(1) こと(2) にして、として(3) になって、となって(4) はなんだ、になる、となる、だ、である",
+        "polite": null
+      }
+    },
+    {
+      "slug": "げ",
+      "title": "げ",
+      "title_with_furigana": "気（げ）",
+      "patterns": [
+        "Verb［stem］+ げ + に(1)［い］Adjective［い］+ げ + に(1)［な］Adjective + げ + に(1)(1) な + Noun"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ げ + に(1)［い］Adjective［い］+ げ + に(1)［な］Adjective + げ + に(1)(1) な + Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ことだから",
+      "title": "ことだから",
+      "title_with_furigana": "事（こと）だから",
+      "patterns": [
+        "Verb + ことだからNoun + の + ことだから［な］Adjective + な + ことだから",
+        "Verb + ことですからNoun + の + ことですから［な］Adjective + な + ことですから"
+      ],
+      "variants": {
+        "standard": "Verb + ことだからNoun + の + ことだから［な］Adjective + な + ことだから",
+        "polite": "Verb + ことですからNoun + の + ことですから［な］Adjective + な + ことですから"
+      }
+    },
+    {
+      "slug": "ことなく",
+      "title": "ことなく",
+      "title_with_furigana": "事無（ことな）く",
+      "patterns": [
+        "Verb + ことなく"
+      ],
+      "variants": {
+        "standard": "Verb + ことなく",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ことになっている",
+      "title": "ことになっている",
+      "title_with_furigana": "事（こと）になっている",
+      "patterns": [
+        "Verb［る］+ ことになっているVerb［ない］+ ことになっている",
+        "Verb［る］+ ことになっていますVerb［ない］+ ことになっています"
+      ],
+      "variants": {
+        "standard": "Verb［る］+ ことになっているVerb［ない］+ ことになっている",
+        "polite": "Verb［る］+ ことになっていますVerb［ない］+ ことになっています"
+      }
+    },
+    {
+      "slug": "ことにはならない",
+      "title": "ことにはならない",
+      "title_with_furigana": "事（こと）にはならない",
+      "patterns": [
+        "Phrase + からといって + Phrase + ことにはならないPhrase［ても］ + ことにはならない",
+        "Phrase + からといって + Phrase + ことにはなりませんPhrase［ても］ + ことにはなりません"
+      ],
+      "variants": {
+        "standard": "Phrase + からといって + Phrase + ことにはならないPhrase［ても］ + ことにはならない",
+        "polite": "Phrase + からといって + Phrase + ことにはなりませんPhrase［ても］ + ことにはなりません"
+      }
+    },
+    {
+      "slug": "ことは-が",
+      "title": "ことは〜が",
+      "title_with_furigana": "ことは〜が",
+      "patterns": [
+        "Verb + ことは + Verb(*) + が(1)［い］Adjective + ことは + ［い］Adjective(*) + が(1)［な］Adjective + なことは + ［な］Adjective(*) + だが(1)Noun + なことは + Noun(*) + だが(1)(1) けど、けども、けれど、けれども(*) The same Adjective, Verb, or Noun"
+      ],
+      "variants": {
+        "standard": "Verb + ことは + Verb(*) + が(1)［い］Adjective + ことは + ［い］Adjective(*) + が(1)［な］Adjective + なことは + ［な］Adjective(*) + だが(1)Noun + なことは + Noun(*) + だが(1)(1) けど、けども、けれど、けれども(*) The same Adjective, Verb, or Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "さすが",
+      "title": "さすが",
+      "title_with_furigana": "流石（さすが）",
+      "patterns": [
+        "さすが + （に）+ Phraseさすが + （の）+ Noun"
+      ],
+      "variants": {
+        "standard": "さすが + （に）+ Phraseさすが + （の）+ Noun",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ざるを得ない",
+      "title": "ざるを得ない",
+      "title_with_furigana": "ざるを得（え）ない",
+      "patterns": [
+        "Verb［ない］+ ざるを得ない",
+        "Verb［ない］+ ざるを得ません"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ ざるを得ない",
+        "polite": "Verb［ない］+ ざるを得ません"
+      }
+    },
+    {
+      "slug": "しかしながら",
+      "title": "しかしながら",
+      "title_with_furigana": "しかしながら",
+      "patterns": [
+        "Phrase。 しかしながら + Phrase"
+      ],
+      "variants": {
+        "standard": "Phrase。 しかしながら + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "しかも",
+      "title": "しかも",
+      "title_with_furigana": "しかも",
+      "patterns": [
+        "Phrase (A) + しかも + Phrase (B)"
+      ],
+      "variants": {
+        "standard": "Phrase (A) + しかも + Phrase (B)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "したがって",
+      "title": "したがって",
+      "title_with_furigana": "従（したが）って",
+      "patterns": [
+        "(Cause) + したがって + (Result)"
+      ],
+      "variants": {
+        "standard": "(Cause) + したがって + (Result)",
+        "polite": null
+      }
+    },
+    {
+      "slug": "ずに済む",
+      "title": "ずに済む",
+      "title_with_furigana": "ずに済（す）む",
+      "patterns": [
+        "Verb［ない］+ ずに済（す）むVerb［なくて］+ 済（す）むVerb［ないで］+ 済（す）む",
+        "Verb［ない］+ ずに済（す）みますVerb［なくて］+ 済（す）みますVerb［ないで］+ 済（す）みます"
+      ],
+      "variants": {
+        "standard": "Verb［ない］+ ずに済（す）むVerb［なくて］+ 済（す）むVerb［ないで］+ 済（す）む",
+        "polite": "Verb［ない］+ ずに済（す）みますVerb［なくて］+ 済（す）みますVerb［ないで］+ 済（す）みます"
+      }
+    },
+    {
+      "slug": "せめて",
+      "title": "せめて",
+      "title_with_furigana": "せめて",
+      "patterns": [
+        "せめて + Phrase"
+      ],
+      "variants": {
+        "standard": "せめて + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "そういえば",
+      "title": "そういえば",
+      "title_with_furigana": "そういえば",
+      "patterns": [
+        "そういえば + Phrase"
+      ],
+      "variants": {
+        "standard": "そういえば + Phrase",
+        "polite": null
+      }
+    },
+    {
+      "slug": "そうにない",
+      "title": "そうにない",
+      "title_with_furigana": "そうにない",
+      "patterns": [
+        "Verb［stem］+ そうにない(1)(1) そうにもない",
+        "Verb［stem］+ そうにありません(1)(1) そうにもありません"
+      ],
+      "variants": {
+        "standard": "Verb［stem］+ そうにない(1)(1) そうにもない",
+        "polite": "Verb［stem］+ そうにありません(1)(1) そうにもありません"
+      }
+    }
+  ]
+}
